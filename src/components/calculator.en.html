@@ -5,9 +5,9 @@
   <p class="rx-small">Count only orders you’d have missed without the email. The figures here are examples.</p></div>
   <div class="rx-calc"><div class="rx-fields" hidden=""><label>Order value excl. VAT (€)<input type="number" inputmode="decimal" name="order" value="100" min="0.01" max="10000000" step="0.01" required=""></label><label>Contribution margin (%)<input type="number" inputmode="decimal" name="margin" value="40" min="0.01" max="100" step="0.01" required=""></label><label>Extra monthly orders<input type="number" inputmode="numeric" name="orders" value="30" min="0" max="1000000" step="1" required=""></label><label>Other monthly costs (€)<input type="number" inputmode="decimal" name="costs" value="0" min="0" max="10000000" step="0.01" required=""></label></div>
   <noscript>Example with 30 extra orders and no other costs.</noscript>
-  <div class="rx-result" aria-live="polite" aria-atomic="true">
+  <div class="rx-result" aria-live="polite" aria-atomic="true">{{receiptHead}}
    <div>Orders to break even<output>{{threshold}}</output></div>
    <div>After monthly costs<output>{{net}}</output></div>
-  </div><p class="rx-small" data-return="">Estimated ROI · {{roi}}%</p><p role="status" hidden=""></p>
+  <p class="rx-small" data-return="">Estimated ROI · {{roi}}%</p></div><p role="status" hidden=""></p>
   <details><summary>How is this calculated?</summary><p>Divide the fee plus other costs by the contribution per order and round up. For the monthly result, multiply contribution per order by additional orders and subtract all monthly costs. Include variable costs in the margin. Enter only additional fixed campaign costs. Divide net contribution by total campaign costs for ROI.</p></details></div>
  </div></section>

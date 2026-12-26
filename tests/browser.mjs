@@ -113,11 +113,20 @@ async function journeys(lang,width) {
   await el('dialog.ft-choose').waitFor();
   await click('.ft-choose [data-sector="1"]');
   assert(await el('body.ft-tailored').count());
+  const shortcut='.pitch a[href="#example"]';
+  assert(await el(shortcut).isVisible());
   assert.match(await el('h1').textContent(),/Turn one order|Maak van/);
   await click('.ft-pick:visible');
   await click('.ft-choose .ft-clear');
   assert.equal(await el('body.ft-tailored').count(),0);
   assert.equal(await el('.pitch .primary').getAttribute('href'),'/'+lang+'/contact');
+  await el(shortcut).press('Enter');
+  await p.waitForURL(root+'#example');
+  await p.waitForFunction(()=> {
+    const top=document.querySelector('#example').getBoundingClientRect().top;
+    return top>=0 && top<innerHeight/2;
+  });
+  await p.goBack();await settle();
   await click('.wideScene [data-place=nora]');
   assert.equal(await el('.wideScene [data-place=nora]').getAttribute('aria-pressed'),'true');
   await click('.wideScene [data-place=lardo]');
@@ -150,17 +159,37 @@ async function journeys(lang,width) {
   for(const i of [0,2,1]){
     await click('[data-case="'+i+'"]');
     assert(await el('[data-panel="'+i+'"]').isVisible());
+    const days=['35','56','2'][i];
+    assert.equal(await el('.dial-text:visible b').textContent(),days);
+    assert.equal(await el('.cycle-art').evaluate(n=>getComputedStyle(n).getPropertyValue('--days').trim()),days);
   }
   await el('.report summary').press('Enter');
   assert(await el('.report dl').isVisible());
   await el('[name=margin]').fill('0');assert.equal(await el('.rx-result output').textContent(),'—');
   await el('[name=margin]').fill('40');assert.equal(await el('.rx-result output').textContent(),'13');
+  await click('.first-month summary');
+  assert.equal(await p.locator('.first-month li:visible').count(),3);
+  await click('#launch > summary');
+  assert(await el('#launch .ft-action').isVisible());
+  await click('#launch .ft-action');
+  await click('.call-notes summary');
+  assert.match(await el('.call-notes p').textContent(),/Business Launch.*49/);
+  await click('.call-close');
+  await click('#ai > summary');
+  assert(await el('#ai .ft-action').isVisible());
+  assert((await el('#ai').boundingBox()).y>=0);
+  assert(await el('.first-month ol').isVisible());
+  assert(await el('#growth .ft-action').isVisible());
+  await el('.rx-faq summary').press('Enter');
+  assert(await el('.rx-faq details p').isVisible());
   await click('.pitch .primary');await p.waitForURL(root+'contact*');await settle();
   await el('.choose-call').press('Enter');await el('dialog[open]').waitFor();
   if(width<760){
     assert(await el('.call-mobile .rx-mail').isVisible());
     assert.equal(await p.locator('.call-booker iframe').count(),0);
   }else{
+    assert(await el('.call-live').isVisible());
+    assert.equal(await el('.call-live').getAttribute('href'),await el('.choose-call').getAttribute('href'));
     await click('.call-help summary');assert(await el('.call-help .rx-mail').isVisible());
     await click('.call-refresh');
   }

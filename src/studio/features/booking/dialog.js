@@ -54,10 +54,12 @@ export function installDialog() {
         <summary>${t('Hulp bij het boeken','Booking help')}</summary>
         <p>${t('Geen tijden in beeld? Vernieuw de agenda. Fout na het boeken? Controleer eerst je e-mail en agenda. Heb je al een bevestiging? Dan ben je klaar. Kies anders een nieuwe tijd.',
           'Calendar missing? Refresh the times. Error after booking? Check your email and calendar first. If you have a confirmation, you’re all set. Otherwise, try another time.')}</p>
-        <a class="rx-mail" href="mailto:info@flowtus.net">info@flowtus.net</a><div><button type="button" class="call-refresh">${t('Tijden vernieuwen','Refresh times')}</button>
-        <a class="call-live" target="_blank" rel="noopener noreferrer">${t('Open Cal.com','Open Cal.com')} ↗</a></div>
+        <a class="rx-mail" href="mailto:info@flowtus.net">info@flowtus.net</a><div><button type="button" class="call-refresh">${t('Tijden vernieuwen','Refresh times')}</button></div>
       </details>
-      <a class="call-write" href="/${lang}/privacy">${t('Privacy bij boeken', 'Booking privacy')}</a>`;
+      <div class="call-links">
+        <a class="call-live" target="_blank" rel="noopener noreferrer">${t('Open Cal.com','Open Cal.com')} ↗</a>
+        <a class="call-write" href="/${lang}/privacy">${t('Privacy bij boeken', 'Booking privacy')}</a>
+      </div>`;
     document.body.append(dialog);
     const booker=el('.call-booker'),help=el('.call-help');
     el('.call-close').onclick=()=>dialog.close();

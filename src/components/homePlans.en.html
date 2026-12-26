@@ -1,0 +1,33 @@
+<section id="pricing" class="wrap studio-offers" aria-labelledby="plan-title">
+  <div class="offer-intro">
+    <h2 id="plan-title">Ways to <em class="accent-script">work together</em></h2>
+    <div class="post" aria-hidden="true"></div>
+  </div>
+  <div class="offer-list">
+    <details class="ft-plan" id="launch">
+      <summary><h3>Business Launch</h3><span><strong>{{setup}}</strong> + {{care}} / month</span></summary>
+      <div class="offer-body">
+        {{launchScope}}
+      </div>
+    </details>
+    <details class="ft-plan" id="growth" open>
+      <summary><h3>Customer Growth</h3><span><strong>{{growth}}</strong> / month</span></summary>
+      <div class="offer-body">
+        {{growthScope}}
+        <details class="first-month">
+          <summary>Your first month</summary>
+          {{schedule}}
+        </details>
+        {{pilotLink}}
+      </div>
+    </details>
+    <details class="ft-plan" id="ai">
+      <summary><h3>AI &amp; Automation</h3><span>From <strong>{{automation}}</strong> / project</span></summary>
+      <div class="offer-body">
+        {{aiScope}}
+      </div>
+    </details>
+    <p class="price-notes">{{terms}}</p>
+    <a class="offer-cost" href="/en/costs">Calculate costs ↗</a>
+  </div>
+</section>

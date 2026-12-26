@@ -113,7 +113,9 @@ import { setArtwork } from './features/ui/artwork'
     $('.brief-intro p').textContent = pageAdvice[page][1]
   }
   const jobs = t(COPY.interfaceGiveGuestsAMenuWithPricesAnd.en, COPY.interfaceGiveGuestsAMenuWithPricesAnd.nl)
-  const original = $('.pitch p')?.textContent
+  const pitchCopy = $('.pitch [data-pitch-copy]')
+  const exampleLink = $('.pitch a[href="#example"]')
+  const original = pitchCopy?.textContent
   const initialLink = $('.pitch .buttons a')?.getAttribute('href')
   const service = $('.service-picker')
   function selectProof(n) {
@@ -147,8 +149,10 @@ import { setArtwork } from './features/ui/artwork'
         trigger?.focus({ preventScroll: true })
       }
     }
-    if (original && FLOW_PAGE !== 'installers') {
-      $('.pitch p').textContent = jobs[b] || original
+    if (original) {
+      pitchCopy.textContent = jobs[b] || original
+      // Only the default and shop introductions describe repeat orders.
+      exampleLink.hidden = b != null && b !== 1
       const intro = $('.pitch .buttons a')
       intro.href = initialLink
 

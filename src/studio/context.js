@@ -62,7 +62,7 @@ window.flowChoice = (() => {
   }
   addEventListener('pageshow', (e) => {
     if (e.persisted && saved) {
-      s = read()
+      s = restore()
       refresh('return')
     }
   })

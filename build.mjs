@@ -1,3 +1,4 @@
+import { ripples } from './src/studio/receipt.mjs';
 import {shared,pageScript} from './src/studio/compile.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
@@ -20,8 +21,11 @@ function render(file, lang) {
   const nl = lang === 'nl';
   const euro = n => '€'+n.toLocaleString(nl?'nl-NL':'en-GB');
   const partial = key => read('src/components/'+key+'.'+lang+'.html').trim();
+  const home=file.endsWith('/index.html');
   const values = {
-    lang, level:file.endsWith('/index.html')?'h3':'h2',
+    orderClock:home ? read('src/components/order-clock.svg') : '',
+    receiptHead:home ? '<div class="receipt-head">Customer Growth<img src="/mark.svg" alt="" width="31" height="34"></div>'+ripples() : '',
+    lang, level:home?'h3':'h2',
     terms:catalogue.terms[lang], setup:euro(launch.setup), care:euro(launch.monthly),
     growth:euro(fee), automation:euro(automation.from), fee,
     growthRate:fee, launchTwo:euro(launch.setup+24*launch.monthly), growthTwo:euro(24*fee),
@@ -78,6 +82,7 @@ for (const file of Object.values(routes)) {
 for (const [file,parts] of Object.entries({
   'site.js':['growth.js'],
   'site.css':['offers.css','review.css','home.css'],
+  'pages/index.css':['orders.css'],
   'pages/products.css':['studio/gift.css'],
 })) for (const part of parts) fs.appendFileSync('dist/public/'+file,'\n'+read('src/'+part));
 console.log('Review only ·', Object.keys(routes).length, 'routes · introductory offer',pilot?'on':'off');

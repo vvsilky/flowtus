@@ -1,7 +1,13 @@
 // Reserve the full layout while deferring the lower homepage artwork.
 ;(() => {
-  const sections=document.querySelectorAll('.home .ft-grid,.home .rx-start,.home .setup,.home .letter');
+  const sections=document.querySelectorAll('.home .order-story,.home .studio-offers,.home .setup,.home .letter');
   if(!sections.length)return;
+  function showPlan(){
+    const plan=document.getElementById(location.hash.slice(1));
+    if(plan?.matches('.studio-offers .ft-plan'))plan.open=true;
+  }
+  showPlan();
+  window.addEventListener('hashchange',showPlan);
   if(!window.IntersectionObserver){
     for(const section of sections)section.classList.add('art-ready');
     return;
@@ -51,6 +57,17 @@
   const summary=box.querySelector('[data-explanation]');
   const group=new Intl.NumberFormat(nl?'nl-NL':'en-GB');
   const amount=new Intl.NumberFormat(nl?'nl-NL':'en-GB',{maximumFractionDigits:2});
+  function validationHint(input){
+    const {badInput,valueMissing,rangeUnderflow,rangeOverflow,stepMismatch}=input.validity;
+    if(badInput)return nl?'Vul een getal in.':'Enter a number.';
+    if(valueMissing)return nl?'Vul dit veld in.':'Fill in this field.';
+    if(rangeUnderflow || rangeOverflow){
+      const min=amount.format(Number(input.min)),max=amount.format(Number(input.max));
+      return nl?'Vul een getal in van '+min+' tot en met '+max+'.':'Enter a number from '+min+' to '+max+'.';
+    }
+    if(stepMismatch && input.step==='1')return nl?'Vul een heel getal in.':'Enter a whole number.';
+    return nl?'Gebruik maximaal twee decimalen.':'Use at most two decimal places.';
+  }
   const update=()=>{
     for(const input of inputs)input.setAttribute('aria-invalid',String(!input.validity.valid));
     const error=inputs.find(el=>!el.validity.valid);
@@ -59,7 +76,7 @@
     const roi=box.querySelector('[data-return]');
     roi.hidden=!!error;
     if(error){
-      message.textContent=error.parentElement.textContent.trim()+' · '+error.validationMessage;
+      message.textContent=error.parentElement.textContent.trim()+' · '+validationHint(error);
       outputs.forEach(o=>o.textContent='—');
       return;
     }

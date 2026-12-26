@@ -1,18 +1,8 @@
+.pitch p a[href="#example"]{white-space:nowrap;color:inherit;text-decoration:underline;text-underline-offset:.18em}
 .studio-by{display:flex;flex-wrap:wrap;justify-content:flex-start;align-items:center;gap:0 20px;margin-top:14px;font-size:14px;letter-spacing:-.02em;color:#ddd3f6}
 .studio-by a{display:inline-flex;align-items:center;min-height:34px;text-decoration:none}
 .studio-by a:hover{text-decoration:underline;text-underline-offset:4px}
 @media(max-width:600px){.studio-by{gap:0 14px;font-size:12px;margin-top:10px;justify-content:space-between}}
-.home .rx-band h2 { font-size:clamp(36px,4.25vw,68px); letter-spacing:-.05em; font-weight:440 }
-/* Keep the glass illustrations on white paper. */
-.home .ft-shell { width:min(89.5%,1280px); margin:auto }
-.home .ft-heading h2 { font-size:clamp(42px,5.25vw,80px); letter-spacing:-.052em; font-weight:440 }
-.home .ft-grid { gap:clamp(24px,4vw,64px) }
-.home .ft-grid .ft-plan { --ink:#15151d; --muted:#494854; --line:#dad8e3; --accent:#58478c; background:none; padding:0; border:none }
-.home .ft-grid .ft-tag { flex-direction:column; align-items:start; gap:24px }
-.home .ft-grid .ft-symbol { width:clamp(140px,14vw,208px); height:auto;aspect-ratio:1;margin:auto }
-.home .ft-grid .ft-links .ft-action { color:white; background:#15141b; border:0 }
-.home .ft-grid .ft-links .ft-action:hover,.home .ft-grid .ft-core .ft-action.ft-fill:hover { color:white; background:#453369 }
-.home .ft-grid .ft-core .ft-action.ft-fill { color:white; background:linear-gradient(150deg,#322a4d,#13131a 68%,#706097) }
 .rx-band.rx-start { padding-block:10px 0 }
 .rx-band.rx-start .rx-width { padding:clamp(22px,5vw,76px); display:grid; grid-template-columns:1.1fr 1fr; background:#f4f3fa; border-radius:30px }
 .rx-band.rx-start .rx-width>* { grid-column:1 }
@@ -25,7 +15,6 @@
   .rx-band.rx-start .rx-width { display:block }
   .rx-band.rx-start .post { width:min(60%,205px) }
   .home .final-wave .wrap { display:grid; justify-items:start; gap:24px }
-  .home .ft-grid { gap:48px }
 }
 .porcelain .studio-by{color:#504765}
 body #main .rx-demo h2 em.accent-script{color:#d5c3ff}
@@ -36,10 +25,6 @@ body #main .studio-more{position:relative;isolation:isolate;background:#fff;colo
 .studio-scope>summary{cursor:pointer;min-height:56px;padding-block:12px;font-size:clamp(20px,2vw,30px);letter-spacing:-.04em}
 .studio-more .ft-faq{max-width:none}
 .ft-match strong{margin-inline-end:18px}
-.home .rx-faq .ft-faq summary{font-size:clamp(17px,1.42vw,22px);font-weight:500;letter-spacing:-.025em;cursor:pointer;padding:18px 0}
-.home .rx-faq .ft-faq details p{font-size:17px;max-width:66ch;line-height:1.55;padding-bottom:18px}
-.home .rx-faq .ft-faq details{border-bottom:1px solid #dedde3}
-.home .rx-faq .ft-faq .lead h2{font-size:clamp(34px,4vw,62px);font-weight:460}
 @media (scripting:enabled) {
- body.home #main :is(.setup,.letter,.ft-grid,.rx-start):not(.art-ready) :is(.instrument,.post){background-image:none}
+ body.home #main :is(.setup,.letter,.order-story,.studio-offers):not(.art-ready) :is(.instrument,.post){background-image:none}
 }

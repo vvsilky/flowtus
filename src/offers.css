@@ -181,7 +181,11 @@ body .ft-budget .ft-total output{display:inline}
 .call-mobile h3{margin:0;font:550 26px/1.1 var(--action-font);letter-spacing:-.04em}
 .call-mobile p{font:400 16px/1.5 var(--action-font);margin:0}
 .call-mobile .rx-mail{min-height:44px;display:grid;align-items:center;text-align:center}
-.call-hosted:has(.call-mobile:not([hidden])) .call-write{grid-column:1/-1}
+.call-hosted .call-links{display:flex;align-items:flex-start;border-top:1px solid #e5e3eb}
+.call-hosted .call-links .call-write{border-top:0}
+.call-hosted .call-links .call-live{display:inline-flex;align-items:center;min-height:53px;padding:4px 12px;color:var(--ft-violet);font:550 15px/1.4 var(--action-font);text-decoration:underline;text-underline-offset:4px}
+.call-hosted:has(.call-mobile:not([hidden])) .call-links{grid-column:1/-1;justify-content:flex-end}
+.call-hosted:has(.call-mobile:not([hidden])) .call-live{display:none}
 
 .ft-case-notes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,7vw,100px);margin:clamp(36px,5vw,76px) auto;max-width:1120px;width:89%}
 .ft-case-notes h2{font-size:clamp(25px,2.4vw,36px);line-height:1.13;letter-spacing:-.043em;font-weight:550;margin:0 0 16px;text-wrap:balance}
@@ -209,3 +213,5 @@ body .ft-budget .ft-total output{display:inline}
  body .reading.ft-faq .lead :is(h1,h2){font-size:clamp(26px,8.35vw,31px);hyphens:none}
  body[data-flow-ui] .mast:has(.fly) .actions a.pill{font-size:12px;max-width:142px;padding-inline:8px;white-space:nowrap}
 }
+
+.rx-result>[data-return]{grid-column:1/-1}

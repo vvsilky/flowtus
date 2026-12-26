@@ -57,6 +57,15 @@ for(const url of urls){
  if(!slug || slug==='costs')assert.match(one('[data-explanation]').textContent,/13/);
  dom.window.eval(script);
  if(!slug || slug==='connect'){
+   if(!slug){
+     const shortcut=one('.pitch a[href="#example"]');
+     assert(one('#example'));
+     assert(shortcut.textContent.trim());
+     const labels=[...d.querySelectorAll('.offering .scope a')].map(a=>a.textContent.trim());
+     assert.equal(labels.length,12);
+     assert.equal(new Set(labels).size,labels.length);
+     assert(!labels.some(label=>/^(Learn more|Meer informatie)$/i.test(label)));
+   }
    for(const i of [0,2,1]){
      const b=one('[data-case="'+i+'"]');
      b.click();
@@ -78,16 +87,27 @@ for(const url of urls){
      if(!summary.hidden)assert(summary.textContent.includes(count));
    };
    check('13','€701');
+   const error=one('.rx-roi [role=status]');
+   const hint=(en,nl)=>{
+     assert(!error.hidden);
+     assert(error.textContent.endsWith(lang==='nl'?nl:en),error.textContent);
+   };
    set('margin',0);check('—','—');
+   hint('Enter a number from 0.01 to 100.','Vul een getal in van 0,01 tot en met 100.');
+   set('margin',3.141);
+   hint('Use at most two decimal places.','Gebruik maximaal twee decimalen.');
    set('margin',25);set('costs',1);check('20','€250');
    set('orders',20);check('20','€0');
    set('orders',0);check('20','−€500');
    set('orders',1.5);check('—','—');
+   hint('Enter a whole number.','Vul een heel getal in.');
    set('orders',30);set('costs','');check('—','—');
+   hint('Fill in this field.','Vul dit veld in.');
    assert(one('[data-return]').hidden);
    set('costs',0);set('order',0);check('—','—');
    set('order',100);set('margin',101);check('—','—');
    set('margin',40);check('13','€701');
+   assert(error.hidden && !error.textContent);
    assert.match(one('[data-return]').textContent,/140[.,]48%/);
    calculators++;
  }
