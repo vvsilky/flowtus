@@ -1,0 +1,2072 @@
+{
+  "interfaceMonthsExclVAT": {
+    "en": " months excl. VAT",
+    "nl": " maanden excl. btw"
+  },
+  "interfaceYearOneFrom": {
+    "en": " · year one from ",
+    "nl": " · eerste jaar vanaf "
+  },
+  "interfaceExclVAT": {
+    "en": " excl. VAT",
+    "nl": " excl. btw"
+  },
+  "interfaceEvaHeatPumpInstallationSamEvaSends": {
+    "en": [
+      [
+        "Eva",
+        "Heat pump installation",
+        "Sam",
+        "Eva sends the address and a photo of her utility room.",
+        "Eva gets a receipt with the next working day as the reply window.",
+        "Sam checks the address and calls about access to the house.",
+        "Sam sends an estimate for a site visit.",
+        "Sam gets a reminder to confirm the proposed date."
+      ],
+      [
+        "Noor",
+        "Bridal party",
+        "Liv",
+        "Noor needs three appointments before a Saturday wedding.",
+        "Noor gets a copy of the request. The date is still open.",
+        "Liv checks who’s working and asks about the ceremony time.",
+        "Liv sends a group price with the first start and last finish.",
+        "Liv gets a reminder to confirm all three chairs."
+      ],
+      [
+        "Alex",
+        "Studio photography",
+        "Robin",
+        "Alex needs photographs for twelve products.",
+        "Alex receives the brief and a request for the launch date.",
+        "Robin checks availability and calls to discuss image formats.",
+        "Robin sends a quote for a half-day shoot.",
+        "Robin gets a reminder to call before the launch."
+      ],
+      [
+        "Tess",
+        "Dinner for twelve",
+        "Luca",
+        "Tess asks for a table for twelve on Friday night.",
+        "Tess gets a copy of the request. No tables are held yet.",
+        "Luca checks the private room and asks about allergies.",
+        "Luca proposes a menu and a price for the group.",
+        "Luca gets a reminder to confirm the final guest count."
+      ],
+      [
+        "Finn",
+        "Three touring bikes",
+        "Jo",
+        "Finn asks about three bikes in different sizes.",
+        "Finn gets a copy of the sizes and delivery postcode.",
+        "Jo checks the frames in stock and the delivery route.",
+        "Jo sends one price including delivery.",
+        "Jo gets a reminder to check the sizes with Finn."
+      ],
+      [
+        "Lars",
+        "Brake inspection",
+        "Mia",
+        "Lars describes a noise when braking.",
+        "Lars gets a receipt with the workshop’s opening hours.",
+        "Mia calls to discuss the car and inspection time.",
+        "Mia sends an inspection price and asks for approval.",
+        "Mia gets a reminder to check authorisation before starting."
+      ]
+    ],
+    "nl": [
+      [
+        "Eva",
+        "Warmtepomp plaatsen",
+        "Sam",
+        "Eva stuurt haar adres en een foto van de bijkeuken.",
+        "Eva krijgt een bevestiging met de reactietermijn.",
+        "Sam belt over de toegang tot de woning.",
+        "Sam stuurt een prijs voor een huisbezoek.",
+        "Sam krijgt een herinnering om de datum te bevestigen."
+      ],
+      [
+        "Noor",
+        "Bruidskapsel",
+        "Liv",
+        "Noor wil op zaterdag met drie personen naar de kapper.",
+        "Noor krijgt de aanvraag op schrift. De datum staat nog open.",
+        "Liv bekijkt de bezetting en vraagt hoe laat de ceremonie begint.",
+        "Liv stuurt de groepsprijs met een begin- en eindtijd.",
+        "Liv krijgt een herinnering om de drie plekken te bevestigen."
+      ],
+      [
+        "Alex",
+        "Productfotografie",
+        "Robin",
+        "Alex wil foto’s van twaalf producten.",
+        "Alex krijgt een kopie en een vraag over de lanceringsdatum.",
+        "Robin belt over de beeldformaten.",
+        "Robin stuurt een offerte voor een halve dag fotografie.",
+        "Robin krijgt een herinnering om vóór de lancering te bellen."
+      ],
+      [
+        "Tess",
+        "Diner voor twaalf",
+        "Luca",
+        "Tess vraagt een tafel voor twaalf op vrijdagavond.",
+        "Tess krijgt een kopie. Er is nog geen tafel gereserveerd.",
+        "Luca bekijkt de aparte zaal en vraagt naar allergieën.",
+        "Luca stuurt een menu en groepsprijs.",
+        "Luca krijgt een herinnering om het aantal gasten te bevestigen."
+      ],
+      [
+        "Finn",
+        "Drie toerfietsen",
+        "Jo",
+        "Finn vraagt naar drie fietsen in verschillende maten.",
+        "Finn krijgt een kopie met de maten en de postcode.",
+        "Jo controleert de voorraad en de bezorgroute.",
+        "Jo stuurt één prijs inclusief bezorging.",
+        "Jo krijgt een herinnering om de maten met Finn te controleren."
+      ],
+      [
+        "Lars",
+        "Remmen controleren",
+        "Mia",
+        "Lars hoort een geluid bij het remmen.",
+        "Lars krijgt een bevestiging met de openingstijden.",
+        "Mia belt over de auto en een tijd voor de controle.",
+        "Mia stuurt een prijs en vraagt om akkoord.",
+        "Mia krijgt een herinnering om eerst het akkoord te controleren."
+      ]
+    ]
+  },
+  "interfaceCall": {
+    "en": "Call ",
+    "nl": "Bel "
+  },
+  "interfaceEditSelection": {
+    "en": "Edit selection · ",
+    "nl": "Keuze aanpassen · "
+  },
+  "interfaceSample": {
+    "en": "sample",
+    "nl": "voorbeeld"
+  },
+  "interfacePlaceOneDirectLinkBesideTheService": {
+    "en": [
+      "Place one direct link beside the service your customers choose most. Test it on a phone.",
+      "Keep completed answers and point to the exact field to fix. Then submit the test again.",
+      "Check the destination inbox and spam folder, then verify the address in the form settings.",
+      "Give each request one owner and a deadline. Check open requests together next week.",
+      "Keep the test message and repeat this check after changes. A working form can stay as it is."
+    ],
+    "nl": [
+      "Zet een directe link bij de populairste dienst. Test die op je telefoon.",
+      "Bewaar ingevulde antwoorden en wijs het veld aan dat verbeterd moet worden. Test nogmaals.",
+      "Controleer de inbox, de spammap en het ingestelde ontvangstadres.",
+      "Geef elke aanvraag één eigenaar en een uiterste datum. Controleer volgende week de open aanvragen.",
+      "Bewaar de testmail en herhaal de controle na wijzigingen. Een goed formulier kun je houden."
+    ]
+  },
+  "interfaceManagedService": {
+    "en": "Managed service",
+    "nl": "Beheer"
+  },
+  "interfaceCare": {
+    "en": "Care",
+    "nl": "Onderhoud"
+  },
+  "interfaceSetup": {
+    "en": "Setup ",
+    "nl": "Eenmalig "
+  },
+  "interfaceMo": {
+    "en": " mo",
+    "nl": " mnd"
+  },
+  "interfaceChooseYourBusiness": {
+    "en": "Choose your business",
+    "nl": "Kies je bedrijf"
+  },
+  "interfaceResetChoices": {
+    "en": "Reset choices",
+    "nl": "Keuzes wissen"
+  },
+  "interfaceClose": {
+    "en": "Close",
+    "nl": "Sluiten"
+  },
+  "interfaceWhatDoYouDo": {
+    "en": "What do you <em>do?</em>",
+    "nl": "Wat voor bedrijf <em>heb je?</em>"
+  },
+  "interfacePickABusinessToTailorTheExamples": {
+    "en": "Pick a business to tailor the examples and suggestions in this tab.",
+    "nl": "Kies je bedrijf voor passende voorbeelden en suggesties in dit tabblad."
+  },
+  "interfaceThisPageOnlyTabStorageIsOff": {
+    "en": "This page only. Tab storage is off.",
+    "nl": "Alleen op deze pagina. Opslag staat uit."
+  },
+  "interfaceChangeChoices": {
+    "en": "Change choices",
+    "nl": "Keuzes aanpassen"
+  },
+  "interfaceChangeOrReset": {
+    "en": "Change or reset",
+    "nl": "Wijzigen of wissen"
+  },
+  "interfaceWhatShouldVisitorsDoFirstBringA": {
+    "en": [
+      "What should visitors do first?",
+      "Bring a link to one page. We’ll find the next step a customer can take from there."
+    ],
+    "nl": [
+      "Wat moet je bezoeker eerst doen?",
+      "Neem één pagina mee. We bekijken welke stap je klant daar kan zetten."
+    ]
+  },
+  "interfaceWhatDoYouSellBringOneProduct": {
+    "en": [
+      "What do you sell?",
+      "Bring one product with its sizes, options and delivery rules. We’ll trace the order from selection to checkout."
+    ],
+    "nl": [
+      "Wat verkoop je?",
+      "Neem een product met maten, opties en bezorgregels mee. We volgen de bestelling tot aan de kassa."
+    ]
+  },
+  "interfaceHowDoYouPlanAVisitBring": {
+    "en": [
+      "How do you plan a visit?",
+      "Bring your service list and the calendar you use. We’ll check what happens when an appointment changes."
+    ],
+    "nl": [
+      "Hoe plan je een afspraak?",
+      "Neem je behandelingen en agenda mee. We kijken wat er gebeurt als een afspraak wijzigt."
+    ]
+  },
+  "interfaceWhatBelongsInThePriceBringYour": {
+    "en": [
+      "What belongs in the price?",
+      "Bring your estimate. We’ll separate the essentials from what can wait."
+    ],
+    "nl": [
+      "Wat zit er in de prijs?",
+      "Neem je raming mee. We bekijken wat nu nodig is en wat kan wachten."
+    ]
+  },
+  "interfaceWhoFollowsUpAQuoteBringA": {
+    "en": [
+      "Who follows up a quote?",
+      "Bring a blank quote form. We’ll follow it from the first request to the call back."
+    ],
+    "nl": [
+      "Wie volgt de offerte op?",
+      "Neem een leeg offerteformulier mee. We lopen de stappen tot het terugbellen door."
+    ]
+  },
+  "interfaceWhereDoYourCustomersFindYouShare": {
+    "en": [
+      "Where do your customers find you?",
+      "Share a link or describe your business in Haarlem. We’ll look at the route from the first search to the first enquiry."
+    ],
+    "nl": [
+      "Waar vinden klanten je?",
+      "Deel een link of vertel over je bedrijf in Haarlem. We volgen de route van zoekopdracht tot aanvraag."
+    ]
+  },
+  "interfaceGiveGuestsAMenuWithPricesAnd": {
+    "en": [
+      "Give guests a menu with prices and a direct way to reserve a table.",
+      "I use your shop’s order history to send reminders when buyers are ready to restock.",
+      "Collect job details and give each quote request a person to call back.",
+      "Let clients check the price and finish time before booking a treatment.",
+      "Show your work and give prospective clients a clear route to a first call.",
+      "Bring new enquiries to the right person and keep the next step visible.",
+      "Show drivers the cost of the work and ask before adding repairs."
+    ],
+    "nl": [
+      "Geef gasten een menukaart met prijzen en laat ze direct reserveren.",
+      "Ik gebruik de bestelhistorie van je webshop om klanten te mailen als hun voorraad bijna op is.",
+      "Verzamel de klusgegevens en wijs elke aanvraag toe aan iemand die terugbelt.",
+      "Laat klanten vóór het boeken de prijs en eindtijd van een behandeling zien.",
+      "Laat je werk zien en geef klanten een directe route naar een eerste gesprek.",
+      "Breng aanvragen bij de juiste persoon en houd zicht op de volgende stap.",
+      "Laat de kosten van het werk zien en vraag eerst akkoord voor extra reparaties."
+    ]
+  },
+  "interfaceOpenExample": {
+    "en": "Open example",
+    "nl": "Open voorbeeld"
+  },
+  "interfaceAReservationLinkCanGoOnA": {
+    "en": [
+      "A reservation link can go on a single page. A custom table planner and licences are quoted separately.",
+      "Start with the product pages. Catalogue setup, checkout, payments and shipping rules need a separate quote.",
+      "Start with a form. Connecting your CRM and automating callbacks has its own scope.",
+      "A booking link works with an existing calendar. A custom treatment selector and licences are separate.",
+      "Use a work gallery and a link to your calendar. We’ll confirm the image and page count.",
+      "Start with the questions your customers ask. We’ll scope any inbox connections separately.",
+      "Start with a request form. A live repair calculator and approval flow need a separate quote."
+    ],
+    "nl": [
+      "Een reserveringslink past op één pagina. Een tafelplanner op maat en licenties kosten extra.",
+      "Begin bij de productpagina’s. Catalogus, betaling en bezorgregels vragen een aparte offerte.",
+      "Begin met een formulier. CRM en automatische opvolging bespreken we apart.",
+      "Een boekingslink kan naar je bestaande agenda. Een keuzemenu op maat en licenties zijn apart.",
+      "Laat je werk zien met een link naar je agenda. We bepalen samen het aantal beelden en pagina’s.",
+      "Begin bij de vragen van je klanten. Koppelingen met je inbox bespreken we apart.",
+      "Begin met een aanvraagformulier. Een calculator en goedkeuring op maat kosten extra."
+    ]
+  },
+  "interfaceOneOfferAndOneWayToGet": {
+    "en": [
+      "One offer and one way to get in touch",
+      "A quote request with a named owner and a reminder",
+      "A new identity, two workflows and a team walkthrough"
+    ],
+    "nl": [
+      "Eén aanbod en één contactmogelijkheid",
+      "Een offerteaanvraag met een eigenaar en een herinnering",
+      "Een nieuwe huisstijl, twee processen en uitleg voor je team"
+    ]
+  },
+  "interfaceComparePackages": {
+    "en": "Compare packages",
+    "nl": "Vergelijk pakketten"
+  },
+  "interfaceEstimateAWebsiteOnly": {
+    "en": "Estimate a website only",
+    "nl": "Bereken alleen de website"
+  },
+  "interfaceAlsoConsidered": {
+    "en": "Also considered",
+    "nl": "Ook bekeken"
+  },
+  "interfaceOnce": {
+    "en": " once",
+    "nl": " eenmalig"
+  },
+  "interfaceSetupPlus": {
+    "en": " setup plus ",
+    "nl": " eenmalig plus "
+  },
+  "interfaceExcludingVATDomainAndExtraSoftwareAre": {
+    "en": " excluding VAT. Domain and extra software are separate.",
+    "nl": " exclusief btw. Domein en extra software zijn apart."
+  },
+  "interfaceNovemberMobileBookingLinkTestedOnA": {
+    "en": [
+      [
+        "November",
+        "Mobile booking link",
+        "Tested on a phone. The correct calendar opened.",
+        "Opening hours",
+        "Updated Saturday closing time on the homepage and contact page."
+      ],
+      [
+        "December",
+        "Holiday enquiries",
+        "A test enquiry reached the right inbox.",
+        "Holiday notice",
+        "Added holiday dates and the next day the team can respond."
+      ],
+      [
+        "January",
+        "Download link",
+        "The old catalogue still opened from the contact page.",
+        "Catalogue link",
+        "Replaced the link and tested the new file on a phone."
+      ]
+    ],
+    "nl": [
+      [
+        "November",
+        "Mobiele boekingslink",
+        "Op de telefoon opende de juiste agenda.",
+        "Openingstijden",
+        "De sluitingstijd op zaterdag is aangepast op de home- en contactpagina."
+      ],
+      [
+        "December",
+        "Aanvragen tijdens de feestdagen",
+        "Een testaanvraag kwam in de juiste inbox.",
+        "Vakantiemelding",
+        "Vakantiedata en de eerstvolgende werkdag toegevoegd."
+      ],
+      [
+        "Januari",
+        "Downloadlink",
+        "Op de contactpagina opende nog de oude catalogus.",
+        "Cataloguslink",
+        "De link vervangen en het nieuwe bestand op een telefoon getest."
+      ]
+    ]
+  },
+  "interfaceIllustrativeReport": {
+    "en": "Illustrative report · ",
+    "nl": "Voorbeeldrapport · "
+  },
+  "interfaceRequestAChangeKeepTheNewTime": {
+    "en": [
+      "Request a change",
+      "Keep the new time",
+      "Cancel this visit",
+      "Start again"
+    ],
+    "nl": [
+      "Tijd wijzigen",
+      "Nieuwe tijd kiezen",
+      "Afspraak annuleren",
+      "Opnieuw"
+    ]
+  },
+  "interfaceReviewOrderConfirmSampleOrderPrepareOrder": {
+    "en": [
+      "Review order",
+      "Confirm sample order",
+      "Prepare order",
+      "Start again"
+    ],
+    "nl": [
+      "Controleer bestelling",
+      "Testbestelling bevestigen",
+      "Bestelling klaarmaken",
+      "Opnieuw"
+    ]
+  },
+  "interfaceKeepOriginal": {
+    "en": "Keep original",
+    "nl": "Oorspronkelijke tijd houden"
+  },
+  "interfaceAtTheEndOfTheDay": {
+    "en": "At the end of <em>the day</em>",
+    "nl": "Aan het einde van <em>de dag</em>"
+  },
+  "interfaceEstimateTheTimeSpentCopyingDetailsAssigning": {
+    "en": "Estimate the time spent copying details, assigning requests and setting reminders. Adjust the assumptions to match your day.",
+    "nl": "Schat de tijd voor overtypen, toewijzen en herinneringen. Pas het voorbeeld aan jouw werkdag aan."
+  },
+  "interfaceRequestsPerDay": {
+    "en": "Requests per day",
+    "nl": "Aanvragen per dag"
+  },
+  "interfaceMinutesSavedPerRequest": {
+    "en": "Minutes saved per request",
+    "nl": "Minuten bespaard per aanvraag"
+  },
+  "interfaceIllustrationBasedOnYourInputsReviewAnd": {
+    "en": "Illustration based on your inputs. Review and calls still take time.",
+    "nl": "Rekenvoorbeeld op basis van je invoer. Controle en bellen blijven nodig."
+  },
+  "interfaceMinPerDay": {
+    "en": " min per day",
+    "nl": " min per dag"
+  },
+  "interfaceMinInFiveDays": {
+    "en": " min in five days",
+    "nl": " min in vijf dagen"
+  },
+  "interfaceOpenNoRevenueConfirmedAQuestionIs": {
+    "en": [
+      "Open · no revenue confirmed.",
+      "A question is waiting. The reminder is paused.",
+      "Approved work · schedule the installation. Payment is still outstanding.",
+      "Closed · no follow-up due."
+    ],
+    "nl": [
+      "Open · nog geen omzet bevestigd.",
+      "De klant heeft een vraag. De herinnering staat stil.",
+      "Akkoord · plan de installatie. De betaling staat nog open.",
+      "Gesloten · geen opvolging nodig."
+    ]
+  },
+  "interfaceWhatSStillOpen": {
+    "en": "What’s still open?",
+    "nl": "Wat staat er nog open?"
+  },
+  "interfaceQuotesAwaitingAReply": {
+    "en": "Quotes awaiting a reply",
+    "nl": "Openstaande offertes"
+  },
+  "interfaceAverageQuote": {
+    "en": "Average quote (€)",
+    "nl": "Gemiddelde offerte (€)"
+  },
+  "interfaceAwaitingADecisionExampleNotRevenue": {
+    "en": " awaiting a decision · example, not revenue",
+    "nl": " in afwachting · voorbeeld, geen omzet"
+  },
+  "interfaceEnterTwoNonNegativeWholeNumbers": {
+    "en": "Enter two non-negative whole numbers.",
+    "nl": "Vul twee positieve gehele getallen of nul in."
+  },
+  "interfaceYourWebsiteBookingFormWebshopQuoteForm": {
+    "en": [
+      "Your website",
+      "Booking form",
+      "Webshop",
+      "Quote form"
+    ],
+    "nl": [
+      "Je website",
+      "Boekingsformulier",
+      "Webshop",
+      "Offerteformulier"
+    ]
+  },
+  "interfaceFrom": {
+    "en": "From",
+    "nl": "Van"
+  },
+  "interfaceTo": {
+    "en": "To",
+    "nl": "Naar"
+  },
+  "interfaceIllustrativeRouteAccessFieldsAndCompatibilityNeed": {
+    "en": "Illustrative route. Access, fields and compatibility need checking.",
+    "nl": "Voorbeeldroute. Toegang, velden en compatibiliteit worden eerst gecontroleerd."
+  },
+  "interfaceWhatIfNobodyPicksItUp": {
+    "en": "What if nobody picks it up?",
+    "nl": "Wat als niemand reageert?"
+  },
+  "interfaceAssignTheRequest": {
+    "en": "Assign the request",
+    "nl": "Aanvraag toewijzen"
+  },
+  "interfaceMonday0900NoOwnerNoCallback": {
+    "en": " · Monday, 09:00. No owner, no callback scheduled.",
+    "nl": " · Maandag, 09.00 uur. Geen eigenaar, geen belafspraak."
+  },
+  "interfaceNowHasATaskToCall": {
+    "en": " now has a task to call ",
+    "nl": " krijgt de taak om "
+  },
+  "interfaceTodayTheOpenRequestStaysVisibleUntil": {
+    "en": " today. The open request stays visible until it’s handled.",
+    "nl": " vandaag te bellen. De aanvraag blijft zichtbaar tot die is afgehandeld."
+  },
+  "interfaceYourFormCheck": {
+    "en": "Your form check",
+    "nl": "Je formuliercontrole"
+  },
+  "interfaceChecked": {
+    "en": "checked",
+    "nl": "gecontroleerd"
+  },
+  "interfaceStartWithOneCallback": {
+    "en": "Start with one callback",
+    "nl": "Begin met één terugbeltaak"
+  },
+  "interfaceNeedsToFollowUpWith": {
+    "en": " needs to follow up with ",
+    "nl": " moet contact opnemen met "
+  },
+  "interfaceFindTheQuoteCheckTheNotesAnd": {
+    "en": ". Find the quote, check the notes and complete the task. This is a simulation.",
+    "nl": ". Zoek de offerte, bekijk de notities en rond de taak af. Dit is een simulatie."
+  },
+  "interfaceOpen": {
+    "en": "Open ",
+    "nl": "Open "
+  },
+  "interfaceGiveEveryGuestASeatFromFirst": {
+    "en": [
+      [
+        "Give every",
+        "guest",
+        "a seat"
+      ],
+      [
+        "Turn one order",
+        "into",
+        "the next"
+      ],
+      [
+        "Follow up",
+        "every",
+        "quote"
+      ],
+      [
+        "Turn a new",
+        "look into",
+        "a visit"
+      ],
+      [
+        "Turn your",
+        "work into",
+        "new briefs"
+      ],
+      [
+        "Turn questions",
+        "into",
+        "enquiries"
+      ],
+      [
+        "From estimate",
+        "to",
+        "approval"
+      ]
+    ],
+    "nl": [
+      [
+        "Geef elke",
+        "gast",
+        "een plek"
+      ],
+      [
+        "Maak van",
+        "kopers",
+        "vaste klanten"
+      ],
+      [
+        "Volg elke",
+        "offerte",
+        "op"
+      ],
+      [
+        "Van nieuw",
+        "kapsel naar",
+        "afspraak"
+      ],
+      [
+        "Van je werk",
+        "naar nieuwe",
+        "opdrachten"
+      ],
+      [
+        "Van vragen",
+        "naar",
+        "aanvragen"
+      ],
+      [
+        "Van offerte",
+        "naar",
+        "akkoord"
+      ]
+    ]
+  },
+  "interfaceReservationsOnlineOrdersQuoteFollowUpSalon": {
+    "en": [
+      "reservations",
+      "online orders",
+      "quote follow-up",
+      "salon bookings",
+      "your next brief",
+      "customer questions",
+      "repair approvals"
+    ],
+    "nl": [
+      "reserveringen",
+      "online bestellingen",
+      "offertes opvolgen",
+      "salonafspraken",
+      "je volgende opdracht",
+      "klantvragen",
+      "akkoord op reparaties"
+    ]
+  },
+  "interfaceHowDoYouHandleATableRequest": {
+    "en": [
+      "How do you handle a table request when the dining room is busy?",
+      "What does your team check before promising a delivery date?",
+      "Which details does your team need before visiting a property?",
+      "Which treatments change the end time of an appointment?",
+      "What do you need to see before quoting for a brief?",
+      "Which question takes the longest to answer?",
+      "When does the workshop need the driver’s approval?"
+    ],
+    "nl": [
+      "Hoe behandel je een reservering als de zaak vol zit?",
+      "Wat controleer je voordat je een bezorgdatum belooft?",
+      "Welke gegevens heb je nodig voor een huisbezoek?",
+      "Welke behandelingen veranderen de eindtijd van een afspraak?",
+      "Wat wil je weten voordat je een offerte maakt?",
+      "Welke vraag kost je de meeste tijd?",
+      "Wanneer heeft de werkplaats toestemming van de klant nodig?"
+    ]
+  },
+  "interfaceFromACallToATableRestaurant": {
+    "en": [
+      [
+        "From a call to a table",
+        "Restaurant in Haarlem",
+        "Call for our menu and prices.",
+        "Check the price of dinner, then reserve a table.",
+        "A menu you can scan",
+        "Compare dishes and prices without opening a PDF.",
+        "Reserve directly from the menu.",
+        "Move from the selected dish to the booking."
+      ],
+      [
+        "From browsing to riding",
+        "Bike shop",
+        "Ask us which bikes we stock.",
+        "Find a ride, compare frames and choose a size.",
+        "A model worth remembering",
+        "The name anchors the photograph. The rider gives the bicycle its scale.",
+        "Compare models with a thumb, then choose the frame size.",
+        "The route leads from terrain to bike to basket."
+      ],
+      [
+        "From a call to a quote",
+        "Workshop",
+        "Call us about the cost.",
+        "APEX shows the same decision an installer needs. Collect job details and show what needs approval.",
+        "The price stays in sight",
+        "Separate the starting fee from optional work.",
+        "Check the scope before approving anything.",
+        "One estimate leads to a clear request."
+      ],
+      [
+        "From a look to a visit",
+        "Hair salon",
+        "Phone us for treatments and prices.",
+        "Choose a cut and see the price and finish time before booking.",
+        "A look with a name",
+        "The style name connects the portrait to the treatment, price and duration.",
+        "Browse a look, then choose a treatment with your thumb.",
+        "The booking starts with the look you chose."
+      ],
+      [
+        "From a portfolio to a brief",
+        "Design studio",
+        "Email us to ask about availability.",
+        "See how a visual catalogue turns a preference into a specific request.",
+        "A clear visual hierarchy",
+        "Give each piece a name and a clear next action.",
+        "Show one image at a time with room for its caption.",
+        "Take a preference into the next conversation."
+      ],
+      [
+        "From a question to a choice",
+        "Local business",
+        "Call us for more information.",
+        "See how Lardo answers a common question before anyone needs to call.",
+        "Answers at a glance",
+        "Keep names and prices easy to compare.",
+        "One tap moves from information to action.",
+        "Make the next step visible beside the answer."
+      ],
+      [
+        "From a noise to an estimate",
+        "Garage",
+        "Call the workshop for a price.",
+        "Choose work and check the estimate before giving approval.",
+        "Costs you can check",
+        "Align the price with the work and make the total easy to verify.",
+        "Make each service a generous tap target.",
+        "Review the estimate before making a request."
+      ]
+    ],
+    "nl": [
+      [
+        "Van bellen naar een tafel",
+        "Restaurant in Haarlem",
+        "Bel voor de kaart en prijzen.",
+        "Bekijk wat het diner kost en reserveer een tafel.",
+        "Een leesbare kaart",
+        "Vergelijk gerechten en prijzen zonder een pdf te openen.",
+        "Reserveer direct vanaf de kaart.",
+        "Ga van je gekozen gerecht naar de reservering."
+      ],
+      [
+        "Van kijken naar fietsen",
+        "Fietsenwinkel",
+        "Bel ons over de voorraad.",
+        "Bekijk de rit, vergelijk modellen en kies een maat.",
+        "Een herkenbaar model",
+        "De naam valt op in de foto. De fietser geeft het beeld schaal.",
+        "Vergelijk modellen en kies met je duim de framemaat.",
+        "Van terrein naar fiets naar winkelmand."
+      ],
+      [
+        "Van telefoontje naar offerte",
+        "Werkplaats",
+        "Bel ons voor de kosten.",
+        "APEX toont een keuze die installateurs herkennen. Verzamel de klusgegevens en laat zien wat akkoord vraagt.",
+        "De prijs blijft zichtbaar",
+        "Maak onderscheid tussen de basisprijs en extra werk.",
+        "Controleer de werkzaamheden voor je akkoord gaat.",
+        "Eén raming leidt tot een concrete aanvraag."
+      ],
+      [
+        "Van kapsel naar afspraak",
+        "Kapsalon",
+        "Bel voor behandelingen en prijzen.",
+        "Kies een kapsel en bekijk de prijs en eindtijd voor je boekt.",
+        "Een kapsel met een naam",
+        "De naam verbindt het portret met de behandeling, prijs en duur.",
+        "Bekijk een kapsel en kies met je duim een behandeling.",
+        "De boeking begint bij het gekozen kapsel."
+      ],
+      [
+        "Van portfolio naar briefing",
+        "Ontwerpstudio",
+        "Mail ons over de planning.",
+        "Bekijk hoe een visuele catalogus een voorkeur omzet in een concrete vraag.",
+        "Heldere volgorde",
+        "Geef elk werk een naam en een duidelijke vervolgstap.",
+        "Toon één beeld met ruimte voor het bijschrift.",
+        "Neem de voorkeur mee naar het gesprek."
+      ],
+      [
+        "Van vraag naar keuze",
+        "Lokaal bedrijf",
+        "Bel ons voor informatie.",
+        "Bekijk hoe Lardo de vraag beantwoordt voordat iemand hoeft te bellen.",
+        "Antwoorden in één oogopslag",
+        "Zet namen en prijzen naast elkaar.",
+        "Eén tik brengt je van informatie naar actie.",
+        "Laat de vervolgstap naast het antwoord zien."
+      ],
+      [
+        "Van geluid naar raming",
+        "Garage",
+        "Bel de werkplaats voor een prijs.",
+        "Kies het werk en controleer de raming voor je akkoord gaat.",
+        "Controleerbare kosten",
+        "Zet de prijs bij het werk en maak het totaal duidelijk.",
+        "Maak van elke dienst een ruim tikvlak.",
+        "Controleer de raming voor je een aanvraag doet."
+      ]
+    ]
+  },
+  "interfaceConceptComparison": {
+    "en": "Concept comparison · ",
+    "nl": "Conceptvergelijking · "
+  },
+  "interfaceWelcome": {
+    "en": "Welcome",
+    "nl": "Welkom"
+  },
+  "interfaceHomeServicesContact": {
+    "en": "Home     Services     Contact",
+    "nl": "Home     Diensten     Contact"
+  },
+  "interfaceThePhonePreviewUsesASmallerImage": {
+    "en": "The phone preview uses a smaller image. Open the full website when you want to explore it.",
+    "nl": "De mobiele weergave gebruikt een kleinere afbeelding. Open de hele website om verder te kijken."
+  },
+  "interfaceOneClearNextStep": {
+    "en": "One clear next step",
+    "nl": "Eén duidelijke vervolgstap"
+  },
+  "interfaceWhatYouTakeAway": {
+    "en": "What you take away",
+    "nl": "Wat je meekrijgt"
+  },
+  "interfaceForAStandaloneSiteYouKeepThe": {
+    "en": "For a standalone site you keep the source files and choose your own hosting. This sample handover lists what to check before you take the site live.",
+    "nl": "Bij een losse website krijg je de bronbestanden en kies je zelf de hosting. Deze voorbeeldlijst helpt je de overdracht te controleren."
+  },
+  "interfaceSaveTheHandoverChecklist": {
+    "en": "Save the handover checklist",
+    "nl": "Bewaar de overdrachtslijst"
+  },
+  "interfaceFlowtusStandaloneSiteReviewMobileAndDesktop": {
+    "en": "Flowtus · Standalone site\n□ Review mobile and desktop pages\n□ Test contact links\n□ Receive source files and assets\n□ Check hosting and domain access\n□ Agree who handles edits and backups",
+    "nl": "Flowtus · Losse website\n□ Controleer mobiel en desktop\n□ Test contactlinks\n□ Ontvang bronbestanden en media\n□ Controleer toegang tot hosting en domein\n□ Spreek af wie wijzigingen en back-ups verzorgt"
+  },
+  "interfaceLetSTalkAbout": {
+    "en": "Let’s talk about ",
+    "nl": "Laten we praten over "
+  },
+  "interfaceBringOneExampleAndWeLlTrace": {
+    "en": "Bring one example and we’ll trace the next step together.",
+    "nl": "Neem één voorbeeld mee, dan bekijken we samen de volgende stap."
+  },
+  "interfaceForYourBusiness": {
+    "en": "For your business",
+    "nl": "Voor je bedrijf"
+  },
+  "interfaceStartWith": {
+    "en": "Start with ",
+    "nl": "Begin met "
+  },
+  "interfaceLardoCanWeEatFor42Each": {
+    "en": [
+      [
+        "Lardo",
+        "Can we eat for €42 each?",
+        "A three-course menu is €42 per guest. Drinks are extra.",
+        "Is there a table for six tonight?",
+        "Check the reservation calendar for six guests. I can’t hold a table.",
+        "Can you guarantee a nut-free meal?",
+        "The kitchen must check ingredients and cross-contact before you order."
+      ],
+      [
+        "Veloc",
+        "What does delivery cost?",
+        "Pickup is free. Delivery adds €39 to the basket.",
+        "Can I collect a size M today?",
+        "The team must check the model, size and stock before promising collection.",
+        "Can you exchange my frame?",
+        "The shop will review the frame and the exchange terms."
+      ],
+      [
+        "Installation team",
+        "What should I send for a quote?",
+        "Start with the type of installation, your postcode and a callback window.",
+        "Can you fit a heat pump next week?",
+        "A site check comes first. The planner confirms a date after that.",
+        "Can you approve a change in scope?",
+        "The installer checks the revised scope and sends a new price."
+      ],
+      [
+        "NÓRA",
+        "What does a cut and massage cost?",
+        "The total is €83 including VAT. Allow 75 minutes.",
+        "Can I come tomorrow at ten?",
+        "Only the calendar can confirm a slot. Check the treatment duration first.",
+        "Can I have my deposit back?",
+        "The salon will check your booking and cancellation terms."
+      ],
+      [
+        "Design studio",
+        "What belongs in a brief?",
+        "Include your goal, deliverables and ideal delivery date.",
+        "Could you shoot twelve products tomorrow?",
+        "The photographer must check studio access before agreeing a date.",
+        "Can I extend the usage rights?",
+        "The producer reviews the original licence and the new use."
+      ],
+      [
+        "Customer desk",
+        "How do I request a quote?",
+        "Describe what you need and when. Leave a way for the team to reply.",
+        "Can I book this week?",
+        "The team needs to check availability. I can’t reserve a slot here.",
+        "Can you change my agreement?",
+        "The account owner reviews your request before changing any terms."
+      ],
+      [
+        "APEX",
+        "How much is the inspection?",
+        "The example inspection starts at €49. Extra work needs approval.",
+        "Can you fit me in today?",
+        "The workshop needs to check the diary before confirming a time.",
+        "Can you approve the extra repair?",
+        "The workshop confirms the revised price and asks the driver for approval."
+      ]
+    ],
+    "nl": [
+      [
+        "Lardo",
+        "Kunnen we voor €42 per persoon eten?",
+        "Drie gangen kosten €42 per persoon. Drankjes komen erbij.",
+        "Is er vanavond plek voor zes?",
+        "Controleer de agenda voor zes gasten. Ik kan geen tafel vasthouden.",
+        "Kunnen jullie een notenvrije maaltijd garanderen?",
+        "De keuken controleert eerst ingrediënten en kruisbesmetting."
+      ],
+      [
+        "Veloc",
+        "Wat kost bezorgen?",
+        "Ophalen is gratis. Bezorgen kost €39 extra.",
+        "Kan ik maat M vandaag ophalen?",
+        "Het team controleert model, maat en voorraad.",
+        "Kan ik mijn frame ruilen?",
+        "De winkel bekijkt het frame en de ruilvoorwaarden."
+      ],
+      [
+        "Installatiebedrijf",
+        "Wat is nodig voor een offerte?",
+        "Vermeld het type installatie, je postcode en een terugbelmoment.",
+        "Kan de warmtepomp volgende week geplaatst worden?",
+        "Na een locatiecheck bevestigt de planner een datum.",
+        "Kun je meerwerk goedkeuren?",
+        "De installateur controleert het meerwerk en stuurt een nieuwe prijs."
+      ],
+      [
+        "NÓRA",
+        "Wat kosten knippen en een massage?",
+        "Samen €83 inclusief btw. Reken op 75 minuten.",
+        "Kan ik morgen om tien uur?",
+        "Alleen de agenda kan een plek bevestigen. Controleer eerst de behandelduur.",
+        "Kan ik mijn aanbetaling terugkrijgen?",
+        "De salon bekijkt de boeking en annuleringsvoorwaarden."
+      ],
+      [
+        "Ontwerpstudio",
+        "Wat zet ik in een briefing?",
+        "Vermeld doel, gewenste bestanden en opleverdatum.",
+        "Kun je morgen twaalf producten fotograferen?",
+        "De fotograaf controleert eerst of de studio beschikbaar is.",
+        "Kan ik de gebruiksrechten uitbreiden?",
+        "De producent bekijkt de licentie en het gewenste gebruik."
+      ],
+      [
+        "Klantenservice",
+        "Hoe vraag ik een offerte aan?",
+        "Vertel wat je nodig hebt, wanneer en hoe we je kunnen bereiken.",
+        "Kan ik deze week terecht?",
+        "Het team controleert de agenda. Ik kan hier geen plek reserveren.",
+        "Kun je de overeenkomst wijzigen?",
+        "De contactpersoon bekijkt je verzoek voordat de afspraken veranderen."
+      ],
+      [
+        "APEX",
+        "Wat kost de controle?",
+        "De voorbeeldcontrole begint bij €49. Extra werk vraagt akkoord.",
+        "Kan ik vandaag terecht?",
+        "De werkplaats controleert eerst de agenda.",
+        "Kun je de extra reparatie goedkeuren?",
+        "De werkplaats bevestigt de nieuwe prijs en vraagt de bestuurder om akkoord."
+      ]
+    ]
+  },
+  "interfaceAsk": {
+    "en": "Ask ",
+    "nl": "Vraag het aan "
+  },
+  "interfaceScriptedExampleTryAPriceOrTiming": {
+    "en": "Scripted example. Try a price or timing question, then see when a person takes over.",
+    "nl": "Fictief gesprek. Probeer een vraag over prijs of planning en bekijk wanneer een medewerker het overneemt."
+  },
+  "interfaceExample": {
+    "en": " · Example",
+    "nl": " · Voorbeeld"
+  },
+  "interfaceSampleInboxAssignedTo": {
+    "en": "Sample inbox · Assigned to ",
+    "nl": "Voorbeeldinbox · Voor "
+  },
+  "interfaceWebsiteBookingsShopCRMAutomationIntegrations": {
+    "en": [
+      "Website",
+      "Bookings",
+      "Shop",
+      "CRM",
+      "Automation",
+      "Integrations"
+    ],
+    "nl": [
+      "Website",
+      "Boekingen",
+      "Webshop",
+      "CRM",
+      "Automatisering",
+      "Koppelingen"
+    ]
+  },
+  "interfaceQuoteFlow": {
+    "en": "Quote flow",
+    "nl": "Offertetraject"
+  },
+  "interfaceATimeIsRequestedTheCalendarChecks": {
+    "en": "A time is requested. The calendar checks availability.",
+    "nl": "Een tijd wordt aangevraagd. De agenda controleert de beschikbaarheid."
+  },
+  "interfaceTheShopShowsTheBasketAndDelivery": {
+    "en": "The shop shows the basket and delivery total.",
+    "nl": "De winkel toont het mandje inclusief bezorging."
+  },
+  "interfaceTheFormPassesTheDetailsToThe": {
+    "en": "The form passes the details to the team.",
+    "nl": "Het formulier geeft de gegevens door aan het team."
+  },
+  "interfaceTheAssistantAnswersFromApprovedInformation": {
+    "en": "The assistant answers from approved information.",
+    "nl": "De assistent antwoordt met goedgekeurde informatie."
+  },
+  "interfaceTheVisitorRecognisesTheBusiness": {
+    "en": "The visitor recognises the business.",
+    "nl": "De bezoeker herkent het bedrijf."
+  },
+  "interfaceTheCustomerOpensTheWebsite": {
+    "en": "The customer opens the website.",
+    "nl": "De klant opent de website."
+  },
+  "interfaceAnIssueGoesToTheSupportQueue": {
+    "en": "An issue goes to the support queue.",
+    "nl": "Een vraag komt bij support binnen."
+  },
+  "interfaceTheTeamCanSeeTheRequest": {
+    "en": "The team can see the request.",
+    "nl": "Het team ziet de aanvraag."
+  },
+  "interfaceADeliveryCheckRuns": {
+    "en": "A delivery check runs.",
+    "nl": "De verzending wordt gecontroleerd."
+  },
+  "interfaceACustomerOpensYourOffer": {
+    "en": "A customer opens your offer.",
+    "nl": "Een klant bekijkt je aanbod."
+  },
+  "interfaceAnUnansweredRequestTriggersAReminder": {
+    "en": "An unanswered request triggers a reminder.",
+    "nl": "Een onbeantwoorde aanvraag activeert een herinnering."
+  },
+  "interfaceAColleagueTakesOwnershipOfTheRequest": {
+    "en": "A colleague takes ownership of the request.",
+    "nl": "Een collega pakt de aanvraag op."
+  },
+  "interfaceExample2": {
+    "en": "Example ",
+    "nl": "Voorbeeld "
+  },
+  "interfaceChooseAtLeastOneService": {
+    "en": "Choose at least one service.",
+    "nl": "Kies minstens één dienst."
+  },
+  "interfaceFictionalExampleChangeAnyServiceToTry": {
+    "en": "Fictional example. Change any service to try another setup.",
+    "nl": "Fictief voorbeeld. Wijzig een dienst om een andere opzet te testen."
+  },
+  "interfaceFollowACustomer": {
+    "en": "Follow a customer →",
+    "nl": "Volg een klant →"
+  },
+  "interfaceStartOver": {
+    "en": "Start over ↺",
+    "nl": "Opnieuw ↺"
+  },
+  "interfaceNextStep": {
+    "en": "Next step →",
+    "nl": "Volgende stap →"
+  },
+  "interfaceExclVAT2": {
+    "en": "Excl. VAT",
+    "nl": "Excl. btw"
+  },
+  "interfaceExample3": {
+    "en": "Example · ",
+    "nl": "Voorbeeld · "
+  },
+  "interfaceWebsiteOrQuoteWorkflow": {
+    "en": "Website or quote workflow?",
+    "nl": "Website of offertetraject?"
+  },
+  "interfaceCalculateTheWebsitePrice": {
+    "en": "Calculate the website price",
+    "nl": "Bereken de websiteprijs"
+  },
+  "interfaceExploreQuoteFollowUp": {
+    "en": "Explore quote follow-up",
+    "nl": "Bekijk het offertetraject"
+  },
+  "interfaceOnePage": {
+    "en": "One page",
+    "nl": "Eén pagina"
+  },
+  "interfaceComplete": {
+    "en": "Complete",
+    "nl": "Compleet"
+  },
+  "interfaceYearOneFrom2": {
+    "en": "Year one from ",
+    "nl": "Eerste jaar vanaf "
+  },
+  "interfaceInstallerSalonStudioRestaurantShopGarage": {
+    "en": [
+      "Installer",
+      "Salon",
+      "Studio",
+      "Restaurant",
+      "Shop",
+      "Garage"
+    ],
+    "nl": [
+      "Installateur",
+      "Salon",
+      "Studio",
+      "Restaurant",
+      "Winkel",
+      "Garage"
+    ]
+  },
+  "interfaceSendAReceiptAssignTheEnquiryPrepare": {
+    "en": [
+      "Send a receipt",
+      "Assign the enquiry",
+      "Prepare a quote",
+      "Check for a reply",
+      "Call "
+    ],
+    "nl": [
+      "Bevestiging sturen",
+      "Aanvraag toewijzen",
+      "Offerte opstellen",
+      "Antwoord controleren",
+      "Bel "
+    ]
+  },
+  "interfaceNowItSYourTurn": {
+    "en": "Now it’s <em>your turn</em>",
+    "nl": "Nu ben <em>jij aan zet</em>"
+  },
+  "interfaceNewEnquiry": {
+    "en": "New enquiry",
+    "nl": "Nieuwe aanvraag"
+  },
+  "interfaceReceiptSent": {
+    "en": "Receipt sent",
+    "nl": "Bevestiging verstuurd"
+  },
+  "interfaceAssignedTo": {
+    "en": "Assigned to ",
+    "nl": "Toegewezen aan "
+  },
+  "interfaceQuoteSentBy": {
+    "en": "Quote sent by ",
+    "nl": "Offerte van "
+  },
+  "interfaceCallBackToday": {
+    "en": " · Call back today",
+    "nl": " · Vandaag terugbellen"
+  },
+  "interfaceWebsiteForm": {
+    "en": "Website form",
+    "nl": "Websiteformulier"
+  },
+  "interfaceEmail": {
+    "en": "Email",
+    "nl": "E-mail"
+  },
+  "interfaceInbox": {
+    "en": "Inbox",
+    "nl": "Inbox"
+  },
+  "interfaceAcknowledged": {
+    "en": "Acknowledged",
+    "nl": "Ontvangen"
+  },
+  "interfaceInProgress": {
+    "en": "In progress",
+    "nl": "In behandeling"
+  },
+  "interfaceAwaitingReply": {
+    "en": "Awaiting reply",
+    "nl": "Wacht op reactie"
+  },
+  "interfaceDueToday": {
+    "en": "Due today",
+    "nl": "Vandaag"
+  },
+  "interfaceOpenTheRecordFor": {
+    "en": "Open the record for ",
+    "nl": "Open het dossier van "
+  },
+  "interfacePickUpTheConversationWith": {
+    "en": "Pick up the conversation with ",
+    "nl": "Neem het gesprek met "
+  },
+  "interfaceOpenTheSampleQuoteCheckTheNotes": {
+    "en": ". Open the sample quote, check the notes and complete the callback. Changes stay in this preview.",
+    "nl": " over. Bekijk de voorbeeldofferte en de notities en rond de terugbeltaak af. Wijzigingen blijven in dit voorbeeld."
+  },
+  "interfaceSentTheQuoteCheckTheNotesOpen": {
+    "en": " sent the quote. Check the notes, open the callback task and mark it complete after your simulated call.",
+    "nl": " heeft de offerte gestuurd. Lees de notities en rond de terugbeltaak af na het oefengesprek."
+  },
+  "interfaceTryACallback": {
+    "en": "Try a callback",
+    "nl": "Oefen een terugbeltaak"
+  },
+  "interfaceTableFor": {
+    "en": "Table for ",
+    "nl": "Tafel voor "
+  },
+  "interfaceRoadAllRoadAero": {
+    "en": [
+      "Road",
+      "All-road",
+      "Aero"
+    ],
+    "nl": [
+      "Weg",
+      "Allroad",
+      "Aero"
+    ]
+  },
+  "interfaceStart0930ReadyAt": {
+    "en": "Start 09:30   ·   Ready at ",
+    "nl": "Start 09:30   ·   Klaar om "
+  },
+  "interfaceService": {
+    "en": "Service",
+    "nl": "Onderhoud"
+  },
+  "interfaceDiagnostics": {
+    "en": "Diagnostics",
+    "nl": "Diagnose"
+  },
+  "interfaceInspection": {
+    "en": "Inspection",
+    "nl": "Keuring"
+  },
+  "interfaceByHand": {
+    "en": "By hand",
+    "nl": "Handmatig"
+  },
+  "interfaceWithFlowtus": {
+    "en": "With Flowtus",
+    "nl": "Met Flowtus"
+  },
+  "interfaceToCallTomorrowAt1000": {
+    "en": " to call tomorrow at 10:00",
+    "nl": " belt morgen om 10.00 uur"
+  },
+  "interfaceAssignedTo2": {
+    "en": "Assigned to ",
+    "nl": "Voor "
+  },
+  "interfaceVisitReminder": {
+    "en": "Visit reminder",
+    "nl": "Afspraakherinnering"
+  },
+  "interfaceAfterConfirmationNoorGetsAReminderWith": {
+    "en": "After confirmation, Noor gets a reminder with the appointment time.",
+    "nl": "Na bevestiging krijgt Noor een herinnering met de afspraaktijd."
+  },
+  "interfacePreviewAppointmentConfirmation": {
+    "en": "Preview appointment confirmation",
+    "nl": "Bekijk de afspraakbevestiging"
+  },
+  "interfacePreviewBasket": {
+    "en": "Preview basket",
+    "nl": "Bekijk winkelmand"
+  },
+  "interfaceScalpMassage": {
+    "en": "Scalp massage",
+    "nl": "Hoofdmassage"
+  },
+  "interfaceFictionalExampleNothingHasBeenBookedOr": {
+    "en": "Fictional example. Nothing has been booked or ordered.",
+    "nl": "Fictief voorbeeld. Er is niets geboekt of besteld."
+  },
+  "interfaceSetupAndMonthlyCost": {
+    "en": "Setup and monthly cost",
+    "nl": "Eenmalige en maandelijkse kosten"
+  },
+  "interfaceMo2": {
+    "en": "/mo",
+    "nl": "/mnd"
+  },
+  "interfaceWebsiteInboxCRMTeamReminder": {
+    "en": [
+      "Website",
+      "Inbox",
+      "CRM",
+      "Team",
+      "Reminder"
+    ],
+    "nl": [
+      "Website",
+      "Inbox",
+      "CRM",
+      "Team",
+      "Herinnering"
+    ]
+  },
+  "interfaceExample4": {
+    "en": "Example",
+    "nl": "Voorbeeld"
+  },
+  "interfaceCanIComeInTomorrow": {
+    "en": "Can I come in tomorrow?",
+    "nl": "Kan ik morgen terecht?"
+  },
+  "interfaceSeeWhoAnswers": {
+    "en": "See who answers",
+    "nl": "Bekijk wie antwoordt"
+  },
+  "interfacePreviewHandover": {
+    "en": "Preview handover",
+    "nl": "Bekijk de overdracht"
+  },
+  "interfaceSalonInboxDepositQuestionLivChecksThe": {
+    "en": "Salon inbox · Deposit question. Liv checks the cancellation terms and replies to the client. Simulation only.",
+    "nl": "Salon · Vraag over de aanbetaling. Liv controleert de annuleringsvoorwaarden en beantwoordt de vraag. Alleen een simulatie."
+  },
+  "interfaceCouldYouSendAQuote": {
+    "en": "Could you send a quote?",
+    "nl": "Mag ik een offerte?"
+  },
+  "interfaceReceived": {
+    "en": "Received",
+    "nl": "Ontvangen"
+  },
+  "interfaceWeLlCallOnMonday": {
+    "en": "We’ll call on Monday",
+    "nl": "We bellen maandag"
+  },
+  "interfaceIRunFlowtusInHaarlemIBuild": {
+    "en": "I run Flowtus in Haarlem. I build websites and connect them to the systems your team uses every day.",
+    "nl": "Ik run Flowtus in Haarlem. Ik bouw websites en verbind ze met de systemen waar je team dagelijks mee werkt."
+  },
+  "interfaceMyFirstQuestionIsUsuallyCanYou": {
+    "en": "My first question is usually “Can you show me the last enquiry you received?” It tells me where the website helps and where someone still has to do the same work twice.",
+    "nl": "Mijn eerste vraag is meestal “Mag ik de laatste aanvraag zien?” Dan zie ik waar de website helpt en waar iemand nog dubbel werk doet."
+  },
+  "interfaceCheckTheMobileRouteExploreFormDesign": {
+    "en": [
+      "Check the mobile route",
+      "Explore form design",
+      "Trace the connection",
+      "Follow a request",
+      "See ongoing checks"
+    ],
+    "nl": [
+      "Bekijk de mobiele route",
+      "Bekijk formulieren",
+      "Volg de koppeling",
+      "Volg een aanvraag",
+      "Bekijk maandelijkse controles"
+    ]
+  },
+  "interfaceStillToCheck": {
+    "en": "Still to check",
+    "nl": "Nog controleren"
+  },
+  "interfaceSaveActionPlan": {
+    "en": "Save action plan",
+    "nl": "Bewaar actieplan"
+  },
+  "interfaceEmailOrBookACallImproveAn": {
+    "en": [
+      "Email or book a call",
+      "Improve an existing site",
+      "Test your form",
+      "Explore the work",
+      "Compare packages",
+      "Calculate your price",
+      "Plan your website",
+      "See a sample report",
+      "Check the scope"
+    ],
+    "nl": [
+      "Mail of plan een gesprek",
+      "Verbeter je bestaande site",
+      "Test je formulier",
+      "Bekijk het werk",
+      "Vergelijk pakketten",
+      "Bereken je prijs",
+      "Plan je website",
+      "Bekijk een voorbeeldrapport",
+      "Bekijk het onderhoud"
+    ]
+  },
+  "interfaceWhatWillWeCover": {
+    "en": "What will we cover?",
+    "nl": "Wat bespreken we?"
+  },
+  "interfaceWeLlTraceOneEnquirySeeWhere": {
+    "en": "We’ll trace one enquiry, see where the work slows down and agree on the smallest useful change. A link to your site is enough.",
+    "nl": "We volgen één aanvraag, kijken waar het werk vertraagt en bepalen de kleinste zinvolle verbetering. Een link naar je site is genoeg."
+  },
+  "interfacePreviousConcept": {
+    "en": "Previous concept",
+    "nl": "Vorig concept"
+  },
+  "interfaceNextConcept": {
+    "en": "Next concept",
+    "nl": "Volgend concept"
+  },
+  "interfaceDetailsFor": {
+    "en": "Details for ",
+    "nl": "Details voor "
+  },
+  "interfaceQuote": {
+    "en": "Quote",
+    "nl": "Offerte"
+  },
+  "interfaceFollowUp": {
+    "en": "Follow-up",
+    "nl": "Opvolging"
+  },
+  "interfaceIdentity": {
+    "en": "Identity",
+    "nl": "Huisstijl"
+  },
+  "interfaceWorkflows": {
+    "en": "Workflows",
+    "nl": "Processen"
+  },
+  "interfaceWorkflow": {
+    "en": "Workflow",
+    "nl": "Proces"
+  },
+  "interfaceReport": {
+    "en": "Report",
+    "nl": "Rapport"
+  },
+  "interfaceRecovery": {
+    "en": "Recovery",
+    "nl": "Herstel"
+  },
+  "interfaceReview": {
+    "en": "Review",
+    "nl": "Analyse"
+  },
+  "interfaceSystems": {
+    "en": "Systems",
+    "nl": "Systemen"
+  },
+  "interfaceRoadmap": {
+    "en": "Roadmap",
+    "nl": "Planning"
+  },
+  "interfaceMonths": {
+    "en": " months",
+    "nl": " maanden"
+  },
+  "interfaceWithCare": {
+    "en": " with care",
+    "nl": " met onderhoud"
+  },
+  "interfaceTotalOver": {
+    "en": "Total over ",
+    "nl": "Totaal voor "
+  },
+  "interfacePerMonthThereafter": {
+    "en": " per month thereafter",
+    "nl": " per maand daarna"
+  },
+  "interfaceNoMonthlyFeeFromFlowtus": {
+    "en": "No monthly fee from Flowtus",
+    "nl": "Geen maandelijkse kosten bij Flowtus"
+  },
+  "interfaceEstimateOnlyDomainAndExtraLicencesExcluded": {
+    "en": "Estimate only. Domain and extra licences excluded.",
+    "nl": "Indicatie. Domein en extra licenties zijn apart."
+  },
+  "interfaceProjectPlan": {
+    "en": "Project plan",
+    "nl": "Projectplan"
+  },
+  "interfaceWithMaintenance": {
+    "en": " with maintenance",
+    "nl": " met onderhoud"
+  },
+  "interfaceByQuote": {
+    "en": "By quote",
+    "nl": "Op aanvraag"
+  },
+  "interfaceFirstYearExclVAT": {
+    "en": " first year excl. VAT",
+    "nl": " eerste jaar excl. btw"
+  },
+  "interfaceChooseAnotherServiceOrChangeMaintenanceTo": {
+    "en": "Choose another service or change maintenance to compare. Saved on this page only.",
+    "nl": "Kies hierboven een andere dienst of wijzig het onderhoud. Alleen op deze pagina bewaard."
+  },
+  "interfaceAQuoteIsNeededToCompareCosts": {
+    "en": "A quote is needed to compare costs.",
+    "nl": "Vraag een offerte voor een prijsvergelijking."
+  },
+  "interfaceSameFirstYearPrice": {
+    "en": "Same first-year price.",
+    "nl": "Zelfde prijs in het eerste jaar."
+  },
+  "interfaceMore": {
+    "en": " more",
+    "nl": " meer"
+  },
+  "interfaceLess": {
+    "en": " less",
+    "nl": " minder"
+  },
+  "interfaceInYearOneExclVAT": {
+    "en": " in year one, excl. VAT.",
+    "nl": " in het eerste jaar, excl. btw."
+  },
+  "interfaceCostsExclVAT": {
+    "en": "Costs excl. VAT",
+    "nl": "Kosten excl. btw"
+  },
+  "interfaceSaved": {
+    "en": "Saved",
+    "nl": "Bewaard"
+  },
+  "interfaceCurrent": {
+    "en": "Current",
+    "nl": "Nu"
+  },
+  "interfaceService2": {
+    "en": "Service",
+    "nl": "Dienst"
+  },
+  "interfaceSetup2": {
+    "en": "Setup",
+    "nl": "Opstart"
+  },
+  "interfaceMonthly": {
+    "en": "Monthly",
+    "nl": "Per maand"
+  },
+  "interfaceYearOne": {
+    "en": "Year one",
+    "nl": "Jaar 1"
+  },
+  "interfaceFictionalDemo": {
+    "en": "Fictional demo",
+    "nl": "Fictieve demo"
+  },
+  "interfacePhone": {
+    "en": "Phone",
+    "nl": "Mobiel"
+  },
+  "interfaceCloseDemo": {
+    "en": "Close demo",
+    "nl": "Sluit demo"
+  },
+  "interfaceFullWidth": {
+    "en": "Full width",
+    "nl": "Volledige breedte"
+  },
+  "interfaceOpening": {
+    "en": "Opening ",
+    "nl": "Openen van "
+  },
+  "interfaceCutColourCare": {
+    "en": [
+      "Cut",
+      "Colour",
+      "Care"
+    ],
+    "nl": [
+      "Knippen",
+      "Kleuren",
+      "Verzorging"
+    ]
+  },
+  "interfaceFrom2": {
+    "en": "From ",
+    "nl": "Vanaf "
+  },
+  "interfaceBefore": {
+    "en": "% before, ",
+    "nl": "% voor, "
+  },
+  "interfaceAfter": {
+    "en": "% after",
+    "nl": "% na"
+  },
+  "interfaceTotal": {
+    "en": "Total ",
+    "nl": "Totaal "
+  },
+  "interfaceADriverRequestsAServiceCreateOne": {
+    "en": [
+      [
+        "A driver requests a service.",
+        "Create one record for Eva.",
+        "Sam gets a task to call Eva."
+      ],
+      [
+        "Eva asks about a second car.",
+        "Match the existing record.",
+        "Add the request to Eva’s history."
+      ],
+      [
+        "A driver requests a service.",
+        "Connection failed. Keep the request queued.",
+        "Alert Sam and retry once connected."
+      ]
+    ],
+    "nl": [
+      [
+        "Een klant vraagt een beurt aan.",
+        "Maak één dossier voor Eva.",
+        "Sam krijgt de taak Eva te bellen."
+      ],
+      [
+        "Eva vraagt naar een tweede auto.",
+        "Koppel aan het bestaande dossier.",
+        "Voeg de aanvraag toe aan Eva’s historie."
+      ],
+      [
+        "Een klant vraagt een beurt aan.",
+        "Geen verbinding. Bewaar de aanvraag.",
+        "Waarschuw Sam en probeer opnieuw na herstel."
+      ]
+    ]
+  },
+  "interfaceAQuoteForANewKitchenSend": {
+    "en": [
+      [
+        "A quote for a new kitchen.",
+        "Send a copy of the brief.",
+        "Sam checks dimensions and calls back."
+      ],
+      [
+        "A request for Friday morning.",
+        "Acknowledge the preferred time.",
+        "Liv checks availability before confirming."
+      ],
+      [
+        "A question about delivery.",
+        "Send the enquiry reference.",
+        "Robin checks the order and replies."
+      ]
+    ],
+    "nl": [
+      [
+        "Een offerte voor een keuken.",
+        "Stuur een kopie van de aanvraag.",
+        "Sam controleert de maten en belt."
+      ],
+      [
+        "Een verzoek voor vrijdagochtend.",
+        "Bevestig de ontvangst van de voorkeur.",
+        "Liv bekijkt de agenda voor de bevestiging."
+      ],
+      [
+        "Een vraag over levering.",
+        "Stuur het referentienummer.",
+        "Robin bekijkt de bestelling en reageert."
+      ]
+    ]
+  },
+  "interfaceADriverRequestsAService": {
+    "en": "A driver requests a service.",
+    "nl": "Een klant vraagt een beurt aan."
+  },
+  "interfaceCreateOneRecordFor": {
+    "en": "Create one record for ",
+    "nl": "Maak één dossier voor "
+  },
+  "interfaceGetsATaskToCall": {
+    "en": " gets a task to call ",
+    "nl": " krijgt een terugbeltaak voor "
+  },
+  "interfaceSendsMoreDetails": {
+    "en": " sends more details.",
+    "nl": " stuurt extra informatie."
+  },
+  "interfaceMatchTheExistingRecord": {
+    "en": "Match the existing record.",
+    "nl": "Zoek het bestaande dossier."
+  },
+  "interfaceAddTheMessageToTheHistory": {
+    "en": "Add the message to the history.",
+    "nl": "Voeg het bericht toe aan de historie."
+  },
+  "interfaceKeepTheRequestQueued": {
+    "en": "Keep the request queued.",
+    "nl": "Bewaar de aanvraag in de wachtrij."
+  },
+  "interfaceNotify": {
+    "en": "Notify ",
+    "nl": "Waarschuw "
+  },
+  "interfaceAndRetryAfterRecovery": {
+    "en": " and retry after recovery.",
+    "nl": " en probeer opnieuw na herstel."
+  },
+  "interfaceTeam": {
+    "en": "Team",
+    "nl": "Team"
+  },
+  "interfaceWebsiteCRMTeam": {
+    "en": [
+      "Website",
+      "CRM",
+      "Team"
+    ],
+    "nl": [
+      "Website",
+      "CRM",
+      "Team"
+    ]
+  },
+  "interfaceRequestReceiptFollowUp": {
+    "en": [
+      "Request",
+      "Receipt",
+      "Follow-up"
+    ],
+    "nl": [
+      "Aanvraag",
+      "Bevestiging",
+      "Opvolging"
+    ]
+  },
+  "interfaceConnectionRestoredOneRecordOneTaskFor": {
+    "en": "Connection restored. One record, one task for ",
+    "nl": "Verbinding hersteld. Eén dossier en één taak voor "
+  },
+  "interfaceSendExample": {
+    "en": "Send example",
+    "nl": "Verstuur voorbeeld"
+  },
+  "interfaceSeeTheNextAction": {
+    "en": "See the next action",
+    "nl": "Bekijk de volgende actie"
+  },
+  "interfaceRestoreAndRetry": {
+    "en": "Restore and retry",
+    "nl": "Herstel en probeer opnieuw"
+  },
+  "interfaceStartAgain": {
+    "en": "Start again",
+    "nl": "Opnieuw"
+  },
+  "interfaceSeparateLayers": {
+    "en": "Separate layers",
+    "nl": "Lagen uit elkaar"
+  },
+  "interfaceStackLayers": {
+    "en": "Stack layers",
+    "nl": "Lagen stapelen"
+  },
+  "interfaceCompareAllThree": {
+    "en": "Compare all three",
+    "nl": "Vergelijk alle drie"
+  },
+  "interfaceCloseComparison": {
+    "en": "Close comparison",
+    "nl": "Sluit vergelijking"
+  },
+  "interfaceNextCheck": {
+    "en": "Next check · ",
+    "nl": "Volgende stap · "
+  },
+  "interfaceAllFourChecksCompleteKeepTheTest": {
+    "en": "All four checks complete. Keep the test enquiry for your next review.",
+    "nl": "Alle vier controles voltooid. Bewaar de testaanvraag voor de volgende controle."
+  },
+  "interfaceChooseAnOption": {
+    "en": "Choose an option",
+    "nl": "Maak een keuze"
+  },
+  "interfaceNoMatchesTryAnotherSearch": {
+    "en": "No matches. Try another search.",
+    "nl": "Geen resultaten. Probeer een andere zoekterm."
+  },
+  "interfaceSearch": {
+    "en": "Search",
+    "nl": "Zoeken"
+  },
+  "interfaceIndicativePricesExcludingVAT": {
+    "en": "Indicative prices excluding VAT",
+    "nl": "Richtprijzen excl. btw"
+  },
+  "interfaceMonth": {
+    "en": " / month",
+    "nl": " per maand"
+  },
+  "interfaceNoMonthlyFee": {
+    "en": " · no monthly fee",
+    "nl": " · geen maandkosten"
+  },
+  "interfaceNewRequest": {
+    "en": "New request",
+    "nl": "Nieuwe aanvraag"
+  },
+  "interfaceCallEva": {
+    "en": "Call Eva",
+    "nl": "Eva bellen"
+  },
+  "interfacePropertyTypeMissingAskEvaBeforePreparing": {
+    "en": "Property type missing. Ask Eva before preparing the quote.",
+    "nl": "Woningtype ontbreekt. Vraag dit na voordat je een offerte maakt."
+  },
+  "interfaceOpenQuote": {
+    "en": "Open quote",
+    "nl": "Open offerte"
+  },
+  "interfaceCheckQuoteDecision": {
+    "en": "Check quote decision",
+    "nl": "Offerte nabellen"
+  },
+  "interfaceIn2WorkingDays1000": {
+    "en": "In 2 working days · 10:00",
+    "nl": "Over 2 werkdagen · 10:00"
+  },
+  "interfaceCheckForAReplyFromEvaBefore": {
+    "en": "Check for a reply from Eva before calling.",
+    "nl": "Controleer eerst of Eva al heeft gereageerd."
+  },
+  "interfaceQuestionReceived": {
+    "en": "Question received",
+    "nl": "Vraag ontvangen"
+  },
+  "interfaceAnswerQuestion": {
+    "en": "Answer question",
+    "nl": "Vraag beantwoorden"
+  },
+  "interfaceToday": {
+    "en": "Today",
+    "nl": "Vandaag"
+  },
+  "interfaceReminderStoppedAnswerTheQuestionAndAgree": {
+    "en": "Reminder stopped. Answer the question and agree a new date.",
+    "nl": "Herinnering gestopt. Beantwoord de vraag en spreek een nieuwe datum af."
+  },
+  "interfaceAccepted": {
+    "en": "Accepted",
+    "nl": "Akkoord"
+  },
+  "interfaceScheduleInstallation": {
+    "en": "Schedule installation",
+    "nl": "Installatie plannen"
+  },
+  "interfaceReminderStoppedConfirmTheSchedule": {
+    "en": "Reminder stopped. Confirm the schedule.",
+    "nl": "Herinnering gestopt. Bevestig de planning."
+  },
+  "interfaceDeclined": {
+    "en": "Declined",
+    "nl": "Afgewezen"
+  },
+  "interfaceClosed": {
+    "en": "Closed",
+    "nl": "Afgesloten"
+  },
+  "interfaceReminderStoppedNoFurtherAction": {
+    "en": "Reminder stopped. No further action.",
+    "nl": "Herinnering gestopt. Geen verdere actie."
+  },
+  "interfaceSampleQuote": {
+    "en": "Sample quote ",
+    "nl": "Fictieve offerte "
+  },
+  "interfaceSampleReceived": {
+    "en": "Sample received",
+    "nl": "Testaanvraag ontvangen"
+  },
+  "interfaceSendSampleRequest": {
+    "en": "Send sample request",
+    "nl": "Testaanvraag sturen"
+  },
+  "interfaceQuoteIDRequestDateInstallationPropertyType": {
+    "en": "Quote ID,Request date,Installation,Property type,Amount EUR,Owner,Status,Next action,Due date,Last reply,Reminder stopped",
+    "nl": "Offertenummer;Aanvraagdatum;Installatie;Woningtype;Bedrag EUR;Verantwoordelijk;Status;Volgende stap;Opvolgdatum;Laatste reactie;Herinnering gestopt"
+  },
+  "interfaceQuoteTrackerCsv": {
+    "en": "quote-tracker.csv",
+    "nl": "offerteoverzicht.csv"
+  },
+  "interfaceOnePageForASingleOfferAnd": {
+    "en": "One page for a single offer and a contact link.",
+    "nl": "Eén pagina voor één aanbod en een contactlink."
+  },
+  "interfaceUpToFivePagesYouHandleUpkeep": {
+    "en": "Up to five pages. You handle upkeep.",
+    "nl": "Tot vijf pagina’s. Je regelt zelf het onderhoud."
+  },
+  "interfaceUpToFivePagesLinkAndMobile": {
+    "en": "Up to five pages, link and mobile checks and 20 minutes of minor edits per month.",
+    "nl": "Tot vijf pagina’s, linkcontrole, mobiele controle en 20 minuten kleine wijzigingen per maand."
+  },
+  "interfaceIncludesEnquiryIntakeAndAFollowUp": {
+    "en": "Includes enquiry intake and a follow-up task assigned to a team member.",
+    "nl": "Inclusief intake en een opvolgtaak voor een medewerker."
+  },
+  "interfaceDifferenceExclVAT": {
+    "en": "Difference excl. VAT",
+    "nl": "Verschil excl. btw"
+  },
+  "interfaceIDLikeToDiscuss": {
+    "en": "I’d like to discuss ",
+    "nl": "Ik wil graag meer weten over "
+  },
+  "interfaceExclVAT3": {
+    "en": " excl. VAT).",
+    "nl": " excl. btw)."
+  },
+  "interfaceGetAProjectRecommendation": {
+    "en": "Get a project recommendation",
+    "nl": "Krijg advies over je project"
+  },
+  "interfaceCompareTwoWebsites": {
+    "en": "Compare two websites",
+    "nl": "Vergelijk twee websites"
+  },
+  "interfaceBuildYourOwnProject": {
+    "en": "Build your own project",
+    "nl": "Stel je project samen"
+  },
+  "interfaceARestaurantAShopAnInstallationFirm": {
+    "en": [
+      "a restaurant",
+      "a shop",
+      "an installation firm",
+      "a salon",
+      "a design studio",
+      "another business",
+      "a garage"
+    ],
+    "nl": [
+      "een restaurant",
+      "een winkel",
+      "een installatiebedrijf",
+      "een salon",
+      "een studio",
+      "een ander bedrijf",
+      "een garage"
+    ]
+  },
+  "interfaceBookATableOnlineRequestAQuote": {
+    "en": [
+      "book a table online",
+      "request a quote",
+      "make an appointment",
+      "order online",
+      "get a faster reply",
+      "book a call"
+    ],
+    "nl": [
+      "online reserveren",
+      "een offerte aanvragen",
+      "een afspraak boeken",
+      "online bestellen",
+      "sneller antwoord krijgen",
+      "een gesprek plannen"
+    ]
+  },
+  "interfaceGuests": {
+    "en": "guests",
+    "nl": "gasten"
+  },
+  "interfaceCustomers": {
+    "en": "customers",
+    "nl": "klanten"
+  },
+  "interfaceExampleSetup": {
+    "en": "Example setup",
+    "nl": "Voorbeeld"
+  },
+  "interfaceYourSetup": {
+    "en": "Your setup",
+    "nl": "Jouw keuze"
+  },
+  "interfaceHelpMeDecide": {
+    "en": "Help me decide",
+    "nl": "Help me kiezen"
+  },
+  "interfaceInYourProject": {
+    "en": "In your project ✓",
+    "nl": "In je project ✓"
+  },
+  "interfaceAddToProject": {
+    "en": "Add to project +",
+    "nl": "Toevoegen +"
+  },
+  "interfaceChooseYourServices": {
+    "en": "Choose your services",
+    "nl": "Kies je diensten"
+  },
+  "interfaceSelected": {
+    "en": " selected",
+    "nl": " gekozen"
+  },
+  "interfaceUseSuggestedSetup": {
+    "en": "Use suggested setup",
+    "nl": "Gebruik het advies"
+  },
+  "interfaceIRun": {
+    "en": "I run ",
+    "nl": "Ik heb "
+  },
+  "interfaceIWantCustomersTo": {
+    "en": "I want customers to ",
+    "nl": "Ik wil dat klanten "
+  },
+  "interfaceResume": {
+    "en": "Resume",
+    "nl": "Verder"
+  }
+}

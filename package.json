@@ -1,7 +1,9 @@
 {
   "name": "flowtus-review",
   "private": true,
-  "engines": {"node": "22.x"},
+  "engines": {
+    "node": "22.x"
+  },
   "scripts": {
     "build": "node build.mjs",
     "dev": "npm run build && npm run preview",
@@ -10,5 +12,9 @@
     "browser": "node tests/browser.mjs",
     "check": "npm test && npm run browser"
   },
-  "devDependencies": {"jsdom":"27.4.0","playwright":"1.66.1"}
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "jsdom": "27.4.0",
+    "playwright": "1.66.1"
+  }
 }

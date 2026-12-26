@@ -1,5 +1,6 @@
 import fs from 'node:fs';
-import {JSDOM} from 'jsdom';
+import {createHash} from 'node:crypto';
+import documentFor from './dom.cjs';
 import assert from 'node:assert/strict';
 import worker from '../dist/worker.mjs';
 import routes from '../dist/routes.json' with {type:'json'};
@@ -13,12 +14,18 @@ const graph=new Map();
 const pages=Object.keys(routes).filter(r=>routes[r].endsWith('.html'));
 assert.equal(pages.length,60);
 assert.equal(sitemap.length,48);
-assert.equal(Object.keys(routes).length,148);
+assert.equal(Object.keys(routes).length,220);
 assert(fs.existsSync('dist/NOTICE-REVIEW.txt'));
 for(const [path,file] of Object.entries(routes)){
-  assert.match(file,/^\/(?:art\/[a-z0-9-]+\.(?:webp|ttf)|samples\/(?:nl|en)\/(?:nora|apex|lardo|veloc)\.html|(?:nl|en)\/[a-z-]+\.html|[a-z-]+\.(?:css|js|woff2|svg)|robots\.txt|sitemap\.xml|geist-license\.txt)$/);
+  assert.match(file,/^\/(?:pages\/[a-z-]+\.(?:js|css)|art\/[a-z0-9-]+\.(?:webp|ttf|svg)|samples\/(?:nl|en)\/(?:nora|apex|lardo|veloc)\.html|(?:nl|en)\/[a-z-]+\.html|[a-z-]+\.(?:css|js|woff2|svg)|robots\.txt|sitemap\.xml|geist-license\.txt)$/);
   const preview=await worker.fetch(new Request('https://review.invalid'+path),env);
   assert.equal(preview.headers.get('x-robots-tag'),'noindex',path);
+  if(file.endsWith('.html')&&!path.startsWith('/samples/')){
+    const rule=site(path).match(/<style>([^<]+)<\/style>/)?.[1];
+    assert(rule?.includes('@view-transition'),path);
+    const digest=createHash('sha256').update(rule).digest('base64');
+    assert(preview.headers.get('content-security-policy').includes("'sha256-"+digest+"'"),path);
+  }
   if(file.endsWith('.ttf'))assert.equal(preview.headers.get('access-control-allow-origin'),'*');
   if(!/\.(webp|woff2|ttf)$/.test(file))
     assert.doesNotMatch(site(path),/\/Users\/|file:\/\/|BEGIN PRIVATE KEY|sk_live_|ghp_|\/\.env\b/,path);
@@ -27,7 +34,7 @@ for(const [path,file] of Object.entries(routes)){
 for(const path of pages){
   const html=site(path);
   assert.doesNotMatch(html,/\{\{\w+\}\}/,path);
-  const dom=new JSDOM(html,{url:'https://flowtus.net'+path});
+  const dom=documentFor(html,{url:'https://flowtus.net'+path});
   const d=dom.window.document,$=s=>d.querySelector(s),all=s=>[...d.querySelectorAll(s)];
   graph.set(path,[...d.links].filter(a=>a.origin==='https://flowtus.net').map(a=>a.pathname));
   for(const node of all('img[src],iframe[src],script[src],link[rel=stylesheet],link[rel=preload],link[rel=icon]')){

@@ -1,0 +1,230 @@
+{
+  "samplesYourTableDinnerPlannedYourMenuIs": {
+    "en": [
+      "Your table",
+      "Dinner planned",
+      "Your menu is a guide. You would order at the table."
+    ],
+    "nl": [
+      "Je tafel",
+      "Diner samengesteld",
+      "De keuken ontvangt je menukeuze pas als je aan tafel bestelt."
+    ]
+  },
+  "samplesOrderSummaryDemoOrderCompleteAReal": {
+    "en": [
+      "Order summary",
+      "Demo order complete",
+      "A real order would now include confirmation of your chosen delivery method."
+    ],
+    "nl": [
+      "Besteloverzicht",
+      "Demo-order afgerond",
+      "Bij een echte bestelling volgt hier de bevestiging met de gekozen afleverwijze."
+    ]
+  },
+  "samplesYourVisitDemoVisitCompleteYourTime": {
+    "en": [
+      "Your visit",
+      "Demo visit complete",
+      "Your time includes any finishing touch you selected."
+    ],
+    "nl": [
+      "Je afspraak",
+      "Afspraak in de demo",
+      "Je ziet de volledige behandeltijd, inclusief eventuele extra verzorging."
+    ]
+  },
+  "samplesWorkshopEstimateSampleQuotationTheWorkshopWould": {
+    "en": [
+      "Workshop estimate",
+      "Sample quotation",
+      "The workshop would check pricing and availability before asking you to approve the work."
+    ],
+    "nl": [
+      "Werkplaatsbegroting",
+      "Voorbeeldofferte",
+      "De werkplaats controleert de prijzen en beschikbaarheid voordat je akkoord geeft."
+    ]
+  },
+  "samplesClosed": {
+    "en": " · Closed",
+    "nl": " · Gesloten"
+  },
+  "samplesYourBagIsEmptyChooseABike": {
+    "en": "Your bag is empty. Choose a bike and frame size.",
+    "nl": "Je winkelmand is leeg. Kies een fiets en framemaat."
+  },
+  "samplesRemoveOne": {
+    "en": "Remove one",
+    "nl": "Eén minder"
+  },
+  "samplesAddOne": {
+    "en": "Add one",
+    "nl": "Eén meer"
+  },
+  "samplesSubtotal": {
+    "en": "Subtotal",
+    "nl": "Subtotaal"
+  },
+  "samplesDelivery": {
+    "en": "Delivery",
+    "nl": "Levering"
+  },
+  "samplesFree": {
+    "en": "Free",
+    "nl": "Gratis"
+  },
+  "samplesNoBikesSelected": {
+    "en": "No bikes selected",
+    "nl": "Nog geen fietsen"
+  },
+  "samplesFixedPrice": {
+    "en": "Fixed price",
+    "nl": "Vast bedrag"
+  },
+  "samplesVehicleDependent": {
+    "en": "Vehicle dependent",
+    "nl": "Voertuigafhankelijk"
+  },
+  "samplesFrom": {
+    "en": "from ",
+    "nl": "vanaf "
+  },
+  "samplesOilAndFiltersVaryByCarThe": {
+    "en": "Oil and filters vary by car. The workshop confirms the price first.",
+    "nl": "Olie en filters verschillen per auto. We bevestigen eerst de prijs."
+  },
+  "samplesGetAWrittenQuoteBeforeAnyExtra": {
+    "en": "Get a written quote before any extra work.",
+    "nl": "Je ontvangt eerst een schriftelijke offerte."
+  },
+  "samplesExtraWorkNeedsYourApproval": {
+    "en": "Extra work needs your approval.",
+    "nl": "Meerwerk begint pas na je akkoord."
+  },
+  "samplesTheLoanBikeIsSubjectToAvailability": {
+    "en": "The loan bike is subject to availability.",
+    "nl": "De leenfiets is op aanvraag."
+  },
+  "samplesSelectAtLeastOneService": {
+    "en": "Select at least one service.",
+    "nl": "Kies minstens één service."
+  },
+  "samplesIncludesAirConditioningCheck35": {
+    "en": "Includes air conditioning check (€35).",
+    "nl": "Inclusief aircocontrole (€35)."
+  },
+  "samplesEstimate": {
+    "en": "Estimate ",
+    "nl": "Indicatie "
+  },
+  "samplesSelectAtLeastOneService2": {
+    "en": "Select at least one service",
+    "nl": "Kies minstens één service"
+  },
+  "samplesNoVisitFitsTryAnotherDayOr": {
+    "en": "No visit fits. Try another day or a later finish time.",
+    "nl": "Geen tijd past. Kies een andere dag of een latere eindtijd."
+  },
+  "samplesFinishBy": {
+    "en": "Finish by ",
+    "nl": "Uiterlijk klaar om "
+  },
+  "samplesAWindowTableLooksOutOntoThe": {
+    "en": "A window table looks out onto the street.",
+    "nl": "Bij het raam kijk je uit op de straat."
+  },
+  "samplesSitSideBySideAtTheCounter": {
+    "en": "Sit side by side at the counter overlooking the kitchen.",
+    "nl": "Aan de bar zit je naast elkaar met zicht op de keuken."
+  },
+  "samplesGatherAroundOneTableInTheDining": {
+    "en": "Gather around one table in the dining room.",
+    "nl": "In de salon zit je samen rond één tafel."
+  },
+  "samplesSeatingIsConfirmedSeparately": {
+    "en": "Seating is confirmed separately.",
+    "nl": "We bevestigen de plek apart."
+  },
+  "samplesFor": {
+    "en": " for ",
+    "nl": " voor "
+  },
+  "samplesExclDrinks": {
+    "en": " excl. drinks",
+    "nl": " excl. drankjes"
+  },
+  "samplesTableOnly": {
+    "en": "Table only",
+    "nl": "Alleen een tafel"
+  },
+  "samplesGuests": {
+    "en": "Guests",
+    "nl": "Gasten"
+  },
+  "samplesPreference": {
+    "en": "Preference · ",
+    "nl": "Voorkeur · "
+  },
+  "samplesSubjectToAvailability": {
+    "en": " (subject to availability)",
+    "nl": " (nog te bevestigen)"
+  },
+  "samplesPerGuest": {
+    "en": " per guest · ",
+    "nl": " per persoon · "
+  },
+  "samplesExcludingDrinks": {
+    "en": " excluding drinks",
+    "nl": " exclusief drankjes"
+  },
+  "samplesClearMenu": {
+    "en": "Clear menu",
+    "nl": "Wis menu"
+  },
+  "samplesSelectAllThreeCourses": {
+    "en": "Select all three courses · ",
+    "nl": "Kies alle drie de gangen · "
+  },
+  "samplesAddSize": {
+    "en": "Add size ",
+    "nl": "Voeg maat "
+  },
+  "samplesToBag": {
+    "en": " to bag +",
+    "nl": " toe +"
+  },
+  "samplesPlanVisit": {
+    "en": "Plan visit →",
+    "nl": "Plan afspraak →"
+  },
+  "samplesRemove": {
+    "en": "Remove −",
+    "nl": "Verwijder −"
+  },
+  "samplesRestoreSavedOption": {
+    "en": "Restore saved option",
+    "nl": "Eerdere keuze terugzetten"
+  },
+  "samplesSAVEDOPTION": {
+    "en": "SAVED OPTION",
+    "nl": "EERDERE KEUZE"
+  },
+  "samplesUseThisOption": {
+    "en": "Use this option",
+    "nl": "Kies deze optie"
+  },
+  "samplesREVIEWDEMO": {
+    "en": "REVIEW · DEMO",
+    "nl": "OVERZICHT · DEMO"
+  },
+  "samplesDEMOCOMPLETE": {
+    "en": "DEMO COMPLETE",
+    "nl": "DEMO AFGEROND"
+  },
+  "samplesNothingWasSentBookedOrCharged": {
+    "en": "Nothing was sent, booked or charged.",
+    "nl": "Er is niets verzonden, geboekt of betaald."
+  }
+}

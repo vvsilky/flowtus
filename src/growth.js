@@ -1,6 +1,6 @@
 // Reserve the full layout while deferring the lower homepage artwork.
 ;(() => {
-  const sections=document.querySelectorAll('.home .ft-grid,.home .rx-start');
+  const sections=document.querySelectorAll('.home .ft-grid,.home .rx-start,.home .setup,.home .letter');
   if(!sections.length)return;
   if(!window.IntersectionObserver){
     for(const section of sections)section.classList.add('art-ready');
@@ -11,7 +11,7 @@
       entry.target.classList.add('art-ready');
       observer.unobserve(entry.target);
     }
-  },{rootMargin:'500px'});
+  },{rootMargin:'96px'});
   for(const section of sections)observer.observe(section);
 })();
 

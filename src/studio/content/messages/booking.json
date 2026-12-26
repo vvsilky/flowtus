@@ -1,0 +1,198 @@
+{
+  "bookingEnGB": {
+    "en": "en-GB",
+    "nl": "nl-NL"
+  },
+  "bookingLetSTalk": {
+    "en": "Let’s <em>talk.</em>",
+    "nl": "Even <em>bellen?</em>"
+  },
+  "bookingA20MinuteCallAboutYourBusiness": {
+    "en": "A 20-minute call about your business and what you want to change.",
+    "nl": "In 20 minuten bespreken we je bedrijf en wat je wilt veranderen."
+  },
+  "bookingPreferToWriteStartABrief": {
+    "en": "Prefer to write? Start a brief",
+    "nl": "Liever schrijven? Start je briefing"
+  },
+  "bookingBookACall": {
+    "en": "Book a call",
+    "nl": "Plan een gesprek"
+  },
+  "booking20MinutesViaCalCom": {
+    "en": "20 minutes · via Cal.com",
+    "nl": "20 minuten · via Cal.com"
+  },
+  "bookingLoadingAvailableTimes": {
+    "en": "Loading available times…",
+    "nl": "Beschikbare tijden laden…"
+  },
+  "bookingBookingHelp": {
+    "en": "Booking help",
+    "nl": "Hulp bij het boeken"
+  },
+  "bookingNoTimesRefreshOrOpenCalCom": {
+    "en": "No times? Refresh or open Cal.com. Missing a confirmation? Check your spam folder and calendar. If unsure, email info@flowtus.net before booking again.",
+    "nl": "Geen tijden? Vernieuw de agenda of open Cal.com. Geen bevestiging? Controleer je spam en agenda. Mail bij twijfel eerst naar info@flowtus.net om een dubbele afspraak te voorkomen."
+  },
+  "bookingRefreshTimes": {
+    "en": "Refresh times",
+    "nl": "Tijden vernieuwen"
+  },
+  "bookingOpenCalCom": {
+    "en": "Open Cal.com",
+    "nl": "Open Cal.com"
+  },
+  "bookingPreferToWrite": {
+    "en": "Prefer to write?",
+    "nl": "Liever schrijven?"
+  },
+  "bookingChooseATimeWithCalCom": {
+    "en": "Choose a time with Cal.com",
+    "nl": "Kies een tijd via Cal.com"
+  },
+  "bookingLocalDemoWithSampleTimesUseFictional": {
+    "en": "Local demo with sample times. Use fictional details. No real call will be booked.",
+    "nl": "Lokale demo met voorbeeldtijden. Gebruik fictieve gegevens. Er wordt geen echte afspraak gemaakt."
+  },
+  "bookingTryAgain": {
+    "en": "Try again",
+    "nl": "Opnieuw proberen"
+  },
+  "bookingEarlierDates": {
+    "en": "Earlier dates",
+    "nl": "Eerdere dagen"
+  },
+  "bookingLaterDates": {
+    "en": "Later dates",
+    "nl": "Latere dagen"
+  },
+  "bookingContinueInDemo": {
+    "en": "Continue in demo",
+    "nl": "Verder in demo"
+  },
+  "bookingName": {
+    "en": "Name",
+    "nl": "Naam"
+  },
+  "bookingConfirmDemoBooking": {
+    "en": "Confirm demo booking",
+    "nl": "Testafspraak bevestigen"
+  },
+  "bookingSaveToCalendarIcs": {
+    "en": "Save to calendar (.ics)",
+    "nl": "Bewaar in agenda (.ics)"
+  },
+  "bookingCancelDemoBooking": {
+    "en": "Cancel demo booking",
+    "nl": "Testafspraak annuleren"
+  },
+  "bookingYourDetails": {
+    "en": "Your details",
+    "nl": "Jouw gegevens"
+  },
+  "bookingSampleTimes": {
+    "en": "Sample times",
+    "nl": "Voorbeeldtijden"
+  },
+  "bookingReservedLocally": {
+    "en": "Reserved locally",
+    "nl": "Lokaal gereserveerd"
+  },
+  "bookingNoInvitationWasSentYouCanCancel": {
+    "en": "No invitation was sent. You can cancel in this tab.",
+    "nl": "Geen uitnodiging verstuurd. Je kunt in dit tabblad annuleren."
+  },
+  "bookingCheckYourNameAndEmailAddress": {
+    "en": "Check your name and email address.",
+    "nl": "Controleer je naam en e-mailadres."
+  },
+  "bookingNoTimesAvailable": {
+    "en": "No times available",
+    "nl": "Geen tijden beschikbaar"
+  },
+  "bookingAllSampleTimesAreTakenCheckAgain": {
+    "en": "All sample times are taken. Check again later or start a written brief.",
+    "nl": "Alle voorbeeldtijden zijn bezet. Probeer het later opnieuw of start een briefing."
+  },
+  "bookingRefreshTimes2": {
+    "en": "Refresh times",
+    "nl": "Bekijk tijden opnieuw"
+  },
+  "bookingChooseAnotherTime": {
+    "en": "Choose another time",
+    "nl": "Kies een andere tijd"
+  },
+  "bookingNoActiveDemoBookingFoundChooseA": {
+    "en": "No active demo booking found. Choose a time to start again.",
+    "nl": "Geen actieve testafspraak gevonden. Kies een tijd om opnieuw te beginnen."
+  },
+  "bookingDemoBookingCancelled": {
+    "en": "Demo booking cancelled",
+    "nl": "Testafspraak geannuleerd"
+  },
+  "bookingChooseAnotherTime2": {
+    "en": "Choose another time",
+    "nl": "Andere tijd kiezen"
+  },
+  "bookingStatusUnknown": {
+    "en": "Status unknown",
+    "nl": "Status onbekend"
+  },
+  "bookingTimesUnavailable": {
+    "en": "Times unavailable",
+    "nl": "Tijden niet geladen"
+  },
+  "bookingWeCouldnTConfirmTheResultCheck": {
+    "en": "We couldn’t confirm the result. Check whether your booking was saved before you try again.",
+    "nl": "We hebben geen antwoord ontvangen. Controleer eerst of je afspraak is opgeslagen."
+  },
+  "bookingWeCouldnTLoadTheTimesPlease": {
+    "en": "We couldn’t load the times. Please try again.",
+    "nl": "We konden de tijden niet ophalen. Probeer het opnieuw."
+  },
+  "bookingCheckBookingStatus": {
+    "en": "Check booking status",
+    "nl": "Controleer afspraak"
+  },
+  "bookingCheckingYourBooking": {
+    "en": "Checking your booking…",
+    "nl": "Afspraak controleren…"
+  },
+  "bookingCheckingAvailability": {
+    "en": "Checking availability…",
+    "nl": "Even kijken…"
+  },
+  "bookingPerMonth": {
+    "en": " per month",
+    "nl": " per maand"
+  },
+  "bookingWithoutSupport": {
+    "en": " without support",
+    "nl": " zonder onderhoud"
+  },
+  "bookingYearOne": {
+    "en": "year one ",
+    "nl": "eerste jaar "
+  },
+  "bookingYourSelection": {
+    "en": "Your selection",
+    "nl": "Je keuze"
+  },
+  "bookingCopy": {
+    "en": "Copy",
+    "nl": "Kopieer"
+  },
+  "bookingOnlyVisibleHereYouCanPasteThis": {
+    "en": "Only visible here. You can paste this into the booking notes.",
+    "nl": "Alleen hier zichtbaar. Plak je keuze eventueel in de afspraak."
+  },
+  "bookingCopiedPasteIntoTheBookingNotes": {
+    "en": "Copied. Paste into the booking notes.",
+    "nl": "Gekopieerd. Plak de tekst in je afspraak."
+  },
+  "bookingCopyTheSelectedTextManually": {
+    "en": "Copy the selected text manually.",
+    "nl": "Kopieer de geselecteerde tekst zelf."
+  }
+}

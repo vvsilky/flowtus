@@ -1,0 +1,45 @@
+  #main #dearly {--ivory:#fff5e3;--cider:#efcb94;margin:0;padding:0}
+  #main .winter-head{background:#1b0e08;position:relative;isolation:isolate;color:var(--ivory);margin:0 calc(50% - 50vw);padding:clamp(38px,4vw,90px) calc(50vw - 50%);display:grid;grid-template-columns:42% 55%;column-gap:3%;align-items:center}
+  #main .winter-head:before{content:'';position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 63% 65%,#4b2715,transparent 58%),linear-gradient(#110b09,#24130c)}
+  #main .winter .opening{align-self:end;position:relative;z-index:1}
+  #main .winter .opening>span{font:500 clamp(15px,1.18vw,22px)/1.4 var(--action-font);color:var(--cider)}
+  #main .winter h2{color:inherit;font:normal clamp(78px,10.2vw,168px)/1 Georgia,serif;letter-spacing:-.07em;margin:.05em 0 .22em}
+  #main .winter h2 span{color:#e5ad59}
+  #main .winter .opening p{color:#fff7ef;font:465 clamp(21px,1.77vw,32px)/1.35 var(--action-font);letter-spacing:-.028em;max-width:35ch;text-wrap:balance}
+  #main .winter-action{align-self:start;display:flex;flex-wrap:wrap;gap:12px 25px;margin-top:30px}
+  #main .winter-action a:first-child{padding:14px 20px;background:#ffedd1;color:#29160d;border-radius:10px}
+  #main .winter-window{grid-column:2;grid-row:1/3;min-width:0}
+  #main .winter-art{position:relative;aspect-ratio:1.2;overflow:hidden;isolation:isolate;touch-action:pan-y pinch-zoom;user-select:none;-webkit-user-select:none;cursor:ew-resize;mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,black 74%,transparent 100%)}
+  #main .winter-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+  #main .winter-art img.inside{clip-path:circle(0% at 50% 49%)}
+  #main .winter-controls:not([hidden]){display:flex;align-items:center;justify-content:center;gap:12px;max-width:470px;margin:0 auto}
+  #main .winter-controls button{display:inline-flex;min-height:44px;min-width:44px;align-items:center;justify-content:center;padding:0 6px;background:none;border:0;box-shadow:none;color:#dac2ab;cursor:pointer;font-size:15px}
+  #main .winter-controls button[aria-pressed=true]{color:white;text-decoration:underline;text-underline-offset:5px;text-decoration-color:#ecbe86}
+  #main .winter-track{display:grid;align-items:center;position:relative;flex:1;min-width:0;max-width:320px;height:50px}
+  #main .winter-track:before{content:'';position:absolute;height:2px;inset-inline:0;background:#f6d5aa80}
+  #main .winter-track input{appearance:none;display:block;width:100%;height:48px;position:relative;padding:0;border:0;background:none;cursor:ew-resize;opacity:0;margin:0;touch-action:pan-y pinch-zoom}
+  #main .winter-track input::-webkit-slider-thumb{appearance:none;width:44px;height:44px}
+  #main .winter-track input::-moz-range-thumb{width:44px;height:44px;border:0}
+  #main .winter-track span{position:absolute;display:grid;place-items:center;pointer-events:none;left:var(--pos);transform:translateX(calc(-1 * var(--pos)));font:25px/1 system-ui;width:44px;height:44px;border-radius:50%;background:#ffdfac;color:#26160e;box-shadow:0 0 25px #edbd8044}
+  #main .winter-track input:focus-visible+span{outline:3px solid white;outline-offset:3px}
+@media screen and (max-width:760px){
+  #main .winter-head{display:flex;flex-direction:column;align-items:stretch;padding-block:32px}
+  #main .winter .opening{align-self:stretch}
+  #main .winter h2{font-size:clamp(71px,17vw,106px);margin-bottom:15px}
+  #main .winter .opening p{max-width:29ch;font-size:clamp(18px,4.7vw,24px);text-wrap:pretty}
+  #main .winter-window{width:100%;max-width:455px;align-self:center}
+  #main .winter-art{width:100%;aspect-ratio:1.32}
+
+  #main .winter-action{margin-top:17px;gap:4px 16px}
+  #main .winter-action a{font-size:15px;gap:6px}
+  #main .winter-action a:first-child{padding:13px 15px}
+  #main .winter-controls:not([hidden]){gap:7px}
+  #main .winter-controls button{font-size:14px}
+}
+
+@media screen and (prefers-reduced-motion:no-preference){
+  #main .winter-window.settling .inside{transition:clip-path .38s cubic-bezier(.22,.7,.25,1)}
+  #main .winter-window.settling .winter-track span{transition:left .38s cubic-bezier(.22,.7,.25,1), transform .38s cubic-bezier(.22,.7,.25,1)}
+}
+#main .winter-action .small-gift{flex-basis:100%;justify-content:start;color:#ffdfb6;font-size:16px;margin-top:12px}
+#main .winter-action .small-gift img{object-fit:cover;border-radius:7px}

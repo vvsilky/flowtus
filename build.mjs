@@ -1,3 +1,4 @@
+import {shared,pageScript} from './src/studio/compile.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import catalogue from './src/catalogue.json' with {type:'json'};
@@ -23,10 +24,13 @@ function render(file, lang) {
     lang, level:file.endsWith('/index.html')?'h3':'h2',
     terms:catalogue.terms[lang], setup:euro(launch.setup), care:euro(launch.monthly),
     growth:euro(fee), automation:euro(automation.from), fee,
+    growthRate:fee, launchTwo:euro(launch.setup+24*launch.monthly), growthTwo:euro(24*fee),
     setupRate:launch.setup, careRate:launch.monthly, projectRate:automation.from,
     launchYear:euro(launch.setup+12*launch.monthly), growthYear:euro(12*fee),
     threshold:Math.ceil(fee/40), net:euro(30*40-fee), roi:Math.round((1200-fee)*100/fee),
     founder:review.name ? (nl?'Ik ben ':'I’m ')+plain(review.name) : (nl?'De oprichter van Flowtus':'The founder of Flowtus'),
+    signature:review.name ? plain(review.name.split(' ')[0]) : 'Flowtus',
+    founderLabel:review.name ? plain(review.name) : (nl?'De oprichter':'The founder'),
     by:(review.name ? plain(review.name)+(nl?' · oprichter':' · founder') : (nl?'Direct met de oprichter':'Work directly with the founder'))+' · Haarlem',
     experience:plain(review.experience?.[lang] ?? (nl
       ? 'Ik heb gewerkt aan e-mailcampagnes, CRM-implementaties en koppelingen tussen bedrijfssystemen.'
@@ -39,7 +43,16 @@ function render(file, lang) {
       ? String(values[key]) : expand(partial(key)));
   }
   for(const key of ['pilot','pilotLink']) values[key]=expand(values[key]);
-  return expand(read('src/pages'+file));
+  let html=expand(read('src/pages'+file));
+  if(file.endsWith('/connect.html')){
+    html=html
+      .replace('href="/'+lang+'/connect">'+(nl?'Zo gebruik ik je CRM':'How I use your CRM'),
+        'href="/'+lang+'/products">'+(nl?'Bekijk de Flowtus CRM-demo':'Try the Flowtus CRM demo'))
+      .replace('href="/'+lang+'/connect">'+(nl?'Meer over Customer Growth':'More about Customer Growth'),
+        'href="/'+lang+'/contact">'+(nl?'Plan je gratis groeiscan':'Book a free growth review'));
+  }
+  // Opt in before Chrome reveals the document, even on a cold stylesheet load.
+  return html.replace('<head>', '<head><style>@media(prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}</style>');
 }
 
 // Write only inventoried files. No directory copy from a working tree.
@@ -52,12 +65,19 @@ for (const file of Object.values(routes)) {
   fs.mkdirSync(dest.slice(0,dest.lastIndexOf('/')),{recursive:true});
   if(/^\/(nl|en)\//.test(file)) {
     fs.writeFileSync(dest,render(file,file.split('/')[1]));
+  } else if (file==='/site.js') {
+    fs.writeFileSync(dest,shared());
+  } else if (file.startsWith('/pages/') && file.endsWith('.js')) {
+    fs.writeFileSync(dest,pageScript(file.slice(7,-3)));
   } else {
     const source='src/assets'+file;
     assert(fs.lstatSync(source).isFile());
     fs.copyFileSync(source,dest);
   }
 }
-for(const [file,parts] of Object.entries({'site.js':['assets/appointment.js','growth.js'],'site.css':['review.css','home.css']}))
-  for (const part of parts) fs.appendFileSync('dist/public/'+file,'\n'+read('src/'+part));
+for (const [file,parts] of Object.entries({
+  'site.js':['growth.js'],
+  'site.css':['offers.css','review.css','home.css'],
+  'pages/products.css':['studio/gift.css'],
+})) for (const part of parts) fs.appendFileSync('dist/public/'+file,'\n'+read('src/'+part));
 console.log('Review only ·', Object.keys(routes).length, 'routes · introductory offer',pilot?'on':'off');

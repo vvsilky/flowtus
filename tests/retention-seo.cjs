@@ -1,6 +1,6 @@
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
-const {JSDOM}=require('jsdom');
+const documentFor=require('./dom.cjs');
 const dir=process.argv[2];
 const read=file=>fs.readFileSync(dir+'/'+file,'utf8');
 const routes=JSON.parse(read('routes.json'));
@@ -14,7 +14,7 @@ for(const url of urls){
  const {pathname,origin}=new URL(url);
  assert.equal(origin,'https://flowtus.net');
  const [,lang,slug]=pathname.split('/');
- const dom=new JSDOM(read('public'+routes[pathname]),{url,runScripts:'outside-only'});
+ const dom=documentFor(read('public'+routes[pathname]),{url,runScripts:'outside-only'});
  const d=dom.window.document;
  const one=selector=>{
    const els=d.querySelectorAll(selector);

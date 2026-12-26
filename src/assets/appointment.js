@@ -1,219 +1,56 @@
-;(() => {
-  const triggers = document.querySelectorAll('[data-book-inline],[data-call],button[data-schedule],a.book-call[target="_blank"]');
-  if (!triggers.length) return;
-  const lang = document.documentElement.lang;
-  const t = (nl,en) => lang === 'nl' ? nl : en;
-  const dialog = document.createElement('dialog');
-  dialog.className = 'call-dialog';
-  dialog.setAttribute('aria-labelledby','call-title');
-  const el = selector => dialog.querySelector(selector);
-  const project=document.querySelector('form[data-project]');
-  function open(trigger) {
-    const opener=trigger.closest('nav')?document.querySelector('.toggle'):trigger;
-    dialog.returnValue='';
-    dialog.onclose=()=>{if(dialog.returnValue!=='brief')opener.focus({preventScroll:true})};
-    dialog.showModal();
-  }
-
-  // Keep the provider isolated from the brief. Only load it after a booking click.
-  const live=document.querySelector('button[data-schedule]')?.dataset.schedule ||
-    document.querySelector('a.book-call[target="_blank"]')?.href;
-  if(live){
-    const event=new URL(live);
-    if(event.origin!=='https://cal.com' || event.username || event.password || event.search || event.hash || !/^\/[A-Za-z0-9_-]+\/[A-Za-z0-9_-]+\/?$/.test(event.pathname))return;
-    dialog.classList.add('call-hosted');
-    dialog.innerHTML=`
+(()=>{function $t(a,c){let e=new URL(a);if(e.origin!=="https://cal.com"||e.username||e.password||e.search||e.hash||!/^\/[A-Za-z0-9_-]+\/[A-Za-z0-9_-]+\/?$/.test(e.pathname))return null;let C=e.origin+e.pathname.replace(/\/$/,"");return{direct:a+"?lang="+c,embed:C+"?theme=light&layout=month_view&lang="+c}}function Rt(){(()=>{let a=document.querySelectorAll('[data-book-inline],[data-call],button[data-schedule],a.book-call[target="_blank"]');if(!a.length)return;let c=document.documentElement.lang,e=(t,o)=>c==="nl"?t:o,C=(t,o)=>new Intl.DateTimeFormat(e("nl-NL","en-GB"),{timeZone:"Europe/Amsterdam",...o}).format(new Date(t)),h=t=>C(t,{hour:"2-digit",minute:"2-digit",hourCycle:"h23"}),u=t=>C(t,{weekday:"long",day:"numeric",month:"long"}),r=document.createElement("dialog");r.className="call-dialog",r.setAttribute("aria-labelledby","call-title");let kt=t=>`
+    <div class="call-grid">
+      <button type="button" class="call-close" aria-label="${e("Sluiten","Close")}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      <div class="call-art">
+        <span class="instrument" data-art="calendar" aria-hidden="true"></span>
+        <h2 id="call-title">${e("Even <em>bellen?</em>","Let’s <em>talk.</em>")}</h2>
+        <p>${e("In 20 minuten bespreken we je bedrijf en wat je wilt veranderen.","A 20-minute call about your business and what you want to change.")}</p>
+        <a class="call-write" href="#project">${e("Liever schrijven? Start je briefing","Prefer to write? Start a brief")} ↗</a>
+      </div>
+      <div class="call-panel">${t}</div>
+    </div>`,n=t=>r.querySelector(t),S=document.querySelector("form[data-project]");function ht(t){r.innerHTML=kt(t),document.body.append(r),S||(n(".call-write").href="/"+c+"/#project"),n(".call-write").onclick=()=>r.close("brief"),n(".call-close").onclick=()=>r.close()}function d(t){let o=t.closest("nav")?document.querySelector(".toggle"):t;r.returnValue="",r.onclose=()=>{r.returnValue!=="brief"&&o.focus({preventScroll:!0})},r.showModal()}let g=document.querySelector("button[data-schedule]")?.dataset.schedule||document.querySelector('a.book-call[target="_blank"]')?.href;if(g){let t=$t(g,c);if(!t)return;r.classList.add("call-hosted"),r.innerHTML=`
       <div class="call-top">
         <span class="instrument" data-art="calendar" aria-hidden="true"></span>
-        <div><h2 id="call-title">${t('Plan een gesprek','Book a call')}</h2>
-          <p>${t('20 minuten · via Cal.com','20 minutes · via Cal.com')}</p>
+        <div><h2 id="call-title">${e("Plan een gesprek","Book a call")}</h2>
+          <p>${e("20 minuten · via Cal.com","20 minutes · via Cal.com")}</p>
         </div>
-        <button type="button" class="call-close" aria-label="${t('Sluiten','Close')}" autofocus>
+        <button type="button" class="call-close" aria-label="${e("Sluiten","Close")}" autofocus>
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
         </button>
       </div>
       <div class="call-booker">
-        <p role="status">${t('Beschikbare tijden laden…','Loading available times…')}</p>
-      </div>
-      <div class="call-mobile" hidden>
-        <h3>${t('Kies een tijd op Cal.com','Choose a time on Cal.com')}</h3>
-        <p>${t('Open de agenda in een nieuw tabblad voor het volledige overzicht. Je kunt ons ook mailen.','Open the full calendar in a new tab or email us directly.')}</p>
-        <a class="ft-action ft-fill" target="_blank" rel="noopener noreferrer" href="${live}">${t('Open de agenda','Open calendar')} ↗</a>
-        <a class="rx-mail" href="mailto:info@flowtus.net">info@flowtus.net</a>
+        <p role="status">${e("Beschikbare tijden laden…","Loading available times…")}</p>
       </div>
       <details class="call-help">
-        <summary>${t('Hulp bij het boeken','Booking help')}</summary>
-        <p>${t('Geen tijden in beeld? Vernieuw de agenda. Fout na het boeken? Controleer eerst je e-mail en agenda. Heb je al een bevestiging? Dan ben je klaar. Kies anders een nieuwe tijd.',
-          'Calendar missing? Refresh the times. Error after booking? Check your email and calendar first. If you have a confirmation, you’re all set. Otherwise, try another time.')}</p>
-        <a class="rx-mail" href="mailto:info@flowtus.net">info@flowtus.net</a><div><button type="button" class="call-refresh">${t('Tijden vernieuwen','Refresh times')}</button>
-        <a class="call-live" target="_blank" rel="noopener noreferrer">${t('Open Cal.com','Open Cal.com')} ↗</a></div>
+        <summary>${e("Hulp bij het boeken","Booking help")}</summary>
+        <p>${e("Geen tijden? Vernieuw de agenda of open Cal.com. Geen bevestiging? Controleer je spam en agenda. Mail bij twijfel eerst naar info@flowtus.net om een dubbele afspraak te voorkomen.","No times? Refresh or open Cal.com. Missing a confirmation? Check your spam folder and calendar. If unsure, email info@flowtus.net before booking again.")}</p>
+        <div><button type="button" class="call-refresh">${e("Tijden vernieuwen","Refresh times")}</button>
+        <a class="call-live" target="_blank" rel="noopener noreferrer">${e("Open Cal.com","Open Cal.com")} ↗</a></div>
       </details>
-      <a class="call-write" href="${project?'#project':'/'+lang+'/#project'}">${t('Liever schrijven?', 'Prefer to write?')}</a>`;
-    document.body.append(dialog);
-    const booker=el('.call-booker'),help=el('.call-help');
-    el('.call-close').onclick=()=>dialog.close();
-    el('.call-write').onclick=()=>dialog.close('brief');
-    el('.call-live').href=live;
-    let slow;
-    const loadCalendar=()=>{
-      help.open=false;
-      const narrow=window.matchMedia('(max-width:760px)').matches;
-      el('.call-mobile').hidden=!narrow;
-      booker.hidden=help.hidden=narrow;
-      if(narrow)return;
-      const frame=document.createElement('iframe');
-      frame.title=t('Kies een tijd via Cal.com','Choose a time with Cal.com');
-      frame.referrerPolicy='no-referrer';
-      frame.setAttribute('sandbox','allow-forms allow-scripts allow-same-origin allow-popups');
-      frame.src=event.origin+event.pathname.replace(/\/$/,'')+'?theme=light&layout=month_view&lang='+lang;
-      const status=el('.call-booker p');
-      status.hidden=false;
-      clearTimeout(slow);
-      // A stalled frame shouldn't cover the picker or leave visitors without a next step.
-      slow=setTimeout(()=>{
-        status.hidden=true;
-        help.open=true;
-      },12000);
-      frame.onload=()=>{
-        if(!frame.isConnected)return;
-        clearTimeout(slow);
-        status.hidden=true;
-      };
-      booker.querySelector('iframe')?.remove();
-      booker.append(frame);
-    };
-    window.matchMedia('(max-width:760px)').addEventListener('change',()=>{
-      if(!dialog.open)return;
-      clearTimeout(slow);
-      booker.querySelector('iframe')?.remove();
-      loadCalendar();
-    });
-    el('.call-refresh').onclick=()=>{loadCalendar();el('.call-close').focus()};
-    dialog.addEventListener('close',()=>{
-      clearTimeout(slow);
-      booker.querySelector('iframe')?.remove();
-    });
-    for(const trigger of triggers){
-      trigger.setAttribute('aria-haspopup','dialog');
-      trigger.addEventListener('click',e=>{
-        if(trigger.matches('a') && (e.metaKey||e.ctrlKey||e.shiftKey||e.altKey))return;
-        e.preventDefault();
-        open(trigger);
-        loadCalendar();
-      });
-    }
-    return;
-  }
-
-})();
-
-;(() => {
-  const panel = document.querySelector('#project');
-  panel?.addEventListener('startbrief', ({detail}) => {
-    const notes = panel.querySelector('.folio-selection');
-    notes.textContent = detail.text;
-    notes.hidden = !detail.text;
-    if(detail.inline)return;
-    panel.scrollIntoView({block:'start'});
-    panel.querySelector('.choose-call').focus({preventScroll:true});
-  });
-  const privacy = document.querySelector('.call-hosted .call-write');
-  if (privacy) {
-    const lang = document.documentElement.lang;
-    privacy.href = '/' + lang + '/privacy';
-    privacy.textContent = lang==='nl' ? 'Privacy bij boeken' : 'Booking privacy';
-  }
-})();
-
-;(() => {
-  const panel = document.querySelector('.call-checklist');
-  if (!panel) return;
-  const meter = panel.querySelector('progress');
-  const count = panel.querySelector('output');
-  function update(){
-    meter.value = panel.querySelectorAll('input:checked').length;
-    count.textContent = meter.value + (document.documentElement.lang === 'nl' ? ' van ' : ' of ') + meter.max;
-  }
-  panel.addEventListener('change', update);
-  window.addEventListener('pageshow', update);
-  update();
-  panel.querySelector('.guide-meter').hidden = false;
-})();
-
-// This release has no write endpoint. Keep estimates on the page, including
-// when the calendar is closed, refreshed or opened with the keyboard.
-;(() => {
-  const nl = document.documentElement.lang === 'nl';
-  const t = (a,b) => nl ? a : b;
-  const euro = n => '€'+n.toLocaleString(nl?'nl-NL':'en-GB');
-  for(const panel of document.querySelectorAll('.offer-panels [data-bundle]')){
-    const care=panel.querySelector('.support-choice input');
-    const total=panel.querySelector('dl:last-of-type dd');
-    const name=panel.querySelector('.bundle-copy .kicker').textContent;
-    const link=panel.querySelector('.bundle-cost a');
-    const setup=Number(panel.dataset.setup);
-    const plan=panel.dataset.support;
-    const update=()=>{
-      const monthly=care.checked?Number(panel.dataset.fee):0;
-      total.textContent=euro(setup+12*monthly);
-      link.dataset.callNotes=name+' · '+t('vanaf ','from ')+euro(setup)+
-        (monthly?' + '+plan+' '+euro(monthly)+t(' per maand',' per month'):t(' zonder onderhoud',' without support'))+
-        ' · '+t('eerste jaar ','year one ')+total.textContent+t(' excl. btw',' excl. VAT');
-    };
-    care.addEventListener('change',update);
-    window.addEventListener('pageshow',update);
-    update();
-    care.closest('label').hidden=false;
-  }
-  const dialog=document.querySelector('.call-hosted');
-  // Only enable inputs after their pricing and handoff listeners are installed.
-  for(const input of document.querySelectorAll('[data-pending-price]')){
-    input.disabled=false;
-    delete input.dataset.pendingPrice;
-  }
-  if(!dialog || !document.body.hasAttribute('data-flow-ui'))return;
-  const details=document.createElement('details');
-  details.className='call-notes';
-  details.hidden=true;
-  details.innerHTML=`<summary>${t('Je keuze','Your selection')}</summary>
-    <div><p></p><button type="button">${t('Kopieer','Copy')}</button>
-    <small role="status"></small></div>`;
-  dialog.querySelector('.call-top').append(details);
-  const note=details.querySelector('p');
-  const status=details.querySelector('small');
-  const hint=t('Alleen hier zichtbaar. Plak je keuze eventueel in de afspraak.',
-    'Only visible here. You can paste this into the booking notes.');
-  let revision=0;
-  details.querySelector('button').onclick=async()=>{
-    const current=revision;
-    try{
-      await navigator.clipboard.writeText(note.textContent);
-      if(current===revision) status.textContent=t('Gekopieerd. Plak de tekst in je afspraak.', 'Copied. Paste into the booking notes.');
-    }catch{
-      if(current!==revision)return;
-      window.getSelection()?.selectAllChildren(note);
-      status.textContent=t('Kopieer de geselecteerde tekst zelf.', 'Copy the selected text manually.');
-    }
-  };
-  document.addEventListener('click',e=>{
-    const trigger=e.target.closest('a.book-call,[data-book-inline]');
-    if(!trigger||!dialog.open)return;
-    const estimate=trigger.closest('.estimate-panel');
-    let text=trigger.dataset.callNotes;
-    if(estimate){
-      const amount=estimate.querySelector('[data-year]')?.textContent;
-      text=estimate.querySelector('h3').textContent;
-      if(amount)text+=' · '+t('eerste jaar ','year one ')+amount+t(' excl. btw',' excl. VAT');
-    }else if(trigger.matches('[data-write],.choose-call')){
-      text=document.querySelector('#project .folio-selection')?.textContent;
-    }
-    revision++;
-    details.open=false;
-    note.textContent=text||'';
-    status.textContent=hint;
-    details.hidden=!text;
-  });
-  const help=dialog.querySelector('.call-help');
-  details.addEventListener('toggle',()=>{if(details.open)help.open=false});
-  help.addEventListener('toggle',()=>{if(help.open)details.open=false});
-})();
+      <a class="call-write" href="${S?"#project":"/"+c+"/#project"}">${e("Liever schrijven?","Prefer to write?")}</a>`,document.body.append(r);let o=n(".call-booker"),b=n(".call-help");n(".call-close").onclick=()=>r.close(),n(".call-write").onclick=()=>r.close("brief"),n(".call-live").href=t.direct;let l=n(".call-help p"),[P,k]=l.textContent.split("info@flowtus.net"),p=document.createElement("a");p.href="mailto:info@flowtus.net",p.textContent="info@flowtus.net",l.replaceChildren(P,p,k);let Y,y=()=>{b.open=!1;let s=document.createElement("iframe");s.title=e("Kies een tijd via Cal.com","Choose a time with Cal.com"),s.referrerPolicy="no-referrer",s.setAttribute("sandbox","allow-forms allow-scripts allow-same-origin allow-popups"),s.src=t.embed;let f=n(".call-booker p");f.hidden=!1,clearTimeout(Y),Y=setTimeout(()=>{f.hidden=!0,b.open=!0},12e3),s.onload=()=>{s.isConnected&&(clearTimeout(Y),f.hidden=!0)},o.querySelector("iframe")?.remove(),o.append(s)};n(".call-refresh").onclick=()=>{y(),n(".call-close").focus()},r.addEventListener("close",()=>{clearTimeout(Y),o.querySelector("iframe")?.remove()});for(let s of a)s.setAttribute("aria-haspopup","dialog"),s.addEventListener("click",f=>{s.matches("a")&&(f.metaKey||f.ctrlKey||f.shiftKey||f.altKey)||(f.preventDefault(),d(s),y())});return}ht(`
+        <h3 tabindex="-1"></h3>
+        <p class="call-note">${e("Lokale demo met voorbeeldtijden. Gebruik fictieve gegevens. Er wordt geen echte afspraak gemaakt.","Local demo with sample times. Use fictional details. No real call will be booked.")}</p>
+        <div class="call-error" role="alert"></div>
+        <button type="button" class="call-retry call-primary" hidden>${e("Opnieuw proberen","Try again")}</button>
+        <div class="call-picker">
+          <div class="call-month"><strong></strong><button type="button" aria-label="${e("Eerdere dagen","Earlier dates")}">←</button><button type="button" aria-label="${e("Latere dagen","Later dates")}">→</button></div>
+          <div class="call-days"></div>
+          <div class="call-date" aria-live="polite"></div><strong class="call-zone"></strong>
+          <div class="call-times"></div>
+          <button type="button" class="call-primary call-next" disabled>${e("Verder in demo","Continue in demo")} <span>→</span></button>
+        </div>
+        <form class="call-info" hidden>
+          <button type="button" class="call-edit"></button>
+          <label>${e("Naam","Name")}<input name="name" required maxlength="100" autocomplete="off" placeholder="Eva de Vries" pattern=".*\\S.*"></label>
+          <label>${e("E-mail","Email")}<input name="email" type="email" required maxlength="160" autocomplete="off" placeholder="eva@example.com"></label>
+          <button type="submit" class="call-primary">${e("Testafspraak bevestigen","Confirm demo booking")} <span>→</span></button>
+        </form>
+        <div class="call-receipt" hidden>
+          <strong></strong><p></p>
+          <a class="call-primary" download="Flowtus-demo.ics">${e("Bewaar in agenda (.ics)","Save to calendar (.ics)")} <span>↓</span></a>
+          <button type="button" class="call-cancel">${e("Testafspraak annuleren","Cancel demo booking")}</button>
+        </div>
+  `);let v=n("h3"),i=n(".call-error"),m=n(".call-retry"),E=n(".call-picker"),O=n("form"),T=n(".call-receipt"),A=n(".call-close"),St=n(".call-cancel"),Yt=n(".call-edit"),[Dt,Lt]=r.querySelectorAll(".call-month button"),At="flowtus.demo.call",D,L,Ot,x,yt,vt=!1;try{D=sessionStorage.getItem(At)}catch{}function Tt(t){D=t;try{t?sessionStorage.setItem(At,t):sessionStorage.removeItem(At)}catch{}}function w(t,o){for(let b of[E,O,T])b.hidden=b!==t;m.hidden=!0,i.textContent="",i.classList.remove("call-conflict"),v.textContent=o,v.focus({preventScroll:!0}),r.scrollTop=0}function Nt(){n(".call-zone").textContent=yt+" min  ·  Europe/Amsterdam"}function qt(t,o,b){let l=document.createElement("button");return l.type="button",l.textContent=o,l.onclick=b,t.append(l),l}let Pt=5,xt=n(".call-next");xt.onclick=()=>{L&&(w(O,e("Jouw gegevens","Your details")),Yt.textContent="←  "+u(L)+" · "+h(L))};function wt(t=0){let o=Ot.slice(x,x+Pt);Dt.disabled=!x,Lt.disabled=x+Pt>=Ot.length;let b=new Intl.DateTimeFormat(e("nl-NL","en-GB"),{timeZone:"Europe/Amsterdam",month:"long",year:"numeric"});n(".call-month strong").textContent=b.formatRange(new Date(o[0][0]),new Date(o.at(-1)[0]));let l=n(".call-days");l.replaceChildren();for(let P of o){let k=P[0],p=qt(l,C(k,{weekday:"short"}),()=>{for(let s of l.children)s.setAttribute("aria-pressed",String(s===p));n(".call-date").textContent=u(k);let y=n(".call-times");y.replaceChildren(),L=null,xt.disabled=!0;for(let s of P){let f=qt(y,h(s),()=>{for(let Bt of y.children)Bt.setAttribute("aria-pressed",String(Bt===f));L=s,xt.disabled=!1});f.setAttribute("aria-pressed","false")}});p.setAttribute("aria-label",u(k));let Y=document.createElement("strong");Y.textContent=C(k,{day:"numeric"}),p.append(Y)}l.children[t].click()}Dt.onclick=()=>{x-=Pt,wt(),n(".call-days button").focus()},Lt.onclick=()=>{x+=Pt,wt(),n(".call-days button").focus()},Yt.onclick=()=>w(E,e("Voorbeeldtijden","Sample times"));function jt(t){yt=t.minutes,Nt(),w(T,e("Lokaal gereserveerd","Reserved locally")),n(".call-receipt strong").textContent=u(t.slot)+" · "+h(t.slot),n(".call-receipt p").textContent=e("Geen uitnodiging verstuurd. Je kunt in dit tabblad annuleren.","No invitation was sent. You can cancel in this tab.");let o=n(".call-receipt a");o.href&&URL.revokeObjectURL(o.href);let b=k=>new Date(k).toISOString().replace(/[-:]/g,"").slice(0,15)+"Z",l=Date.parse(t.slot),P=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Flowtus//Demo//EN","BEGIN:VEVENT","UID:"+t.id+"@flowtus.invalid","DTSTAMP:"+b(Date.now()),"DTSTART:"+b(l),"DTEND:"+b(l+yt*6e4),"SUMMARY:Flowtus demo (no real call)","TRANSP:TRANSPARENT","END:VEVENT","END:VCALENDAR",""].join(`\r
+`);o.href=URL.createObjectURL(new Blob([P],{type:"text/calendar"})),O.reset()}async function Et(t,o={}){if(vt)return;vt=!0,A.disabled=Yt.disabled=St.disabled=n("[type=submit]").disabled=!0,i.textContent="",m.hidden=!0;let b;try{let l=await fetch("/calls",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(t),signal:AbortSignal.timeout(8e3)});if(l.status===409&&t.action!=="availability"){Tt(null),b=()=>N(t.action==="book"?{lost:t.slot}:{missing:!0});return}if(l.status===400&&t.action==="book"){i.textContent=e("Controleer je naam en e-mailadres.","Check your name and email address.");return}if(!l.ok)throw Error();let P=await l.json();if(t.action==="availability"){let k=new Map;for(let s of P.slots){let f=s.slice(0,10);k.has(f)||k.set(f,[]),k.get(f).push(s)}if(Ot=[...k.values()],yt=P.minutes,Nt(),!Ot.length){w(null,e("Geen tijden beschikbaar","No times available")),i.textContent=e("Alle voorbeeldtijden zijn bezet. Probeer het later opnieuw of start een briefing.","All sample times are taken. Check again later or start a written brief."),i.classList.add("call-conflict"),m.textContent=e("Bekijk tijden opnieuw","Refresh times"),m.hidden=!1,m.onclick=()=>N(o);return}let{lost:p,missing:Y}=o,y=p?Math.max(0,Ot.findIndex(s=>s[0].slice(0,10)>=p.slice(0,10))):0;x=y-y%Pt,w(E,p?e("Kies een andere tijd","Choose another time"):e("Voorbeeldtijden","Sample times")),wt(y-x),Y?i.textContent=e("Geen actieve testafspraak gevonden. Kies een tijd om opnieuw te beginnen.","No active demo booking found. Choose a time to start again."):p&&(i.textContent=e(`${u(p)} om ${h(p)} is bezet. Je gegevens staan nog klaar.`,`${u(p)} at ${h(p)} is taken. Your details are still here.`)),(p||Y)&&i.classList.add("call-conflict")}else t.action==="cancel"?(Tt(null),w(null,e("Testafspraak geannuleerd","Demo booking cancelled")),m.textContent=e("Andere tijd kiezen","Choose another time"),m.hidden=!1,m.onclick=()=>N()):(Tt(t.token),jt(P))}catch{let l=t.action!=="availability";t.action==="book"&&Tt(t.token),w(null,l?e("Status onbekend","Status unknown"):e("Tijden niet geladen","Times unavailable")),i.classList.add("call-conflict"),i.textContent=l?e("We hebben geen antwoord ontvangen. Controleer eerst of je afspraak is opgeslagen.","We couldn’t confirm the result. Check whether your booking was saved before you try again."):e("We konden de tijden niet ophalen. Probeer het opnieuw.","We couldn’t load the times. Please try again."),m.textContent=l?e("Controleer afspraak","Check booking status"):e("Opnieuw proberen","Try again"),m.hidden=!1,m.onclick=()=>N(o)}finally{A.disabled=Yt.disabled=St.disabled=n("[type=submit]").disabled=!1,vt=!1,b&&b()}}async function N(t={}){w(null,D?e("Afspraak controleren…","Checking your booking…"):e("Even kijken…","Checking availability…")),await Et(D?{action:"status",token:D}:{action:"availability"},t)}O.onsubmit=t=>{if(t.preventDefault(),D)return N();let o=new FormData(O),b=[...crypto.getRandomValues(new Uint8Array(32))].map(l=>l.toString(16).padStart(2,"0")).join("");Et({action:"book",slot:L,token:b,name:o.get("name"),email:o.get("email"),lang:c,entry:S?.dataset.project||"other"})},St.onclick=()=>Et({action:"cancel",token:D}),r.oncancel=t=>{vt&&t.preventDefault()};for(let t of a)t.onclick=()=>{d(t),N()}})(),(()=>{let a=document.querySelector("#project");a?.addEventListener("startbrief",({detail:e})=>{let C=a.querySelector(".folio-selection");C.textContent=e.text,C.hidden=!e.text,!e.inline&&(a.scrollIntoView({block:"start"}),a.querySelector(".choose-call").focus({preventScroll:!0}))});let c=document.querySelector(".call-hosted .call-write");if(c){let e=document.documentElement.lang;c.href="/"+e+"/privacy",c.textContent=e==="nl"?"Privacy bij boeken":"Booking privacy"}})()}function It(a,c,e){return a+e*c}function Mt(a){(()=>{let c=document.documentElement.lang==="nl",e=(d,g)=>c?d:g,C=d=>"€"+d.toLocaleString(c?"nl-NL":"en-GB");for(let d of document.querySelectorAll(".offer-panels [data-bundle]")){let g=d.querySelector(".support-choice input"),v=d.querySelector("dl:last-of-type dd"),i=d.querySelector(".bundle-copy .kicker").textContent,m=d.querySelector(".bundle-cost a"),E=Number(d.dataset.setup),O=d.dataset.support,T=()=>{let A=g.checked?Number(d.dataset.fee):0;v.textContent=C(It(E,A,12)),m.dataset.callNotes=i+" · "+e("vanaf ","from ")+C(E)+(A?" + "+O+" "+C(A)+e(" per maand"," per month"):e(" zonder onderhoud"," without support"))+" · "+e("eerste jaar ","year one ")+v.textContent+e(" excl. btw"," excl. VAT")};g.addEventListener("change",T),window.addEventListener("pageshow",T),T(),g.closest("label").hidden=!1}let h=document.querySelector(".call-hosted");if(!h||!document.body.hasAttribute("data-flow-ui"))return;let u=document.createElement("details");u.className="call-notes",u.hidden=!0,u.innerHTML=`<summary>${e("Je keuze","Your selection")}</summary>
+    <div><p></p><button type="button">${e("Kopieer","Copy")}</button>
+    <small role="status"></small></div>`,h.querySelector(".call-top").append(u);let r=u.querySelector("p"),kt=u.querySelector("small"),n=e("Alleen hier zichtbaar. Plak je keuze eventueel in de afspraak.","Only visible here. You can paste this into the booking notes."),S=0;u.querySelector("button").onclick=async()=>{let d=S;try{await navigator.clipboard.writeText(r.textContent),d===S&&(kt.textContent=e("Gekopieerd. Plak de tekst in je afspraak.","Copied. Paste into the booking notes."))}catch{if(d!==S)return;window.getSelection()?.selectAllChildren(r),kt.textContent=e("Kopieer de geselecteerde tekst zelf.","Copy the selected text manually.")}},document.addEventListener("click",d=>{let g=d.target.closest("a.book-call,[data-book-inline]");if(!g||!h.open)return;let v=g.closest(".estimate-panel"),i=g.dataset.callNotes;if(v){let m=v.querySelector("[data-year]")?.textContent;i=v.querySelector("h3").textContent,m&&(i+=" · "+e("eerste jaar ","year one ")+m+e(" excl. btw"," excl. VAT"))}else g.matches("[data-write],.choose-call")&&(i=document.querySelector("#project .folio-selection")?.textContent);if(S++,u.open=!1,a){let m=a.summary();if(m){let O=g.closest(".bundle-cost")||g.matches("[data-write]")||g.classList.contains("choose-call")&&i?a.selection():m;(!g.matches("[data-write]")||!i)&&(i=[O,i].filter((T,A)=>T&&(!A||!O.includes(T))).join(" — "))}a.note&&(i=a.note(g,i))}r.textContent=i||"",kt.textContent=n,u.hidden=!i});let ht=h.querySelector(".call-help");u.addEventListener("toggle",()=>{u.open&&(ht.open=!1)}),ht.addEventListener("toggle",()=>{ht.open&&(u.open=!1)})})()}function Vt(){(()=>{let a=document.querySelector(".call-checklist");if(!a)return;let c=a.querySelector("progress"),e=a.querySelector("output");function C(){c.value=a.querySelectorAll("input:checked").length,e.textContent=c.value+(document.documentElement.lang==="nl"?" van ":" of ")+c.max}a.addEventListener("change",C),window.addEventListener("pageshow",C),C(),a.querySelector(".guide-meter").hidden=!1})()}Rt();Vt();Mt();})();

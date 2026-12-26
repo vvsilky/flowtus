@@ -1,13 +1,13 @@
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
-const {JSDOM}=require('jsdom');
+const documentFor=require('./dom.cjs');
 const dir=process.argv[2],routes=JSON.parse(fs.readFileSync(dir+'/routes.json'));
 const read=name=>fs.readFileSync(dir+'/public'+name,'utf8');
 let pages=0,samples=0;
 for(const [url,file] of Object.entries(routes)){
  if(!file.endsWith('.html'))continue;
  pages++;
- const dom=new JSDOM(read(file),{url:'https://flowtus.net'+url,runScripts:'outside-only'});
+ const dom=documentFor(read(file),{url:'https://flowtus.net'+url,runScripts:'outside-only'});
  const win=dom.window,d=win.document,$=sel=>d.querySelector(sel);
  const ids=[...d.querySelectorAll('[id]')].map(e=>e.id);
  assert.equal(ids.length,new Set(ids).size,url+' duplicate ID');
@@ -49,7 +49,7 @@ for(const [url,file] of Object.entries(routes)){
    win.HTMLElement.prototype.scrollIntoView=()=>{};
    win.eval(read('/sample.js'));
    const click=sel=>{assert($(sel),url+' '+sel);$(sel).click()};
-   const kind=d.body.className;
+   const kind=d.body.className, initialOutput=$('output[aria-live]').textContent;
    if(kind==='apex'){
      click('input[name=repair]:not(:checked)');
      assert($('.estimate').textContent.includes('134'));
@@ -71,10 +71,10 @@ for(const [url,file] of Object.entries(routes)){
    assert.equal($('form').hidden,false,url);
    click('.submit');click('#confirm');
    assert.equal($('#restart').hidden,false,url);
-   assert.match($('output').textContent,/DEMO COMPLETE|DEMO AFGEROND/);
+   assert.match($('output[aria-live]').textContent,/DEMO COMPLETE|DEMO AFGEROND/);
    click('#restart');
    assert.equal($('.review').hidden,true,url);
-   assert.equal($('output').textContent,'');
+   assert.equal($('output[aria-live]').textContent,initialOutput);
    assert.deepEqual(errors,[],url);
  }
  win.close();

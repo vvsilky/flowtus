@@ -36,12 +36,15 @@ const budgets={};
 async function layouts(width) {
   const p=await pageFor(width);
   for(const path of documents){
+    // Avoid counting late CRM responses against the English homepage.
+    if(/^\/(nl|en)\/$/.test(path))await p.goto('about:blank');
     const files=new Set();
     function collect(r){files.add(new URL(r.url()).pathname)}
     p.on('response',collect);
     await p.goto(base+path);
     await p.evaluate(()=>document.fonts.ready);
     if(/^\/(nl|en)\/$/.test(path)){
+      if(process.env.WEIGHTS)console.log(width,path,[...files].filter(f=>f.includes('webp')));
       const sizes={js:0,css:0,images:0,fonts:0,total:0};
       for(const file of files) {
         const data=fs.readFileSync('dist/public'+routes[file]);
@@ -106,21 +109,44 @@ async function journeys(lang,width) {
   }
   // The covers are light previews. The selected demo loads on demand.
   assert(!p.frames().some(f=>f.url().includes('/samples/')));
-  await click('#work .next');
-  assert.equal(await el('.project-copy:not([hidden]) h3').textContent(),'Veloc');
-  await el('#work .next').press('ArrowLeft');
-  assert.equal(await el('.screen[data-rank="0"]').getAttribute('data-site'),'lardo');
-  await click('#work .tap-open');
-  await p.frameLocator('#work .lardo iframe').locator('.full-menu').first().waitFor();
-  assert.equal(await el('#work .viewer').getAttribute('aria-modal'),'true');
-  await p.keyboard.press('Escape');
-  assert(await el('#work .tap-open').evaluate(e=>e===document.activeElement));
+  await click('.ft-pick:visible');
+  await el('dialog.ft-choose').waitFor();
+  await click('.ft-choose [data-sector="1"]');
+  assert(await el('body.ft-tailored').count());
+  assert.match(await el('h1').textContent(),/Turn one order|Maak van/);
+  await click('.ft-pick:visible');
+  await click('.ft-choose .ft-clear');
+  assert.equal(await el('body.ft-tailored').count(),0);
+  assert.equal(await el('.pitch .primary').getAttribute('href'),'/'+lang+'/contact');
+  await click('.wideScene [data-place=nora]');
+  assert.equal(await el('.wideScene [data-place=nora]').getAttribute('aria-pressed'),'true');
+  await click('.wideScene [data-place=lardo]');
+  const opener='.wideScene a.primary[data-open-site=lardo]';
+  await click(opener);
+  await p.frameLocator('.live-room iframe').locator('.full-menu').first().waitFor();
+  assert(await el('dialog.live-room[open]').isVisible());
   if(width>760){
-    await click('#work .phone-open');
-    assert(await el('.viewer.large.phone').isVisible());
-    await click('#work .exit');
+    await click('.live-room .phone-view');
+    assert.equal(await el('.phone-view').getAttribute('aria-pressed'),'true');
   }
-  await click('.pitch .outline');
+  await p.keyboard.press('Escape');
+  await p.waitForFunction(s=>document.activeElement.matches(s),opener);
+  const unit='button[data-unit=crm]';
+  const state=await el(unit).getAttribute('aria-pressed');
+  await click(unit);
+  assert.notEqual(await el(unit).getAttribute('aria-pressed'),state);
+  await click(unit);
+  await click('[data-choice=business]');
+  await el('#project-picker').waitFor();
+  await p.keyboard.press('Escape');
+  await click('.options > summary');
+  await click('.hold-price');
+  await click('.goals label:has([value=Business])');
+  assert.match(await el('.matched-summary').textContent(),/887/);
+  assert.match(await el('.matched-summary').textContent(),/5[.,]988/);
+  await click('.swap-price');
+  assert(await el('.estimate-panel[data-plan=Landing]').isVisible());
+  await click('.options > summary');
   for(const i of [0,2,1]){
     await click('[data-case="'+i+'"]');
     assert(await el('[data-panel="'+i+'"]').isVisible());
@@ -146,6 +172,41 @@ async function journeys(lang,width) {
     assert.match(await el('.call-notes p').textContent(),/30/);
     await click('.call-close');
   }
+  await go('costs');
+  await click('label:has([name=site-choice][value=Landing])');
+  assert.match(await el('.glass-estimate output').textContent(),/887/);
+  await click('label:has([name=term][value="24"])');
+  assert.match(await el('.glass-estimate output').textContent(),/1[.,]475/);
+  await click('label:has([name=site-choice][value=Business])');
+  assert.match(await el('.glass-estimate output').textContent(),/11[.,]976/);
+  await click('.glass-estimate .sl-main');
+  assert.match(await el('#project .folio-selection').textContent(),/11[.,]976/);
+  await click('#project .choose-call');
+  await click('.call-notes summary');
+  assert.match(await el('.call-notes p').textContent(),/11[.,]976/);
+  await click('.call-close');
+  await go('packages');
+  await click('.bundle-switch label:has([value=complete])');
+  assert.equal(await p.locator('.ed-layers button').count(),5);
+  await click('.ed-layers button:last-child');
+  await click('.at-explode');
+  await click('.at-table');
+  assert.equal(await el('.at-table').getAttribute('aria-expanded'),'true');
+  await go('services');
+  await click('.orbit-link:nth-of-type(2)');
+  await el('.service-picker dialog[open]').waitFor();
+  await p.keyboard.press('Escape');
+  if(width<=760)await click('.compact-chapter[aria-controls=plan]');
+  await click('label:has([name=choice-starting][value=keep])');
+  await click('label:has([name=choice-outcome][value=repeat])');
+  const plan=el('[data-result=Connect]');
+  assert(await plan.isVisible());
+  assert.equal(await plan.locator('[data-month]').textContent(),'€499');
+  const [file]=await Promise.all([p.waitForEvent('download'),click('.plan-actions button.btn')]);
+  const text=fs.readFileSync(await file.path(),'utf8');
+  assert.match(text,/Customer Growth/);
+  assert.match(text,/€499/);
+  assert.doesNotMatch(text,/30 min|five pages|vijf pagina/);
   await go('guide');await el('.call-checklist input').check();
   assert.equal(await el('.call-checklist progress').getAttribute('value'),'1');
   await go('installers');await click('#simulate');await click('#reassign');await click('#quote');
@@ -157,11 +218,11 @@ async function journeys(lang,width) {
   }
   for(const demo of ['apex','lardo','veloc','nora']){
     await go('work?site='+demo+'&view=demo');
-    const frame=p.frameLocator('.'+demo+' iframe');
+    const frame=p.frameLocator('.live-room iframe:not([hidden])');
     const choose=s=>frame.locator(s).first().click();
     if(demo==='apex')await choose('input[name=repair]:not(:checked)');
     if(demo==='lardo'){await choose('.full-menu');await choose('input[name=guests][value="3"]')}
-    if(demo==='veloc')await choose('.choose');
+    if(demo==='veloc')await frame.locator('.choose[data-original]').first().press('Enter');
     if(demo==='nora'){await choose('input[name=item][value="1"]');await choose('input[name=extra][value="1"]');await choose('.forward')}
     await choose('.submit');await choose('#edit');await choose('.submit');await choose('#confirm');await choose('#restart');
   }

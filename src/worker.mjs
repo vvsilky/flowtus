@@ -32,7 +32,7 @@ export default {
     headers.set('Referrer-Policy','no-referrer');
     headers.set('X-Content-Type-Options','nosniff');
     headers.set('Permissions-Policy','geolocation=(), microphone=(), camera=()');
-    headers.set('Content-Security-Policy',"default-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'; "+
+    headers.set('Content-Security-Policy',"default-src 'self'; style-src 'self' 'sha256-g2+TD6R0CIth/mcxOnrVBH9OXEfGvW/x9ehR7zRw2pY='; base-uri 'none'; object-src 'none'; form-action 'none'; "+
       (sample ? "frame-ancestors 'self'" : "frame-ancestors 'none'; frame-src 'self' https://cal.com"));
     if (origin !== canonicalOrigin || sample || pathname.endsWith('/privacy') || pathname.endsWith('/crm')) headers.set('X-Robots-Tag','noindex');
     return new Response(request.method==='HEAD'?null:asset.body,{headers});

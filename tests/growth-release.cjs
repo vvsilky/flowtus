@@ -1,11 +1,11 @@
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
-const {JSDOM}=require('jsdom');
+const documentFor=require('./dom.cjs');
 const dir=process.argv[2], routes=JSON.parse(fs.readFileSync(dir+'/routes.json'));
 const pages=new Map(), fragments=[];
 for(const [route,file] of Object.entries(routes)){
  if(!/^\/(en|nl)\//.test(route))continue;
- const dom=new JSDOM(fs.readFileSync(dir+'/public'+file,'utf8'),{url:'https://flowtus.net'+route,runScripts:'outside-only'});
+ const dom=documentFor(fs.readFileSync(dir+'/public'+file,'utf8'),{url:'https://flowtus.net'+route,runScripts:'outside-only'});
  const d=dom.window.document;
  pages.set(route,new Set([...d.querySelectorAll('[id]')].map(e=>e.id)));
  for(const a of d.querySelectorAll('header a[hreflang]'))assert.equal(a.textContent.trim(),a.hreflang.toUpperCase(),route);
