@@ -58,6 +58,6 @@ for (const file of Object.values(routes)) {
     fs.copyFileSync(source,dest);
   }
 }
-for(const [file,parts] of Object.entries({'site.js':['assets/appointment.js','growth.js'],'site.css':['review.css']}))
+for(const [file,parts] of Object.entries({'site.js':['assets/appointment.js','growth.js'],'site.css':['review.css','home.css']}))
   for (const part of parts) fs.appendFileSync('dist/public/'+file,'\n'+read('src/'+part));
 console.log('Review only ·', Object.keys(routes).length, 'routes · introductory offer',pilot?'on':'off');

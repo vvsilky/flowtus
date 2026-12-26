@@ -104,6 +104,22 @@ async function journeys(lang,width) {
     await click('header a[hreflang="'+(lang==='nl'?'en':'nl')+'"]');
     await p.waitForURL(base+(lang==='nl'?'/en/':'/nl/')+'*');await settle();await p.goBack();await settle();
   }
+  // The covers are light previews. The selected demo loads on demand.
+  assert(!p.frames().some(f=>f.url().includes('/samples/')));
+  await click('#work .next');
+  assert.equal(await el('.project-copy:not([hidden]) h3').textContent(),'Veloc');
+  await el('#work .next').press('ArrowLeft');
+  assert.equal(await el('.screen[data-rank="0"]').getAttribute('data-site'),'lardo');
+  await click('#work .tap-open');
+  await p.frameLocator('#work .lardo iframe').locator('.full-menu').first().waitFor();
+  assert.equal(await el('#work .viewer').getAttribute('aria-modal'),'true');
+  await p.keyboard.press('Escape');
+  assert(await el('#work .tap-open').evaluate(e=>e===document.activeElement));
+  if(width>760){
+    await click('#work .phone-open');
+    assert(await el('.viewer.large.phone').isVisible());
+    await click('#work .exit');
+  }
   await click('.pitch .outline');
   for(const i of [0,2,1]){
     await click('[data-case="'+i+'"]');

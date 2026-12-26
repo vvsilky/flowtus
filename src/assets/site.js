@@ -1065,6 +1065,25 @@ if(!window.FLOW_OFFLINE)setupForms(new URLSearchParams(location.search));
    }
   }
   $('.prev').onclick=()=>show(index-1);$('.next').onclick=()=>show(index+1);
+  const deck=viewer.closest('.home') && $('.stack');
+  if(deck){
+   let start,swiped=false;
+   deck.onpointerdown=e=>{
+    swiped=false;
+    start=!isLarge()&&e.isPrimary&&e.pointerType!=='mouse'?{id:e.pointerId,x:e.clientX,y:e.clientY}:null;
+   };
+   deck.onpointercancel=()=>{start=null};
+   deck.onpointerup=e=>{
+    if(start?.id!==e.pointerId)return;
+    const dx=e.clientX-start.x,dy=e.clientY-start.y;
+    start=null;
+    if(Math.abs(dx)>Math.max(40,1.5*Math.abs(dy))){
+     swiped=true;
+     show(index+(dx<0?1:-1));
+    }
+   };
+   deck.addEventListener('click',e=>{if(swiped&&e.detail)e.stopPropagation()},true);
+  }
   $('.tap-open').onclick=()=>expand(true);
   $('.expand').onclick=()=>expand(true);$('.phone-open').onclick=()=>{expand(true);resizePhone(true)};$('.exit').onclick=()=>expand(false);
   $('.size').onclick=()=>resizePhone(!viewer.classList.contains('phone'));

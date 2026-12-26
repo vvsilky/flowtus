@@ -1,3 +1,20 @@
+// Reserve the full layout while deferring the lower homepage artwork.
+;(() => {
+  const sections=document.querySelectorAll('.home .ft-grid,.home .rx-start');
+  if(!sections.length)return;
+  if(!window.IntersectionObserver){
+    for(const section of sections)section.classList.add('art-ready');
+    return;
+  }
+  const observer=new IntersectionObserver(entries=>{
+    for(const entry of entries)if(entry.isIntersecting){
+      entry.target.classList.add('art-ready');
+      observer.unobserve(entry.target);
+    }
+  },{rootMargin:'500px'});
+  for(const section of sections)observer.observe(section);
+})();
+
 ;(() => {
   const panel=document.querySelector('#budget.ft-budget');
   if(!panel)return;

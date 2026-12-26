@@ -1,0 +1,147 @@
+/* One continuous surface for the glass mark and four concept sites. */
+.home[data-flow-ui] .night .intro .art { filter:hue-rotate(21deg) saturate(.9) brightness(1.06) }
+.home .signature .pitch h1 { font-size:min(5.06vw,78px); letter-spacing:-.05em; font-weight:440 }
+.home .signature .pitch h1 span { font-weight:480 }
+.home .pitch p { max-width:min(42%,46ch); text-wrap:pretty }
+@media (min-width:761px) {
+  .home .signature:has(#work) .intro { padding-bottom:clamp(18px,1.8vw,32px) }
+}
+.founder-line { display:flex; flex-wrap:wrap; gap:0 20px; margin-top:5px; font-size:14px; color:#d5cfe3 }
+.founder-line a,.lineup a,.studio-links a { display:inline-flex; align-items:center; min-height:44px; text-decoration:none }
+:is(.founder-line,.lineup,.studio-links) a:hover { text-decoration:underline; text-underline-offset:5px }
+.home .night #work { border:0; padding-block:8px clamp(36px,4vw,68px) }
+.home .night #work .showroom { align-items:stretch; grid-template-columns:22% minmax(0,1fr); gap:2% }
+.home .lineup { display:flex; flex-direction:column; justify-content:space-between; align-items:start; padding-top:3vw }
+.home .lineup .overline { font-size:clamp(15px,1.15vw,18px); font-weight:520; letter-spacing:-.02em; margin:0 }
+.home #work .project-copy h3 { font-size:clamp(42px,4.6vw,74px); font-weight:440 }
+.home .project-copy span { font-size:clamp(17px,1.48vw,23px) }
+.home .lineup a { font-size:16px }
+.home #work:before { opacity:.32 }
+.home #work .viewer:not(.large) .controls .track { max-width:none }
+.home #work .viewer:not(.large) .tap-open { display:block; position:absolute; inset:0 auto 0 0; height:100%; z-index:5; border:none; cursor:zoom-in }
+.jacket,.home #work .viewer:not(.large) :is(iframe,.projectnav) { display:none }
+.home #work .viewer:not(.large) .screen { container-type:inline-size }
+.home #work .viewer:not(.large) [data-rank="0"] .jacket {
+  position:absolute; inset:0; display:flex; flex-direction:column; align-items:start; justify-content:center;
+  padding:6%; gap:7%; background:linear-gradient(90deg,#09040385,transparent 68%),var(--picture) center/cover no-repeat;
+  color:#fff6e3; font:6.7cqw/1 Georgia,serif; letter-spacing:-.045em
+}
+.home .jacket em { text-transform:uppercase; position:absolute; right:6%; top:6%; font:600 1.4cqw system-ui; letter-spacing:.14em }
+.home .jacket b { position:absolute; inset:5% 0 auto; text-align:center; font:bold italic 4cqw/1 Georgia,serif }
+.home .jacket small { padding:.86em 1.3em; font:550 1.95cqw/1.1 system-ui; letter-spacing:0; border-radius:.3em; background:#fff6e3; color:#271910 }
+.home .lardo .jacket i { color:#ffe0ac }
+.home #work .viewer:not(.large) :is(.veloc,.nora,.apex) .jacket { font-family:inherit; font-weight:550; letter-spacing:-.05em; font-weight:440 }
+.home #work .viewer:not(.large) :is(.veloc,.nora) .jacket { background-image:var(--picture); color:#101210 }
+.home .jacket :is(i,b) { color:inherit }
+.home .veloc .jacket { text-transform:uppercase; font-style:italic }
+.home .veloc .jacket small,.home .nora .jacket small { background:#151418; color:white }
+.home .nora .jacket b,.home .apex .jacket b { font:600 3cqw/1 system-ui; letter-spacing:.12em }
+.home .viewer.large.phone .screen[data-rank="0"] iframe {
+  width:calc(100% / var(--device-scale,1)); height:calc((100% - var(--safe)) / var(--device-scale,1));
+  transform:scale(var(--device-scale,1))!important; transform-origin:top left
+}
+@media (max-width:850px) {
+  .home .night #work .showroom { grid-template-columns:100%; gap:16px }
+  .home #work .lineup { display:contents }
+  .home .night #work .stage { grid-row:2 }
+  .home #work .project-copy { display:flex; align-items:center; gap:18px }
+  .home #work .project-copy h3 { margin:0; font-size:36px }
+  .home #work .lineup>a { width:fit-content }
+  .home .night #work { padding-top:22px }
+  .home .night #work:after { width:100%; transform:none; opacity:.65 }
+}
+@media (min-width:761px) and (max-width:850px) {
+  .home .night #work .viewer:not(.large) .controls { margin-top:32px }
+}
+@media (max-width:760px) {
+  .home .signature .intro { padding:28px 0 0 }
+  .home .signature .pitch h1 { font-size:min(11.25vw,60px); margin-block:.38em }
+  .home .signature .pitch p { max-width:42ch }
+  .home .signature .intro .art { inset:auto; margin:-5% -10% -3%; width:120%; aspect-ratio:1.9 }
+  .home .founder-line { gap:0 10px; font-size:12px; margin:0; justify-content:space-between }
+  .home .night .pitch .buttons .outline svg { display:none }
+  .home #main .night:has(#work) .pitch .buttons { display:grid; grid-template-columns:1.26fr 1fr; gap:9px }
+  .home #main .night:has(#work) .pitch .buttons a { min-width:0; padding-inline:4px; white-space:nowrap; font-size:clamp(13px,3.8vw,16px) }
+  .home .night #work .viewer:not(.large) .controls .count { display:block; font-size:13px; margin:0 auto }
+  .home .night #work .viewer:not(.large) .controls .track { display:none }
+  .home .mast:has(.fly) .actions .pill { max-width:none; padding-inline:10px }
+  .home .night #work .showroom { gap:18px }
+  .home #work .viewer:not(.large) .stack {
+    --front:min(64vw,280px); height:calc(2.07 * var(--front)); margin:8px 0; aspect-ratio:auto
+  }
+  .home #work .viewer:not(.large) .screen,.home #work .viewer:not(.large) .tap-open { left:calc((100% - var(--front))/2) }
+  .home #work .viewer:not(.large) .screen {
+    transform:translateX(var(--offset,0%)) scale(var(--zoom,1)); background:#0b0b10; border:3px solid #25252c;
+    border-radius:calc(var(--front) * .155); box-shadow:0 0 0 1px #e2dce1,0 12px 30px #03010f99; overflow:hidden
+  }
+  .home #work .screen[data-side="left"] { --offset:-100%; --zoom:.86 }
+  .home #work .screen[data-side="right"] { --offset:100%; --zoom:.86 }
+  .home #work .screen[data-side="away"] { visibility:hidden }
+  .home #work .viewer:not(.large) .screen:before {
+    content:''; position:absolute; inset:1.25% 38% auto; height:3%; background:#010103; border-radius:20px; box-shadow:0 0 1px #ffffff90
+  }
+  .home #work .viewer:not(.large) .screen :is(.pick,.jacket) {
+    inset:5% 0 0; height:95%; padding:10% 7%; justify-content:flex-start; gap:5%; font-size:11cqw;
+    background:var(--back) var(--picture) 70% bottom/auto 59% no-repeat
+  }
+  .home #work .viewer:not(.large) .screen.veloc { --back:#ddf700 }
+  .home #work .viewer:not(.large) .screen .pick span,.home .screen .jacket b { display:block; position:static; font-size:7cqw; padding:0; width:auto }
+  .home #work .viewer:not(.large) .screen .pick { display:flex; align-items:flex-start }
+  .home #work .viewer:not(.large) .screen .pick:before { display:none }
+  .home .screen .jacket small { font-size:4cqw }
+  .home .screen .jacket em { font-size:3cqw }
+  .home #work .viewer:not(.large) .controls { margin-top:24px; gap:8px }
+  .home #work .viewer:not(.large) .controls .phone-open { display:none }
+  .home #work .viewer:not(.large) .controls .expand { padding-inline:12px }
+}
+@media (max-width:365px) {
+  .home #main .night:has(#work) .pitch .buttons .primary svg { display:none }
+  .home #main .night:has(#work) .pitch .buttons a.primary { font-size:13px; padding:0 4px }
+  .home .founder-line { gap:0 5px; font-size:11.5px }
+  .home #work .viewer:not(.large) .expand { margin-right:auto }
+}
+
+/* A single dark chapter for the order example and its economics. */
+.home .night :is(.rx-roi,.rx-demo) {
+  --rx-text:#faf9ff; --rx-body:#d0ccdb; --rx-tone:#cfbcff; --rx-line:#ffffff29;
+  background:transparent; color:var(--rx-text); border-top:1px solid var(--rx-line)
+}
+.home .rx-band h2 { font-size:clamp(36px,4.25vw,68px); letter-spacing:-.05em; font-weight:440 }
+.home .night :is(.rx-case,.rx-calc) { background:linear-gradient(128deg,#29263a,#191821 80%); box-shadow:inset 0 1px #fff1 }
+.home .rx-fields input { background:#121119; color:white; border-color:#686479; color-scheme:dark }
+.home .rx-fields input[aria-invalid=true] { border-color:#ff9eae }
+.home .rx-calc [role=status] { color:#ffb6bc }
+.home .rx-calc [data-return] { color:var(--rx-tone) }
+
+/* Keep the glass illustrations on white paper. */
+.home .ft-shell { width:min(89.5%,1280px); margin:auto }
+.home .ft-heading #ft-title { font-size:clamp(42px,5.25vw,80px); letter-spacing:-.052em; font-weight:440 }
+.home .ft-grid { gap:clamp(24px,4vw,64px) }
+.home .ft-grid .ft-plan { --ink:#15151d; --muted:#494854; --line:#dad8e3; --accent:#58478c; background:none; padding:0; border:none }
+.home .ft-grid .ft-tag { flex-direction:column; align-items:start; gap:24px }
+.home .ft-grid .ft-symbol { width:clamp(140px,14vw,208px); height:auto; margin:auto }
+.home .ft-grid .ft-links .ft-action { color:white; background:#15141b; border:0 }
+.home .ft-grid .ft-links .ft-action:hover,.home .ft-grid .ft-core .ft-action.ft-fill:hover { color:white; background:#453369 }
+.home .ft-grid .ft-core .ft-action.ft-fill { color:white; background:linear-gradient(150deg,#322a4d,#13131a 68%,#706097) }
+.home .rx-start { padding-block:10px 0 }
+.home .rx-start .rx-width { padding:clamp(22px,5vw,76px); display:grid; grid-template-columns:1.1fr 1fr; background:#f4f3fa; border-radius:30px }
+.home .rx-start .rx-width>* { grid-column:1 }
+.home .rx-start .post { grid-area:1/2/6; width:95%; margin:auto; z-index:auto }
+.home .rx-start ol { grid-template-columns:1fr; gap:20px; margin:15px 0 }
+.home .rx-start h3 { margin:8px 0 }
+.home .rx-start p { font-size:16px }
+.home .studio-links { display:flex; flex-wrap:wrap; align-items:center; gap:0 32px; border-block:1px solid #dad8e3; padding:12px 0; font-size:16px }
+.home .studio-links span { margin-right:auto }
+.home .studio-links a { color:#58478c }
+.home .final-wave #project p { font-size:clamp(16px,1.32vw,20px); line-height:1.5; max-width:48ch; color:#ddd9ea; margin:20px 0 0 }
+@media(max-width:760px) {
+  .home .rx-start .rx-width { display:block }
+  .home .rx-start .post { width:min(60%,205px) }
+  .home .studio-links { display:grid; padding-block:20px }
+  .home .studio-links span { margin-bottom:12px }
+  .home .final-wave .wrap { display:grid; justify-items:start; gap:24px }
+  .home .ft-grid { gap:48px }
+}
+@media (scripting:enabled) {
+  .home :is(.ft-grid,.rx-start):not(.art-ready) :is(.ft-symbol,.post) { background-image:none }
+}
