@@ -1,0 +1,34 @@
+<section class="rx-band wrap" id="example" aria-labelledby="reorder-title">
+  <div class="rx-case">
+    <div class="cycle-copy">
+      <span class="order-caption">Customer Growth · fictional example</span>
+      <h2 id="reorder-title">Time to <em class="accent-script">reorder?</em></h2>
+      <p>Sam buys shipping boxes from you every six weeks. When would you send a reminder?</p>
+      <div class="rx-tabs" hidden role="group" aria-label="Choose an order scenario">
+        <button type="button" aria-pressed="false" data-case="0">Due soon</button>
+        <button type="button" aria-pressed="true" data-case="1">Overdue</button>
+        <button type="button" aria-pressed="false" data-case="2">Reordered</button>
+      </div>
+    </div>
+    <div class="cycle-reading" aria-live="polite" aria-atomic="true">
+      <div data-panel="0" hidden>
+        <div class="cycle-advice"><h3>One week to go</h3><p>Delivery takes a week. If Sam has agreed to emails, a reminder today could save a last-minute order.</p></div>
+        <div class="dial-text"><span>Last order</span><b>35</b><span>days ago</span><small>Usually every 42 days</small></div>
+        <div class="cycle-mail"><span class="post" aria-hidden="true"></span><div><small>Draft email</small>Need more boxes next week?</div></div>
+      </div>
+      <div data-panel="1">
+        <div class="cycle-advice"><h3>Two weeks overdue</h3><p>I’d check for a recent order, a complaint or an opt-out before sending Sam a link to buy the same boxes again.</p></div>
+        <div class="dial-text"><span>Last order</span><b>56</b><span>days ago</span><small>Usually every 42 days</small></div>
+        <div class="cycle-mail"><span class="post" aria-hidden="true"></span><div><small>Draft email</small>Running low on shipping boxes?</div></div>
+      </div>
+      <div data-panel="2" hidden>
+        <div class="cycle-advice"><h3>Skip the reminder</h3><p>Sam just ordered. The CRM takes Sam off this list and starts counting again from the new order.</p></div>
+        <div class="dial-text"><span>Last order</span><b>2</b><span>days ago</span><small>Usually every 42 days</small></div>
+        <div class="cycle-mail"><span class="instrument" data-art="crm" aria-hidden="true"></span><div><small>Flowtus CRM</small>New order received</div></div>
+      </div>
+    </div>
+    <div class="cycle-art" aria-hidden="true">{{orderClock}}</div>
+    <a class="growth-guide" href="/en/connect">How Customer Growth works ↗</a>
+  </div>
+  {{report}}
+</section>

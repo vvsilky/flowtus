@@ -1,0 +1,34 @@
+<section class="rx-band wrap" id="example" aria-labelledby="reorder-title">
+  <div class="rx-case">
+    <div class="cycle-copy">
+      <span class="order-caption">Customer Growth · fictief voorbeeld</span>
+      <h2 id="reorder-title">Tijd om bij <em class="accent-script">te bestellen?</em></h2>
+      <p>Sam koopt elke zes weken verzenddozen bij je. Wanneer stuur je een herinnering?</p>
+      <div class="rx-tabs" hidden role="group" aria-label="Kies een bestelmoment">
+        <button type="button" aria-pressed="false" data-case="0">Bijna op</button>
+        <button type="button" aria-pressed="true" data-case="1">Te laat</button>
+        <button type="button" aria-pressed="false" data-case="2">Al besteld</button>
+      </div>
+    </div>
+    <div class="cycle-reading" aria-live="polite" aria-atomic="true">
+      <div data-panel="0" hidden>
+        <div class="cycle-advice"><h3>Nog één week</h3><p>Duurt bezorgen een week? Dan komt een herinnering vandaag goed uit, als Sam toestemming heeft gegeven voor e-mail.</p></div>
+        <div class="dial-text"><span>Laatste bestelling</span><b>35</b><span>dagen geleden</span><small>Normaal elke 42 dagen</small></div>
+        <div class="cycle-mail"><span class="post" aria-hidden="true"></span><div><small>Conceptmail</small>Volgende week weer dozen nodig?</div></div>
+      </div>
+      <div data-panel="1">
+        <div class="cycle-advice"><h3>Twee weken te laat</h3><p>Ik controleer eerst op nieuwe orders, klachten en afmeldingen. Daarna kan Sam met één link dezelfde dozen bestellen.</p></div>
+        <div class="dial-text"><span>Laatste bestelling</span><b>56</b><span>dagen geleden</span><small>Normaal elke 42 dagen</small></div>
+        <div class="cycle-mail"><span class="post" aria-hidden="true"></span><div><small>Conceptmail</small>Nog genoeg verzenddozen op voorraad?</div></div>
+      </div>
+      <div data-panel="2" hidden>
+        <div class="cycle-advice"><h3>Geen herinnering nodig</h3><p>Sam heeft alweer besteld. Het CRM haalt Sam van de lijst en telt opnieuw vanaf de laatste bestelling.</p></div>
+        <div class="dial-text"><span>Laatste bestelling</span><b>2</b><span>dagen geleden</span><small>Normaal elke 42 dagen</small></div>
+        <div class="cycle-mail"><span class="instrument" data-art="crm" aria-hidden="true"></span><div><small>Flowtus CRM</small>Nieuwe bestelling ontvangen</div></div>
+      </div>
+    </div>
+    <div class="cycle-art" aria-hidden="true">{{orderClock}}</div>
+    <a class="growth-guide" href="/nl/connect">Zo werkt Customer Growth ↗</a>
+  </div>
+  {{report}}
+</section>

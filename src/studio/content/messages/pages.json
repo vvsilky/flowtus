@@ -1,0 +1,458 @@
+{
+  "pagesOpenFictionalExample": {
+    "en": "Open fictional example",
+    "nl": "Open fictief voorbeeld"
+  },
+  "pagesPlanADinnerChooseABikeBook": {
+    "en": [
+      "Plan a dinner",
+      "Choose a bike",
+      "Book a visit",
+      "Price a repair"
+    ],
+    "nl": [
+      "Plan een diner",
+      "Kies een fiets",
+      "Boek een bezoek",
+      "Bereken de kosten"
+    ]
+  },
+  "pagesSeeWhatDinnerForFourCostsBefore": {
+    "en": [
+      "See what dinner for four costs before reserving a table.",
+      "Compare bikes by terrain, choose a frame and check the delivery cost.",
+      "See how a scalp massage changes the price and the time you’ll leave.",
+      "Choose the work and decide when the mechanic needs approval."
+    ],
+    "nl": [
+      "Bekijk de prijs voor vier personen voordat je een tafel reserveert.",
+      "Vergelijk fietsen per terrein, kies een framemaat en bekijk de bezorgkosten.",
+      "Bekijk wat een hoofdmassage doet met de prijs en hoe laat je klaar bent.",
+      "Kies het werk en bepaal wanneer de monteur om toestemming vraagt."
+    ]
+  },
+  "pagesWhatCanYourCustomersDo": {
+    "en": "What can your customers <em>do?</em>",
+    "nl": "Wat kunnen je klanten <em>doen?</em>"
+  },
+  "pagesDinnerShopSalonGarage": {
+    "en": [
+      "Dinner",
+      "Shop",
+      "Salon",
+      "Garage"
+    ],
+    "nl": [
+      "Diner",
+      "Winkel",
+      "Salon",
+      "Garage"
+    ]
+  },
+  "pagesInteractiveConceptsForFictionalBusinesses": {
+    "en": "Interactive concepts for fictional businesses",
+    "nl": "Interactieve concepten voor fictieve bedrijven"
+  },
+  "pagesServices": {
+    "en": "Services",
+    "nl": "Diensten"
+  },
+  "pagesOnlineBookings": {
+    "en": "Online bookings",
+    "nl": "Online boeken"
+  },
+  "pagesBackToTop": {
+    "en": "Back to top",
+    "nl": "Naar boven"
+  },
+  "pagesEditYourServices": {
+    "en": "Edit your services",
+    "nl": "Diensten aanpassen"
+  },
+  "pagesChooseYourBusinessThenAdjustTheGoal": {
+    "en": "Choose your business, then adjust the goal.",
+    "nl": "Kies je bedrijf en pas daarna het doel aan."
+  },
+  "pagesConcept": {
+    "en": "Concept",
+    "nl": "Concept"
+  },
+  "pagesViewProject": {
+    "en": "View project",
+    "nl": "Bekijk project"
+  },
+  "pagesSelectedSalonLook": {
+    "en": "Selected salon look",
+    "nl": "Gekozen kapsel"
+  },
+  "pagesSelectedBicycle": {
+    "en": "Selected bicycle",
+    "nl": "Gekozen fiets"
+  },
+  "pagesInteractiveConcept": {
+    "en": "Interactive concept",
+    "nl": "Interactief concept"
+  },
+  "pagesTryATimeThenAddATreatment": {
+    "en": "Try a time, then add a treatment. Your finish time and total update together.",
+    "nl": "Kies een tijd en voeg een behandeling toe. De eindtijd en totaalprijs veranderen mee."
+  },
+  "pagesChooseTheBikeSizeAndDeliveryTake": {
+    "en": "Choose the bike, size and delivery. Take your selection straight to the basket.",
+    "nl": "Kies een fiets, framemaat en bezorgwijze. Neem je keuze mee naar de winkelmand."
+  },
+  "pagesRestaurantInHaarlem": {
+    "en": "Restaurant in Haarlem",
+    "nl": "Restaurant in Haarlem"
+  },
+  "pagesHomeMenuContact": {
+    "en": "Home     Menu     Contact",
+    "nl": "Home     Menu     Contact"
+  },
+  "pagesWelcomeToLardo": {
+    "en": "Welcome to Lardo",
+    "nl": "Welkom bij Lardo"
+  },
+  "pagesCallUsForTodaySMenuAnd": {
+    "en": "Call us for today’s menu and prices.",
+    "nl": "Bel ons voor het menu en de prijzen van vandaag."
+  },
+  "pagesLardoMenuWithCoursePricesAndA": {
+    "en": "Lardo menu with course prices and a direct route to book a table",
+    "nl": "Menu van Lardo met prijzen en een knop om te reserveren"
+  },
+  "pagesAFictionalStartingPointAndTheWorking": {
+    "en": "A fictional starting point and the working Lardo site. Drag across the same screen to see where the menu, prices and reservation moved.",
+    "nl": "Een fictief begin en de werkende site van Lardo. Verschuif de lijn om het menu, de prijzen en de reservering te vergelijken."
+  },
+  "pagesTypographyAMenuYouCanScanThe": {
+    "en": [
+      [
+        "Typography",
+        "A menu you can scan",
+        "The dish names stand out from the ingredients. Prices line up on the right so guests can compare without hunting."
+      ],
+      [
+        "Phone",
+        "Designed for a thumb",
+        "The same three dishes stay visible on a phone. A single tap takes guests straight to the reservation."
+      ],
+      [
+        "Navigation",
+        "A shorter route to dinner",
+        "The menu and the booking action share the first screen. Guests can pick a dish and keep that choice as they plan their visit."
+      ],
+      [
+        "Speed",
+        "Load the detail when it matters",
+        "The preview uses a phone-sized image on small screens. The interactive restaurant loads when you choose to open it."
+      ]
+    ],
+    "nl": [
+      [
+        "Letters",
+        "Een leesbare kaart",
+        "De namen vallen op tussen de ingrediënten. De prijzen staan rechts, zodat je ze makkelijk kunt vergelijken."
+      ],
+      [
+        "Mobiel",
+        "Gemaakt voor je duim",
+        "Op je telefoon zie je dezelfde drie gerechten. Met één tik ga je naar de reservering."
+      ],
+      [
+        "Navigatie",
+        "Sneller aan tafel",
+        "Het menu en de reservering staan samen in beeld. Je keuze blijft bewaard als je verdergaat."
+      ],
+      [
+        "Snelheid",
+        "Detail op het juiste moment",
+        "Op een klein scherm laden we een kleinere afbeelding. Het interactieve restaurant opent pas als je dat wilt."
+      ]
+    ]
+  },
+  "pagesHostingAndEnquiryManagement": {
+    "en": "Hosting and enquiry management",
+    "nl": "Hosting en aanvragen"
+  },
+  "pagesCustomDesignShopsAndWebApps": {
+    "en": "Custom design, shops and web apps",
+    "nl": "Maatwerk, webshops en webapps"
+  },
+  "pagesFromPreviewToHandover": {
+    "en": "From preview to handover",
+    "nl": "Van voorbeeld tot overdracht"
+  },
+  "pagesPaymentCareAndCancellation": {
+    "en": "Payment, care and cancellation",
+    "nl": "Betaling, onderhoud en opzeggen"
+  },
+  "pagesTailorThisProjectToMyBusiness": {
+    "en": "Tailor this project to my business",
+    "nl": "Pas dit project aan mijn bedrijf aan"
+  },
+  "pagesTheClientCanChooseALookAnd": {
+    "en": "The client can choose a look and add a treatment. The stylist sees how long to keep the chair free.",
+    "nl": "De klant kiest een look en voegt een behandeling toe. De kapper ziet meteen hoelang de stoel bezet is."
+  },
+  "pagesPhonePreview": {
+    "en": "Phone preview",
+    "nl": "Mobiele versie"
+  },
+  "pagesSimulation": {
+    "en": "Simulation",
+    "nl": "Simulatie"
+  },
+  "pagesStatus": {
+    "en": "Status",
+    "nl": "Status"
+  },
+  "pagesNextStep": {
+    "en": "Next step",
+    "nl": "Volgende stap"
+  },
+  "pagesInsideACustomerRecord": {
+    "en": "Inside a customer <em>record</em>",
+    "nl": "In het <em>klantdossier</em>"
+  },
+  "pagesTakeOverThePipeline": {
+    "en": "Take over the <em>pipeline</em>",
+    "nl": "Bekijk de <em>pijplijn</em>"
+  },
+  "pagesOpenTheStudioWorkspaceMoveAProposal": {
+    "en": "Open the studio workspace, move a proposal or try a follow-up rule with fictional contacts. Changes stay in this preview.",
+    "nl": "Open de werkruimte, verplaats een offerte of probeer een opvolgregel met fictieve contacten. Wijzigingen blijven in dit voorbeeld."
+  },
+  "pagesOpenCRMExample": {
+    "en": "Open CRM example",
+    "nl": "Open CRM-voorbeeld"
+  },
+  "pagesBringAQuestionOrALinkTo": {
+    "en": "Bring a question or a link to your site. If we’re a fit, I’ll send the scope, price and timeline in writing before you decide.",
+    "nl": "Neem een vraag of een link naar je site mee. Als het past, stuur ik je de aanpak, prijs en planning op papier voordat je beslist."
+  },
+  "pagesTheWaagByTheSpaarne": {
+    "en": "The Waag by the Spaarne",
+    "nl": "De Waag aan het Spaarne"
+  },
+  "pagesInsideThisPackage": {
+    "en": "Inside this package",
+    "nl": "In dit pakket"
+  },
+  "pagesSetup": {
+    "en": "Setup",
+    "nl": "Eenmalig"
+  },
+  "pagesSupport": {
+    "en": "Support",
+    "nl": "Onderhoud"
+  },
+  "pagesSeeAllOneAndTwoYearTotals": {
+    "en": "See all one and two-year totals",
+    "nl": "Alle totalen voor één en twee jaar"
+  },
+  "pagesEvaWorkshop": {
+    "en": "Eva · Workshop",
+    "nl": "Eva · Werkplaats"
+  },
+  "pagesRequestHistory": {
+    "en": "Request history",
+    "nl": "Aanvraaghistorie"
+  },
+  "pagesThisMonthSChecks": {
+    "en": "This month’s checks",
+    "nl": "Controles deze maand"
+  },
+  "pagesSaveSampleReport": {
+    "en": "Save sample report",
+    "nl": "Voorbeeldrapport opslaan"
+  },
+  "pagesWhereDidTheTestStop": {
+    "en": "Where did the test stop?",
+    "nl": "Waar liep je vast?"
+  },
+  "pagesChooseAResult": {
+    "en": "Choose a result",
+    "nl": "Kies een resultaat"
+  },
+  "pagesFindingTheFormFixingAMistakeMissing": {
+    "en": [
+      "Finding the form",
+      "Fixing a mistake",
+      "Missing email",
+      "No one followed up",
+      "Everything worked"
+    ],
+    "nl": [
+      "Formulier vinden",
+      "Een fout herstellen",
+      "Geen e-mail",
+      "Geen opvolging",
+      "Alles werkte"
+    ]
+  },
+  "pagesGettingStartedCostAndTimingAfterLaunch": {
+    "en": [
+      "Getting started",
+      "Cost and timing",
+      "After launch"
+    ],
+    "nl": [
+      "Aan de slag",
+      "Kosten en planning",
+      "Na de lancering"
+    ]
+  },
+  "pagesWhenYouChooseABusinessProjectOptions": {
+    "en": "When you choose a business, project options or an estimate, this tab can remember those choices for the session. Use Reset choices in the business menu to clear them. We don’t send those preferences to the booking calendar automatically.",
+    "nl": "Kies je een bedrijf, projectopties of een raming, dan kan dit tabblad die keuzes tijdens je bezoek onthouden. Met Keuzes wissen in het bedrijfskeuzemenu verwijder je ze. We sturen ze niet automatisch naar de boekingsagenda."
+  },
+  "pagesOnePageQuoteFlowComplete": {
+    "en": [
+      "One page",
+      "Quote flow",
+      "Complete"
+    ],
+    "nl": [
+      "Eén pagina",
+      "Offertetraject",
+      "Compleet"
+    ]
+  },
+  "pagesWebsitesThatTurnInterestIntoBusiness": {
+    "en": "Websites that<br>turn <em>interest</em><br><span>into business</span>",
+    "nl": "Websites die<br><em>interesse</em> omzetten<br><span>in aanvragen</span>"
+  },
+  "pagesChooseAGoalAdjustTheServicesAnd": {
+    "en": "Choose a goal, adjust the services and follow one customer through your setup.",
+    "nl": "Kies een doel, pas de diensten aan en volg een klant door je systeem."
+  },
+  "pagesEstimate": {
+    "en": "Estimate · ",
+    "nl": "Raming · "
+  },
+  "pagesStartWithOnePageAddAQuote": {
+    "en": "Start with one page, add a quote form and follow-up, or bring your whole team onto a new system. Prices exclude VAT. Support is optional.",
+    "nl": "Begin met één pagina, koppel offertes aan je CRM of stap met je team over op een nieuw systeem. Prijzen zijn exclusief btw. Onderhoud is optioneel."
+  },
+  "pagesAlreadyHavePartOfIt": {
+    "en": "Already have part of it?",
+    "nl": "Heb je al een deel?"
+  },
+  "pagesWhatIBelieve": {
+    "en": "What I <em>believe</em>",
+    "nl": "Waar ik in <em>geloof</em>"
+  },
+  "pagesAGoodWebsiteShouldGiveYouTime": {
+    "en": "A good website should give you time back.",
+    "nl": "Een goede website geeft je tijd terug."
+  },
+  "pagesYouShouldKnowWhatYouRePaying": {
+    "en": "You should know what you’re paying for, what you’ll own and what you can change yourself.",
+    "nl": "Je hoort te weten waarvoor je betaalt, wat van jou is en wat je zelf kunt aanpassen."
+  },
+  "pagesAndIfASimplerFixWillDo": {
+    "en": "And if a simpler fix will do the job, I’ll tell you.",
+    "nl": "En als een kleine aanpassing genoeg is, zeg ik dat."
+  },
+  "pagesANoteFromHaarlem": {
+    "en": "A note from <em>Haarlem</em>",
+    "nl": "Een bericht uit <em>Haarlem</em>"
+  },
+  "pagesSendMeTheLinkYourCustomersSee": {
+    "en": "Send me the link your customers see first. I’d like to know what they usually call you to ask. That’s where we can start.",
+    "nl": "Stuur me de link die je klanten als eerste zien. Ik ben benieuwd waar ze je meestal over bellen. Daar kunnen we beginnen."
+  },
+  "pagesPilotInDevelopmentWeCanDiscussYour": {
+    "en": "Pilot in development. We can discuss your process now. The workspace uses fictional records. No paid plans or live trials.",
+    "nl": "Pilot in ontwikkeling. We kunnen je proces nu bespreken. De werkruimte bevat fictieve gegevens. Er zijn geen betaalde abonnementen of live proefversies."
+  },
+  "pagesBrowseEveryService": {
+    "en": "Browse every service",
+    "nl": "Bekijk alle diensten"
+  },
+  "pagesBackToContents": {
+    "en": "Back to contents",
+    "nl": "Terug naar de inhoud"
+  },
+  "pagesFollowUpEveryQuote": {
+    "en": "Follow up every <em>quote</em>",
+    "nl": "Volg elke <em>offerte</em> op"
+  },
+  "pagesGiveEachRequestAnOwnerAndA": {
+    "en": "Give each request an owner and a callback time. See which quotes still need an answer, all in your existing CRM.",
+    "nl": "Geef elke aanvraag een eigenaar en een belmoment. Zie in je eigen CRM welke offertes nog op een antwoord wachten."
+  },
+  "pagesWhoCallsEvaBack": {
+    "en": "Who calls <em>Eva</em> back?",
+    "nl": "Wie belt <em>Eva</em> terug?"
+  },
+  "pagesChooseAnInstallationAndSendEvaS": {
+    "en": "Choose an installation and send Eva’s request. Then try sending a quote and see what happens if she accepts.",
+    "nl": "Kies een installatie en stuur Eva’s aanvraag door. Verstuur daarna een offerte en kijk wat er gebeurt als ze akkoord gaat."
+  },
+  "pagesPreferASpreadsheet": {
+    "en": "Prefer a <em>spreadsheet?</em>",
+    "nl": "Liever een <em>spreadsheet?</em>"
+  },
+  "pagesFlowtusLocalStudio": {
+    "en": "Flowtus · Local studio",
+    "nl": "Flowtus · Lokale studio"
+  },
+  "pagesATableByTheSpaarne": {
+    "en": "A table by <em>the Spaarne</em>",
+    "nl": "Een tafel aan <em>het Spaarne</em>"
+  },
+  "pagesFourFriendsAreLookingForDinnerOn": {
+    "en": "Four friends are looking for dinner on their walk along the river. Can they check the menu and the price before they reach the door? Try it on your phone with Lardo, a fictional restaurant.",
+    "nl": "Vier vrienden wandelen langs het water en zoeken een plek om te eten. Kunnen ze onderweg al het menu en de prijzen bekijken? Probeer het op je telefoon bij het fictieve restaurant Lardo."
+  },
+  "pagesBeyondTheCityCentre": {
+    "en": "Beyond the city centre",
+    "nl": "Ook buiten het centrum"
+  },
+  "pagesIfYouTravelToYourCustomersShow": {
+    "en": "If you travel to your customers, show where you work. A visitor from Heemstede can check their postcode before filling in a quote request. Your team receives the address alongside the job details.",
+    "nl": "Werk je bij klanten op locatie? Laat zien waar je komt. Een bezoeker uit Heemstede kan eerst de postcode controleren en daarna een offerte aanvragen. Je team krijgt het adres samen met de gegevens van de klus."
+  },
+  "pagesIRunFlowtusInHaarlemIM": {
+    "en": "I run Flowtus in Haarlem. I’m the person you’ll talk to about your website, the one who builds it and the one you can call afterwards.",
+    "nl": "Ik run Flowtus in Haarlem. Je bespreekt je website met mij, ik bouw hem en je kunt me ook na de lancering bellen."
+  },
+  "pagesFounder": {
+    "en": "Founder",
+    "nl": "Oprichter"
+  },
+  "pagesTurnCardOver": {
+    "en": "Turn card over",
+    "nl": "Kaartje omdraaien"
+  },
+  "pagesWhereIStart": {
+    "en": "Where I <em>start</em>",
+    "nl": "Waar ik <em>begin</em>"
+  },
+  "pagesMyBackgroundIsInCRMMarketingAutomation": {
+    "en": "My background is in CRM, marketing automation and APIs. It’s why I usually start a website project by asking to see the last enquiry you received.",
+    "nl": "Mijn achtergrond ligt in CRM, marketingautomatisering en API’s. Daarom begin ik een websiteproject meestal met de vraag of ik de laatste aanvraag mag zien."
+  },
+  "pagesIWantToKnowWhatMadeThe": {
+    "en": "I want to know what made the customer get in touch, what they had to explain twice and who picked up the phone. Sometimes the most useful change is a single question on a form.",
+    "nl": "Ik wil weten waarom de klant contact opnam, wat die twee keer moest uitleggen en wie er terugbelde. Soms maakt één vraag op een formulier al het verschil."
+  },
+  "pagesWhatIDKeep": {
+    "en": "What I’d <em>keep</em>",
+    "nl": "Wat ik zou <em>behouden</em>"
+  },
+  "pagesIfAPageAlreadyBringsInThe": {
+    "en": "If a page already brings in the right enquiries, I’d keep it. If those enquiries sit in a shared inbox, I’d start there.",
+    "nl": "Levert een pagina al de juiste aanvragen op? Dan zou ik die houden. Blijven die aanvragen liggen in een gedeelde inbox? Dan zou ik daar beginnen."
+  },
+  "pagesBeforeYouDecideILlPutThe": {
+    "en": "Before you decide, I’ll put the changes, price and timing in writing. We’ll agree on a way to test the result together.",
+    "nl": "Voor je beslist, zet ik de aanpassingen, de prijs en de planning op papier. We spreken ook af hoe we het resultaat samen testen."
+  },
+  "pagesExploreTheWork": {
+    "en": "Explore the work",
+    "nl": "Bekijk het werk"
+  }
+}

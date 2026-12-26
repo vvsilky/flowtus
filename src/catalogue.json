@@ -1,0 +1,9 @@
+{
+  "launch": {"setup": 299, "monthly": 49},
+  "growth": {"monthly": 499},
+  "automation": {"from": 1500},
+  "terms": {
+    "nl": "Alle prijzen zijn exclusief btw. Kosten voor licenties, gebruik, gegevens opschonen en extra koppelingen bespreken we vooraf. Voor een webshop of boekingssysteem op maat krijg je een aparte offerte.",
+    "en": "Prices exclude VAT. We agree licence fees, usage costs, data clean-up and extra integrations in advance. Custom shops and booking systems are quoted separately."
+  }
+}

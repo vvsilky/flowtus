@@ -1,0 +1,226 @@
+/* The Studio silk seam frames one continuous Customer Growth demonstration. */
+.order-story {
+  background:radial-gradient(ellipse 42% 26% at 73% 29%,#42385f,transparent),
+    radial-gradient(ellipse 38% 25% at 27% 71%,#37304f,transparent),var(--ft-night,#100f17);
+  overflow:clip;
+}
+.order-edge { display:block; width:100%; height:clamp(74px,10vw,174px); background:white }
+.order-edge:first-child { transform:scaleY(-1) }
+.order-edge:last-child { transform:scaleX(-1) }
+.order-story .rx-band {
+  background:transparent; --rx-text:#faf9ff; --rx-body:#cecbd9; --rx-tone:#d3c3ff; --rx-line:#ffffff32;
+  padding-block:clamp(34px,4vw,70px);
+}
+.order-story #example { padding-bottom:0 }
+.order-story .rx-case,.order-story .rx-roi .rx-pair {
+  display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 7%; align-items:start;
+}
+.order-story .rx-case { background:none; padding:0; border:0; align-content:center }
+.order-story .cycle-copy { grid-area:1/1; align-self:end }
+.order-story .cycle-copy p { font-size:clamp(18px,1.52vw,23px); line-height:1.42; max-width:35ch }
+.order-story :is(.order-caption,.rx-label) {
+  display:flex; align-items:center; gap:12px; color:var(--rx-tone);
+  font-size:clamp(14px,1.1vw,17px); font-weight:480; line-height:1.4;
+}
+.order-story :is(.order-caption,.rx-label)::before { content:""; width:30px; height:1px; background:currentColor; flex:none }
+body #main :is(.order-story,.studio-offers,.rx-faq .ft-faq .lead) h2 {
+  font-size:clamp(42px,5vw,78px); font-weight:440; line-height:1.02; letter-spacing:-.055em; margin:18px 0 24px;
+  text-wrap:balance;
+}
+body #main .order-story h2 em.accent-script { color:#d5c3ff }
+body[data-flow-ui] .order-story .rx-tabs:not([hidden]) {
+  margin:clamp(20px,2.4vw,40px) 0 0; border-radius:0; background:none; padding:0;
+  border-bottom:1px solid var(--rx-line); gap:clamp(14px,2.6vw,42px);
+}
+body[data-flow-ui] .order-story .rx-tabs button {
+  flex:none; background:none; box-shadow:none; border:none; border-radius:0; padding:12px 0 15px;
+  font-size:clamp(15px,1.25vw,19px); color:#bdb9cb; letter-spacing:-.025em;
+}
+body[data-flow-ui] .order-story .rx-tabs button:is(:hover,[aria-pressed=true]) { color:white }
+body[data-flow-ui] .order-story .rx-tabs button[aria-pressed=true] { box-shadow:0 2px var(--rx-tone) }
+.cycle-reading,.cycle-reading>[data-panel]:not([hidden]),.order-story .rx-calc { display:contents }
+.cycle-advice { grid-area:2/1 }
+.order-story .cycle-advice h3 { margin-top:26px }
+.order-story .cycle-advice p { font-size:clamp(16px,1.21vw,19px); max-width:48ch; min-height:4.56em }
+.order-story .growth-guide { grid-area:3/1; justify-self:start; margin-top:8px }
+.order-story .report { width:100%; max-width:none; padding:0; margin-top:clamp(32px,4vw,68px); border-bottom:1px solid var(--rx-line) }
+.order-story .report summary { padding:22px 0 }
+.order-story .report .rx-pair { max-width:none; padding-bottom:48px }
+
+/* The number, the crystal and the message share a single square on the grid. */
+.order-story .rx-case { --days:56; --angle:252deg }
+.order-story .rx-case:has([data-case="0"][aria-pressed=true]) { --days:35; --angle:157.5deg }
+.order-story .rx-case:has([data-case="2"][aria-pressed=true]) { --days:2; --angle:9deg }
+.cycle-art,.dial-text,.cycle-mail {
+  grid-area:1/2/4; place-self:center; width:min(100%,520px); z-index:1;
+}
+.cycle-art { aspect-ratio:1; filter:drop-shadow(0 26px 26px #050313a6) }
+.cycle-art svg { width:100%; height:auto; display:block; stroke:none; stroke-linecap:butt }
+.cycle-art .elapsed { stroke-dasharray:var(--days) 80 }
+.cycle-art .marker { transform-origin:250px 250px; transform:rotate(var(--angle)) }
+@media(prefers-reduced-motion:no-preference) {
+  .cycle-art .elapsed,.cycle-art .marker { transition:stroke-dasharray .78s cubic-bezier(.22,.74,.19,1),transform .78s cubic-bezier(.22,.74,.19,1) }
+}
+.dial-text {
+  position:relative; z-index:2; display:grid; justify-items:center; gap:.3em; font-size:clamp(15px,1.5vw,22px);
+  letter-spacing:-.03em; line-height:1.16; color:#e7e2fc;
+}
+.dial-text b {
+  font-size:clamp(84px,9vw,140px); font-weight:420; letter-spacing:-.07em; padding-right:.07em;
+  background:linear-gradient(165deg,white 25%,#d1c5ff 75%,#9b93bd); background-clip:text; color:transparent; line-height:.94;
+}
+.dial-text small { font-size:.78em; color:#c2b9e8; margin-top:.4em }
+.cycle-mail {
+  align-self:center; z-index:3; position:relative; top:min(38%,200px); width:fit-content; max-width:96%;
+  padding:11px 28px 11px 14px; display:flex; gap:14px; align-items:center;
+  border:1px solid #fff9; background:linear-gradient(132deg,#fffffffa,#eeeaffec 74%,#c6c6e8ed);
+  color:#1e1b31; border-radius:21px; box-shadow:0 16px 35px #0e08256b,inset 0 2px 3px white;
+  font-size:clamp(15px,1.33vw,20px); font-weight:540; line-height:1.3; letter-spacing:-.03em;
+}
+.cycle-mail small { display:block; font-size:.78em; color:#60537c; margin-bottom:3px; font-weight:460 }
+body #main .cycle-mail :is(.post,.instrument) {
+  position:relative; inset:auto; display:block; flex:none; margin:0; width:clamp(48px,5vw,76px); aspect-ratio:1;
+  height:auto; z-index:1; transform:none;
+}
+
+/* The cost tool uses the engraved paper and mark from Studio's estimate. */
+.order-story .rx-roi .rx-pair { width:min(89.5%,1280px); max-width:none; margin:auto }
+.order-story .rx-roi .rx-pair>div:first-child,.order-story .rx-calc>* { grid-column:2 }
+body #main .order-story .rx-roi h2 { font-size:clamp(39px,4.35vw,69px) }
+.order-story .rx-roi .rx-small { font-size:15px; color:#bcb8ca; margin:10px 0 0 }
+.order-story .rx-fields:not([hidden]) { display:block; margin:20px 0 10px }
+.order-story .rx-fields label {
+  display:flex; flex-direction:row; justify-content:space-between; align-items:center; border-bottom:1px solid var(--rx-line);
+  padding:9px 0; font-size:clamp(16px,1.28vw,20px); letter-spacing:-.02em; font-weight:440;
+}
+.order-story .rx-fields input {
+  flex:none; text-align:right; width:6.1em; background:#ddd4ff10; color:#eeeaff; border:1px solid #e8dcff42;
+  font-size:clamp(18px,1.45vw,22px); line-height:1.28; padding:8px 10px; font-variant-numeric:tabular-nums;
+}
+.order-story .rx-fields input[aria-invalid=true] { border-color:#ffa9aa }
+.order-story .rx-calc [role=status] { color:#ffbcb9 }
+.order-story .rx-calc summary { color:var(--rx-tone) }
+.order-story .rx-calc .rx-result {
+  grid-area:1/1/6; place-self:center; width:min(90%,430px); position:relative; display:flex; flex-direction:column; gap:0; overflow:hidden;
+  color:#524e63; background:radial-gradient(ellipse at 75% 100%,#e0dbff,transparent 55%),linear-gradient(125deg,#fff,#eeedf6);
+  padding:clamp(24px,3vw,44px); border-radius:26px; border:1px solid white; margin:0; text-align:center;
+  font-size:clamp(16px,1.35vw,21px); letter-spacing:-.025em;
+  box-shadow:0 40px 42px -18px #090521a6,0 10px 15px #0c081838,inset 0 -4px 8px #cdc8e385;
+}
+.rx-result .receipt-head {
+  display:flex; align-items:center; justify-content:space-between; padding-bottom:20px;
+  border-bottom:1px solid #30265538; margin-bottom:28px; color:#211d35; font-weight:530; letter-spacing:-.035em;
+}
+.order-story .guilloche { order:1; width:126%; height:clamp(72px,6.8vw,102px); align-self:center; color:#7451bd }
+.order-story .rx-result output { font-size:clamp(44px,4.5vw,70px); line-height:1.06; color:#322a50; font-weight:460; letter-spacing:-.055em }
+.order-story .rx-result div:last-of-type,.order-story [data-return] { order:2 }
+.order-story .rx-result div:nth-of-type(2) output { color:#171526; font-size:clamp(76px,7vw,114px) }
+.order-story .rx-result [data-return] { color:#544a72; margin-top:14px; font-size:16px }
+.home :is(.order-story,.studio-offers,.rx-faq) summary {
+  display:flex; align-items:center; justify-content:space-between; gap:16px; cursor:pointer; list-style:none; line-height:1.28;
+}
+.home :is(.order-story,.studio-offers,.rx-faq) summary::-webkit-details-marker { display:none }
+.home :is(.order-story,.studio-offers,.rx-faq) summary::after {
+  content:""; width:17px; height:17px; flex:none;
+  background:linear-gradient(currentColor,currentColor) center/100% 1.5px no-repeat,
+             linear-gradient(currentColor,currentColor) center/1.5px 100% no-repeat;
+}
+.home :is(.order-story,.studio-offers,.rx-faq) details[open]>summary::after { background-size:100% 1.5px,0 0 }
+.studio-offers,.home .rx-faq .ft-faq {
+  display:grid; grid-template-columns:37% minmax(0,1fr); column-gap:7%; align-items:start;
+  --line:#d5d4df; --accent:#675599; --muted:#565463;
+}
+.studio-offers { padding-block:clamp(34px,4vw,70px) 28px }
+body #main :is(.studio-offers,.rx-faq .ft-faq .lead) h2 { margin:0 }
+body #main .offer-intro .post { width:min(95%,390px); margin:28px auto 0 0; position:relative; z-index:0 }
+.home :is(.offer-list,.ft-faq) details {
+  padding:0; border:0; margin:0; border-top:1px solid var(--line); border-radius:0; background:none;
+}
+.home .offer-list>.ft-plan>summary { padding:clamp(22px,2.1vw,36px) 0 }
+.home .offer-list summary h3 {
+  flex:1; font-size:clamp(23px,2.4vw,38px); line-height:1.12; font-weight:460; letter-spacing:-.05em; margin:0;
+}
+.offer-list summary>span { font-size:clamp(15px,1.18vw,18px); color:var(--muted); letter-spacing:-.018em }
+.offer-list summary strong { color:#1e1a2a; font-weight:500; font-size:1.25em; letter-spacing:-.04em }
+.home :is(.offer-list,.ft-faq) summary:hover { color:var(--accent) }
+.offer-body ul,.first-month ol { list-style:none; padding:0; margin:0 0 22px; display:grid; gap:12px }
+.offer-body li,.home .rx-faq details p {
+  position:relative; padding:0 0 0 26px; font-size:clamp(16px,1.24vw,19px); line-height:1.48;
+  letter-spacing:-.018em; color:#464553; max-width:64ch;
+}
+.offer-list .ft-links { flex-direction:row; align-items:center; flex-wrap:wrap; gap:8px 26px; padding:0 0 24px }
+body[data-flow-ui] .studio-offers .ft-action {
+  background:linear-gradient(155deg,#39334e,#17161e 64%,#51466d); border:0; color:white; padding-inline:23px;
+  box-shadow:inset 0 1px 2px #ffffff70,0 5px 10px #1f133415;
+}
+body[data-flow-ui] .studio-offers .ft-action:hover { background:#41345b }
+.offer-list :is(.ft-more,.offer-cost,.pilot-link) {
+  display:inline-flex; align-items:center; min-height:44px; margin:0; gap:10px;
+  font-size:16px; line-height:1.4; font-weight:500; color:#594681; letter-spacing:-.02em;
+}
+.offer-list a:not(.ft-action):hover { text-decoration:underline; text-underline-offset:4px }
+.offer-list .pilot-link { margin:0 0 16px; padding:0; font-weight:460 }
+.offer-list a:not(.ft-action) { text-decoration:none }
+.offer-list .first-month summary { padding:17px 0; font-size:19px; font-weight:500; letter-spacing:-.03em }
+.first-month li { padding:0 0 0 26%; max-width:none }
+.first-month li>span { position:absolute; left:0; width:24%; font-size:.94em; color:var(--accent) }
+.first-month li::before { display:none }
+.first-month li h3 { font-weight:500; color:#17161f; font-size:1.12em; line-height:1.3; letter-spacing:-.03em; margin:0 0 5px }
+.first-month li p { margin:0 0 8px; font-size:inherit; line-height:inherit }
+.offer-list .price-notes {
+  border-top:1px solid var(--line); padding-top:20px; font-size:15px; line-height:1.5; color:var(--muted); margin:0;
+}
+.home .rx-faq .ft-faq { margin:clamp(48px,7vw,112px) 0 24px; width:100%; padding:0 }
+.home .rx-faq .ft-faq .lead { grid-area:1/1/span 6; margin:0; padding:0 }
+.home .rx-faq .ft-faq>*:not(.lead) { grid-column:2; justify-self:start; width:100% }
+.home .rx-faq .ft-faq summary { font-size:clamp(18px,1.56vw,24px); font-weight:460; letter-spacing:-.034em; padding:22px 0 }
+.home .rx-faq .ft-faq details p { padding:0 0 24px; margin:0 }
+.home .rx-faq .ft-faq .ft-more { border-top:1px solid var(--line); margin:0; padding-top:24px; justify-content:start; color:var(--accent) }
+
+@media(max-width:1040px) {
+  .dial-text { top:-10px }
+  .order-story .rx-case,.order-story .rx-roi .rx-pair { column-gap:5% }
+  .cycle-mail { top:15vw; padding:10px 15px; gap:8px; border-radius:16px }
+  .studio-offers,.home .rx-faq .ft-faq { grid-template-columns:33% 1fr; column-gap:5% }
+  .home .offer-list>.ft-plan>summary { display:grid; grid-template-columns:1fr auto; gap:6px }
+  .home .offer-list>.ft-plan>summary::after { grid-area:1/2/3 }
+  .home .offer-list summary h3 { font-size:28px }
+  .offer-list .ft-links { gap:8px 15px }
+}
+@media(max-width:760px) {
+  .order-story {
+    background:radial-gradient(ellipse 66% 15% at 50% 24%,#463b65,transparent),
+      radial-gradient(ellipse 70% 17% at 50% 82%,#37304f,transparent),var(--ft-night,#100f17);
+  }
+  .order-story .rx-case,.order-story .rx-roi .rx-pair { grid-template-columns:100%; max-width:540px; margin-inline:auto }
+  .cycle-art,.dial-text,.cycle-mail { grid-area:2/1; max-width:390px }
+  .cycle-art { margin:18px 0 26px }
+  .cycle-mail { top:min(33vw,145px); max-width:100%; padding:8px 14px 8px 8px }
+  .cycle-advice { grid-area:3/1 }
+  .order-story .cycle-advice p { min-height:0 }
+  .order-story .growth-guide { grid-area:4/1 }
+  .order-story .cycle-copy p { font-size:17px }
+  .dial-text { font-size:clamp(14px,4.2vw,18px) }
+  .dial-text b { font-size:clamp(68px,19vw,90px) }
+  body #main :is(.order-story,.studio-offers,.rx-faq .ft-faq .lead) h2,
+  body #main .order-story .rx-roi h2 { font-size:clamp(36px,10.7vw,56px); margin-bottom:16px }
+  .order-story .rx-roi .rx-pair>div:first-child,.order-story .rx-calc>* { grid-column:1 }
+  .order-story .rx-calc .rx-result { grid-area:auto/1; width:min(100%,360px); margin:18px 0 24px }
+  .order-story .rx-fields input { width:5.1em }
+  .order-story .report .rx-pair { grid-template-columns:100% }
+  .studio-offers,.home .rx-faq .ft-faq { display:block }
+  .offer-intro { display:flex; align-items:center; gap:2%; justify-content:space-between; margin-bottom:22px }
+  body #main .offer-intro .post { width:31%; margin:0; flex:none }
+  body #main .offer-intro h2 { margin:0; font-size:clamp(32px,9.1vw,54px) }
+  .home .rx-faq .ft-faq .lead { margin-bottom:30px }
+  .offer-list .ft-links>* { width:auto }
+  .first-month li { padding:0 }
+  .first-month li>span { width:auto; position:static; display:block; margin-bottom:6px }
+}
+@media(max-width:400px) {
+  .cycle-mail { font-size:14px }
+  .offer-list .ft-links { gap:8px 18px }
+  .order-story :is(.order-caption,.rx-label) { font-size:13px; gap:8px }
+  .order-story :is(.order-caption,.rx-label)::before { width:17px }
+  .order-story .rx-fields label { font-size:15px }
+}
