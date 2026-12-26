@@ -1,0 +1,63 @@
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+import catalogue from './src/catalogue.json' with {type:'json'};
+import routes from './src/routes.json' with {type:'json'};
+
+const read = path => fs.readFileSync(path,'utf8');
+const review = fs.existsSync('.local/review.json') ? JSON.parse(read('.local/review.json')) : {};
+const {launch, growth, automation} = catalogue;
+const fee = growth.monthly;
+const pilot = review.pilot;
+for (const n of [fee, launch.monthly, launch.setup, automation.from, ...(pilot ? [pilot.fee,pilot.limit] : [])])
+  assert(Number.isSafeInteger(n) && n > 0);
+function plain(value) {
+  assert(typeof value === 'string' && !/[<>{}]/.test(value));
+  return value.replaceAll('&','&amp;');
+}
+
+function render(file, lang) {
+  const nl = lang === 'nl';
+  const euro = n => '€'+n.toLocaleString(nl?'nl-NL':'en-GB');
+  const partial = key => read('src/components/'+key+'.'+lang+'.html').trim();
+  const values = {
+    lang, level:file.endsWith('/index.html')?'h3':'h2',
+    terms:catalogue.terms[lang], setup:euro(launch.setup), care:euro(launch.monthly),
+    growth:euro(fee), automation:euro(automation.from), fee,
+    setupRate:launch.setup, careRate:launch.monthly, projectRate:automation.from,
+    launchYear:euro(launch.setup+12*launch.monthly), growthYear:euro(12*fee),
+    threshold:Math.ceil(fee/40), net:euro(30*40-fee), roi:Math.round((1200-fee)*100/fee),
+    founder:review.name ? (nl?'Ik ben ':'I’m ')+plain(review.name) : (nl?'De oprichter van Flowtus':'The founder of Flowtus'),
+    by:(review.name ? plain(review.name)+(nl?' · oprichter':' · founder') : (nl?'Direct met de oprichter':'Work directly with the founder'))+' · Haarlem',
+    experience:plain(review.experience?.[lang] ?? (nl
+      ? 'Ik heb gewerkt aan e-mailcampagnes, CRM-implementaties en koppelingen tussen bedrijfssystemen.'
+      : 'My background includes running email campaigns, implementing CRM software and connecting business systems.')),
+    pilot:pilot ? partial('pilot') : '', pilotLink:pilot ? partial('pilotLink') : '',
+    pilotPrice:pilot && euro(pilot.fee), limit:pilot?.limit, pilotOrders:pilot && Math.ceil(pilot.fee/40)
+  };
+  function expand(html) {
+    return html.replace(/{{(\w+)}}/g, (_,key) => Object.hasOwn(values,key)
+      ? String(values[key]) : expand(partial(key)));
+  }
+  for(const key of ['pilot','pilotLink']) values[key]=expand(values[key]);
+  return expand(read('src/pages'+file));
+}
+
+// Write only inventoried files. No directory copy from a working tree.
+fs.rmSync('dist',{recursive:true,force:true});
+fs.mkdirSync('dist/public',{recursive:true});
+for (const key of ['worker.mjs','routes.json','NOTICE-REVIEW.txt']) fs.copyFileSync('src/'+key,'dist/'+key);
+for (const file of Object.values(routes)) {
+  assert(/^\/[a-z0-9_./-]+$/.test(file) && !file.includes('..'));
+  const dest='dist/public'+file;
+  fs.mkdirSync(dest.slice(0,dest.lastIndexOf('/')),{recursive:true});
+  if(/^\/(nl|en)\//.test(file)) {
+    fs.writeFileSync(dest,render(file,file.split('/')[1]));
+  } else {
+    const source='src/assets'+file;
+    assert(fs.lstatSync(source).isFile());
+    fs.copyFileSync(source,dest);
+  }
+}
+for(const [file,parts] of Object.entries({'site.js':['assets/appointment.js','growth.js'],'site.css':['review.css']}))
+  for (const part of parts) fs.appendFileSync('dist/public/'+file,'\n'+read('src/'+part));
+console.log('Review only ·', Object.keys(routes).length, 'routes · introductory offer',pilot?'on':'off');

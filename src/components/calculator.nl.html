@@ -1,0 +1,13 @@
+<section class="rx-band rx-roi" id="returns" data-fee="{{fee}}"><div class="rx-width rx-pair">
+  <div><span class="rx-label">Rekenvoorbeeld · {{growth}} per maand excl. btw</span>
+  <h2>Wanneer verdient e-mailmarketing zich terug?</h2>
+  <p data-explanation="">Bij een bestelling van €100 en een marge van 40% houd je €40 over na variabele kosten. Met {{threshold}} extra bestellingen per maand dek je het tarief van Flowtus.</p>
+  <p class="rx-small">Tel alleen bestellingen mee die zonder de campagne niet zouden zijn geplaatst. De uitkomst is een schatting.</p></div>
+  <div class="rx-calc"><div class="rx-fields" hidden=""><label>Bestelwaarde excl. btw (€)<input type="number" inputmode="decimal" name="order" value="100" min="0.01" max="10000000" step="0.01" required=""></label><label>Marge na variabele kosten (%)<input type="number" inputmode="decimal" name="margin" value="40" min="0.01" max="100" step="0.01" required=""></label><label>Extra bestellingen per maand<input type="number" inputmode="numeric" name="orders" value="30" min="0" max="1000000" step="1" required=""></label><label>Overige maandkosten (€)<input type="number" inputmode="decimal" name="costs" value="0" min="0" max="10000000" step="0.01" required=""></label></div>
+  <noscript>Voorbeeld met 30 extra bestellingen en geen overige kosten.</noscript>
+  <div class="rx-result" aria-live="polite" aria-atomic="true">
+   <div>Extra orders nodig<output>{{threshold}}</output></div>
+   <div>Na maandkosten<output>{{net}}</output></div>
+  </div><p class="rx-small" data-return="">Geschat rendement · {{roi}}%</p><p role="status" hidden=""></p>
+  <details><summary>Hoe berekenen we dit?</summary><p>Deel het maandtarief plus overige kosten door de marge in euro’s per bestelling. Rond naar boven af. Voor het maandresultaat vermenigvuldig je die marge met de extra bestellingen en trek je alle maandkosten af. Trek variabele kosten al af in de marge. Vul alleen overige vaste campagnekosten in. Deel het nettoresultaat door de totale campagnekosten voor het rendement.</p></details></div>
+ </div></section>

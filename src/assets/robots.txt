@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://flowtus.net/sitemap.xml

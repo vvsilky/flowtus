@@ -1,0 +1,38 @@
+/* Keep the opening artwork clear of long text at intermediate widths. */
+.home .pitch p { max-width: 43ch }
+.founder-line { position:relative; background:#16151d; color:#d5d2e0; font-size:15px; line-height:1.55 }
+.founder-line>div { display:flex; flex-wrap:wrap; gap:4px 24px; align-items:center; justify-content:space-between; padding-block:15px }
+.founder-line a, .proof a { color:#d6c6ff; font-weight:550; padding-block:10px }
+.founder-line a:hover,.pilot-link:hover { text-decoration:underline; text-underline-offset:4px }
+body .proof { background:#17151e; --rx-text:#f9f8ff; --rx-body:#cecbd9; --rx-tone:#cbbaff }
+.proof a { margin-right:20px }
+.report { margin-top:32px; border-top:1px solid var(--rx-line); padding-top:14px }
+.report summary,.trial summary { cursor:pointer; padding:14px 0; color:var(--rx-tone); font-size:17px; font-weight:550; line-height:1.4 }
+.report .rx-pair { align-items:start; padding-block:24px }
+body .report p,.report dl,body .trial details p { font-size:16px; max-width:70ch; line-height:1.55 }
+.report blockquote { margin:24px 0 0; padding:4px 0 4px 22px; border-left:2px solid #cbbaff; line-height:1.5 }
+body .report blockquote p { margin-block:12px }
+.report blockquote span { color:var(--rx-tone); font-size:14px }
+.report dl { margin:0 0 24px }
+.report dl div { display:flex; flex-wrap:wrap; justify-content:space-between; gap:4px 12px; padding-block:8px; border-bottom:1px solid var(--rx-line) }
+.report dt { color:var(--rx-body) }
+.report dd { font-variant-numeric:tabular-nums; margin:0 0 0 auto; font-weight:550 }
+.report dl div:last-child dd { color:var(--rx-tone); font-size:22px }
+body .trial { background:#f3f0fa; border-radius:24px; padding:clamp(22px,4vw,60px); margin-top:40px }
+.trial .rx-pair { row-gap:20px }
+.trial details { grid-column:1/-1; border-top:1px solid var(--rx-line); padding-top:8px }
+body .trial .rx-small { margin-top:16px }
+body .pilot-link { display:block; font-size:16px; line-height:1.5; margin-top:18px; padding-block:12px; color:#594195; font-weight:550 }
+.home .pilot-link { color:#d6c6ff }
+body .agreements { margin-bottom:48px }
+body .rx-calc [data-return] { margin:0 0 12px; color:#534295; overflow-wrap:anywhere }
+body .footline .foot-mail { display:inline-block; font-size:15px; margin-top:8px; overflow-wrap:anywhere }
+@media(max-width:760px) {
+  .founder-line>div { display:grid; gap:0; justify-items:start }
+  .founder-line a { min-height:44px }
+  .founder-line span { max-width:38ch }
+  .report dl,.report summary,.trial summary { font-size:15px }
+  .report blockquote { padding-left:14px }
+}
+body .trial .book-call { max-width:100%; min-width:0; white-space:normal; overflow-wrap:anywhere; text-align:left }
+.trial .rx-pair>div { min-width:0 }
